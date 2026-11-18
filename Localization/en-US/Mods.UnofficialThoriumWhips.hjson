@@ -22,7 +22,24 @@ Items: {
 
 	RoyalTentacle: {
 		DisplayName: Royal Tentacle
-		Tooltip: ""
+		Tooltip:
+			'''
+			33% chance on hit to summon a random jellyfish for 3 seconds
+			Striking again refreshes the active jellyfish duration
+			'Still wet...'
+			'''
+	}
+
+	FleshGullet: {
+		DisplayName: Flesh Gullet
+		Tooltip:
+			'''
+			5 summon tag damage
+			Your summons will focus struck enemies
+			Minion hits have a chance to spit a leech from the whip's maw
+			Leeches latch onto enemies, dealing damage and siphoning 5 to 10 life
+			'It hungers for warm blood...'
+			'''
 	}
 }
 
@@ -34,6 +51,8 @@ Projectiles: {
 	JellyBubbleProj.DisplayName: Jelly Bubble
 	SpittingJellyMinion.DisplayName: Spitting Jelly Minion
 	RoyalTentacleProj.DisplayName: Royal Tentacle Proj
+	FleshGulletProj.DisplayName: Flesh Gullet
+	FleshLeechProj.DisplayName: Flesh Leech
 }
 
 Buffs: {
@@ -71,4 +90,27 @@ Buffs: {
 		DisplayName: Zealous Jellyfish
 		Description: Ready to ram enemies for you!
 	}
+
+	FleshGulletDebuff: {
+		DisplayName: Devouring Mark
+		Description: Marked for the flesh leeches
+	}
+
+	FleshLeechCooldown: {
+		DisplayName: Sated Leech
+		Description: Flesh leeches are full and cannot be summoned yet
+	}
 }
+
+Configs: {
+	WhipClientConfig: {
+		DisplayName: Client Settings
+
+		DisableFleshGulletBurp: {
+			Label: "[i:UnofficialThoriumWhips/FleshGullet] Disable Flesh Gullet Burp Sound"
+			Tooltip: Replaces the burp sound on Flesh Gullet with the standard whip crack
+		}
+	}
+}
+
+CombatText.LeechHealStreak: "{0} health healing streak"
