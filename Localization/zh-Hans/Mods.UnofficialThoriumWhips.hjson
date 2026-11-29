@@ -29,6 +29,18 @@ Items: {
 			                     “还湿着呢……”
 			'''
 	}
+
+	FleshGullet: {
+		DisplayName: 血肉食道
+		Tooltip:
+			'''
+			5点召唤标签伤害
+			你的召唤物将集中攻击被击中的敌人
+			仆从击中敌人时有几率从鞭子处吐出血蛭
+			血蛭会吸附在敌人身上，造成伤害并汲取5到10点生命值
+			“它渴望温热的鲜血……”
+			'''
+	}
 }
 
 Projectiles: {
@@ -39,6 +51,8 @@ Projectiles: {
 	JellyBubbleProj.DisplayName: 水母泡泡
 	SpittingJellyMinion.DisplayName: 喷水水母仆从
 	RoyalTentacleProj.DisplayName: 皇家触手
+	FleshGulletProj.DisplayName: 血肉食道
+	FleshLeechProj.DisplayName: 血蛭
 }
 
 Buffs: {
@@ -76,4 +90,27 @@ Buffs: {
 		DisplayName: 狂热水母
 		Description: 准备好为你撞击敌怪！
 	}
+
+	FleshGulletDebuff: {
+		DisplayName: 吞噬之印
+		Description: 已被血肉血蛭标记
+	}
+
+	FleshLeechCooldown: {
+		DisplayName: 饱食的血蛭
+		Description: 血蛭尚未消化完毕，暂时无法召唤
+	}
 }
+
+Configs: {
+	WhipClientConfig: {
+		DisplayName: 客户端设置
+
+		DisableFleshGulletBurp: {
+			Label: "[i:UnofficialThoriumWhips/FleshGullet] 禁用血肉食道的打嗝声"
+			Tooltip: 将血肉食道的打嗝声替换为标准的鞭子挥舞声
+		}
+	}
+}
+
+CombatText.LeechHealStreak: "{0} 生命连击回复"
