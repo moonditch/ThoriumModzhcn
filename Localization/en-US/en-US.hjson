@@ -1,5 +1,222 @@
 Mods: {
 	ThoriumMod: {
+		Achievements: {
+			ALotARangAchievement: {
+				FriendlyName: A-Lot-a-rang
+				Description: Collect {0} items using a loot-a-rang found from chests deep underground.
+			}
+
+			AMarblelousVictoryAchievement: {
+				FriendlyName: A Marblelous Victory
+				Description: Defeat the {$NPCs.BuriedChampion.DisplayName}, a peerless warrior thought to be lost to the annals of time.
+			}
+
+			BadBloodAchievement: {
+				FriendlyName: Bad Blood
+				Description: Discover a mysterious bloodstained chamber hidden deep underground.
+			}
+
+			BasicLichAchievement: {
+				FriendlyName: Basic Lich
+				Description: Defeat the {$NPCs.Lich.DisplayName}, the cadaveric disciple to the defiler of life.
+			}
+
+			BeheldAndFelledAchievement: {
+				FriendlyName: Beheld and Felled
+				Description: Defeat the {$NPCs.FallenBeholder.DisplayName}, an eldritch scourge from another dimension.
+			}
+
+			ChiefOfStaffAchievement: {
+				FriendlyName: Chief of Staff
+				Description: Obtain a healing streak of {0} or above.
+			}
+
+			DownForTheViscountAchievement: {
+				FriendlyName: Down for the Viscount
+				Description: Defeat the {$NPCs.Viscount.DisplayName}, the oversized despot of the caverns.
+			}
+
+			EarlyThunderBirdAchievement: {
+				FriendlyName: Early (Thunder) Bird
+				Description: Defeat {$NPCs.TheGrandThunderBird.DisplayName} within {0} real-world minutes of entering a newly-generated world.
+			}
+
+			EventHorizonAchievement: {
+				FriendlyName: Event Horizon
+				Description: Trap {0} or more enemies in a single black hole simultaneously.
+			}
+
+			FlowerPlowerAchievement: {
+				FriendlyName: Flower Plower
+				Description: Defeat {$NPCs.CorpseBloom.DisplayName}, a noxious flora prowling the underground jungle.
+			}
+
+			FullEnsembleAchievement: {
+				FriendlyName: Full Ensemble
+				Description: Simultaneously have all bard empowerments active at the same time.
+			}
+
+			FullUpAchievement: {
+				FriendlyName: Full Up
+				Description: Attain the maximum inspiration and movement speed possible without accessories or buffs.
+			}
+
+			GettingToTheCoreAchievement: {
+				FriendlyName: Getting to the Core
+				Description: Craft a terrarium core, the alloy of a planet's worth of metal.
+			}
+
+			GoneButNotForgottenAchievement: {
+				FriendlyName: Gone, But Not Forgotten
+				Description: Defeat the {$NPCs.ForgottenOne.DisplayName}, the nightmarish being lurking in the deepest depths.
+			}
+
+			GuardianAngelAchievement: {
+				FriendlyName: Guardian Angel
+				Description: Save an ally with a healing spell just before they die.
+			}
+
+			GutBusterAchievement: {
+				FriendlyName: Gut Buster
+				Description: Supply the {$NPCs.Cook.DisplayName} with every possible ingredient he could use.
+			}
+
+			HellOfAFindAchievement: {
+				FriendlyName: Hell of a Find
+				Description: Discover a scarlet chest in the deepest, magma-filled levels underground and open its contents.
+			}
+
+			HitTheBeatAchievement: {
+				FriendlyName: Hit the Beat
+				Description: Defeat an enemy in a single blow with a fully powered-up big instrument.
+			}
+
+			HomeTurfAchievement: {
+				FriendlyName: Home Turf
+				Description: Plant and grow an exotic tree on astroturf.
+			}
+
+			ImagineAchievement: {
+				FriendlyName: Imagine...
+				Description: Wear {0} pairs of shoes on your one pair of legs. Somehow.
+			}
+
+			JellyfishJamboreeAchievement: {
+				FriendlyName: Jellyfish Jamboree
+				Description: Defeat the {$NPCs.QueenJellyfish.DisplayName}, the mutant matriarch of all jellyfish.
+			}
+
+			KeepingTrackAchievement: {
+				FriendlyName: Keeping Track
+				Description: Complete all the monster contracts given by the {$NPCs.Tracker.DisplayName}.
+			}
+
+			MakeItRainAchievement: {
+				FriendlyName: Make it Rain
+				Description: Collect over {0} platinum using money-generating items.
+			}
+
+			MakingGreatStridesAchievement: {
+				FriendlyName: Making Great Strides
+				Description: Defeat a {$NPCs.BoreanStrider.DisplayName}, a gargantuan spider that appears only in the harshest blizzards.
+			}
+
+			MirrorMatchAchievement: {
+				FriendlyName: Mirror Match
+				Description: Defeat the {$NPCs.Illusionist.DisplayName}, an arcane artificer lurking from a mirrored dimension.
+			}
+
+			MonsterMashAchievement: {
+				FriendlyName: Monster Mash
+				Description: Defeat {$NPCs.PatchWerk.DisplayName}, a monstrous amalgamate of the bloodstained night.
+			}
+
+			NewKidsOnTheBlockAchievement: {
+				FriendlyName: New Kids on the Block
+				Description: Have all the newly available town NPCs living in your world.
+			}
+
+			NoSwingWastedAchievement: {
+				FriendlyName: No Swing Wasted
+				Description: Defeat a boss using only sheath strikes.
+			}
+
+			OooSparklyAchievement: {
+				FriendlyName: Ooo! Sparkly!
+				Description: Mine your first nugget of strange, unknown ore.
+			}
+
+			PainInTheGlassAchievement: {
+				FriendlyName: Pain in the Glass
+				Description: Get fooled by a mischievous mirror's fake items {0} times.
+			}
+
+			PrivateCollectionAchievement: {
+				FriendlyName: Private Collection
+				Description: Collect one of every painting in the Thorium Mod.
+			}
+
+			RagnarokedTheHouseAchievement: {
+				FriendlyName: Ragnaröked the House
+				Description: Defeat every boss and mini-boss in the Thorium Mod.
+			}
+
+			SaviorOfTerrariaAchievement: {
+				FriendlyName: Savior of Terraria
+				Description: Stop {$Common.ThePrimordials}, trio of reality-tearing menaces, and save Terraria.
+			}
+
+			ShockAndCawAchievement: {
+				FriendlyName: Shock and Caw
+				Description: Defeat {$NPCs.TheGrandThunderBird.DisplayName}, the stunning overseer of the desert skies.
+			}
+
+			TheBestYouCanBeAchievement: {
+				FriendlyName: The Best You Can Be
+				Description: Obtain and consume every permanent boost, both familiar and new.
+			}
+
+			TookForGraniteAchievement: {
+				FriendlyName: Took for Granite
+				Description: Defeat the {$NPCs.GraniteEnergyStorm.DisplayName}, a supercharged anomaly energizing the granite caves.
+			}
+
+			ToolsOfTheTradeAchievement: {
+				FriendlyName: Tools of the Trade
+				Description: Obtain and learn every secret thrower technique.
+			}
+
+			UseYourImaginationAchievement: {
+				FriendlyName: Use Your Imagination
+				Description: Craft an inspiration fragment out of fallen stars and thorium, and consume it.
+			}
+
+			UtterlyFinishedOffAchievement: {
+				FriendlyName: Utterly Finished Off
+				Description: Defeat the {$NPCs.StarScouter.DisplayName}, a sightseer from a far away planet.
+			}
+
+			WaterYouExpectingAchievement: {
+				FriendlyName: Water You Expecting?
+				Description: Delve into the aquatic depths under the ocean, and find a lost treasure chest.
+			}
+
+			WaveDasherAchievement: {
+				FriendlyName: Wave Dasher
+				Description: Discover and consume your first crystal wave under the ocean.
+			}
+
+			WorldlyAffairAchievement: {
+				FriendlyName: Worldly Affair
+				Description: Obtain and use a world engine to change the difficulty of the world.
+			}
+
+			YouMustBeJokingAchievement: {
+				FriendlyName: You Must Be Joking...
+				Description: Use a world engine when it doesn't matter. You know the button is right there, right?
+			}
+		}
+
 		Announcements: {
 			WorldEngineChange: World difficulty has been changed to {0}.
 			LodestoneWarning1: Your world has been sundered with {$Tiles.LodeStone.MapEntry}!
@@ -235,7 +452,7 @@ Mods: {
 
 			BeetleCarapace: {
 				DisplayName: Beetle Carapace
-				Description: "{0}% increased damage reduction and reflecting damage"
+				Description: "{0}% increased damage resistance and reflecting damage"
 			}
 
 			BlightFever: {
@@ -433,9 +650,9 @@ Mods: {
 				Description: Your healing spells will heal an additional {0} life
 			}
 
-			AuraDamageReduction: {
-				DisplayName: Aura : Damage Reduction
-				Description: Your ally is granting you {0}% increased damage reduction
+			AuraDamageResistance: {
+				DisplayName: Aura : Damage Resistance
+				Description: Your ally is granting you {0}% increased damage resistance
 			}
 
 			BloodBoost: {
@@ -480,7 +697,7 @@ Mods: {
 
 			CrystalWishBuff: {
 				DisplayName: Crystal Wish
-				Description: Your ally has granted you {0}% increased damage reduction
+				Description: Your ally has granted you {0}% increased damage resistance
 			}
 
 			Cured: {
@@ -520,12 +737,13 @@ Mods: {
 
 			DreamMegaphoneBuff: {
 				DisplayName: Dream Megaphone
-				Description: Damage increased by 20%
+				Description: Damage increased by {0}%
 			}
 
 			DreamMegaphoneDebuff: {
 				DisplayName: Dream Megaphone
-				Description: Taking 40% more damage
+				Description: ""
+				Effect: "{0}% reduced damage resistance"
 			}
 
 			DreamWeaversHoodDebuff: {
@@ -558,7 +776,7 @@ Mods: {
 				Description: Taking {0} additional damage from radiant attacks
 			}
 
-			ForgottenCrossNecklaceBuff: {
+			TheLostCrossBuff: {
 				DisplayName: Holy Defense
 				Description: Your defense has been increased by {0}
 			}
@@ -625,7 +843,7 @@ Mods: {
 
 			MarrowScepterBuff: {
 				DisplayName: Bone Armor
-				Description: "{0}% increased damage reduction"
+				Description: "{0}% increased damage resistance"
 			}
 
 			Mortality: {
@@ -650,7 +868,7 @@ Mods: {
 
 			ProtectiveEnergy: {
 				DisplayName: Protective Energy
-				Description: Damage reduction increased by 5%
+				Description: "{0}% increased damage resistance"
 			}
 
 			QuickRecovery: {
@@ -660,7 +878,7 @@ Mods: {
 
 			SerpentsBubbleWandBuff: {
 				DisplayName: Serpent's Bubble
-				Description: Life recovery increased and {0}% increased damage reduction
+				Description: Life recovery increased and {0}% increased damage resistance
 			}
 
 			ShieldDroneBeaconBuff: {
@@ -686,7 +904,7 @@ Mods: {
 
 			SpiritualistProtectionBuff: {
 				DisplayName: Guardian : Protection
-				Description: "{0}% increased damage reduction"
+				Description: "{0}% increased damage resistance"
 			}
 
 			SpiritualistRecoveryBuff: {
@@ -1220,7 +1438,7 @@ Mods: {
 
 			RapierBuff: {
 				DisplayName: Parry Stance
-				Description: "{0}% increased damage reduction"
+				Description: "{0}% increased damage resistance"
 			}
 
 			RealityBearer: {
@@ -1240,7 +1458,7 @@ Mods: {
 
 			YoyoProtectionBuff: {
 				DisplayName: Yoyo Protection
-				Description: "{0}% increased damage reduction against the next hit you take"
+				Description: "{0}% increased damage resistance against the next hit you take"
 			}
 
 			YoyoProtectionDebuff: {
@@ -1540,7 +1758,7 @@ Mods: {
 
 			VampiresCurseBuff: {
 				DisplayName: Vampire's Curse
-				Description: You've been forcibly transformed into a weak bat!
+				Description: You've been forcibly transformed into a defenseless bat!
 			}
 
 			WarmongerBuff: {
@@ -1723,8 +1941,8 @@ Mods: {
 			}
 
 			DamageReduction: {
-				DisplayName: Damage Reduction
-				Tooltip: +{0}% damage reduction
+				DisplayName: Damage Resistance
+				Tooltip: +{0}% damage resistance
 			}
 
 			Defense: {
@@ -2321,11 +2539,6 @@ Mods: {
 					Rings into existence a spread of alluring seeds
 					Damaging enemies grants brief life recovery
 					'''
-			}
-
-			BloomWeave: {
-				DisplayName: Bloom Weave
-				Tooltip: "'The quality of this cloth is unlike anything you've ever seen'"
 			}
 
 			BoneTrumpet: {
@@ -3592,7 +3805,7 @@ Mods: {
 				DisplayName: Fear Monger
 				Tooltip:
 					'''
-					{0}% increased damage reduction
+					{0}% increased damage resistance
 					Enemies are less likely to target you
 					'''
 			}
@@ -4633,7 +4846,8 @@ Mods: {
 					'''
 					'Infused with everlasting Blood'
 					Enemies are more likely to target you
-					{0}% chance to completely neutralize incoming damage
+					{0}% increased damage resistance
+					{1}% chance to block incoming damage
 					'''
 			}
 
@@ -4661,7 +4875,8 @@ Mods: {
 				Tooltip:
 					'''
 					'Infused with everlasting Blood'
-					{0}% increased movement speed
+					{0}% increased damage resistance
+					{1}% increased movement speed
 					'''
 			}
 
@@ -4675,7 +4890,7 @@ Mods: {
 				Tooltip:
 					'''
 					'Infused with everlasting Blood'
-					{0}% increased damage reduction
+					{0}% increased damage resistance
 					'''
 				SetBonus: Maximum life increased by {0}
 			}
@@ -5242,7 +5457,7 @@ Mods: {
 				DisplayName: Beetle Blaster
 				Tooltip:
 					'''
-					{0}% increased damage reduction while firing
+					{0}% increased damage resistance while firing
 					{1}% decreased movement speed while firing
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
@@ -5296,7 +5511,7 @@ Mods: {
 				DisplayName: Blast Shield
 				Tooltip:
 					'''
-					{0}% increased damage reduction
+					{0}% increased damage resistance
 					Immune to enemy knockback & enemies are more likely to attack you
 					Every {1} {^1:second;seconds}, taking damage will unleash a volatile explosion all around you
 					Explosion damage scales with your defense
@@ -5313,7 +5528,7 @@ Mods: {
 				Tooltip:
 					'''
 					Your yoyo damage inflicts frostburn and has a chance to freeze enemies
-					Damaging an enemy with a yoyo grants {0}% increased damage reduction until hit
+					Damaging an enemy with a yoyo grants {0}% increased damage resistance until hit
 					This effect must recharge for {1} seconds after protecting you
 					'''
 			}
@@ -5422,8 +5637,8 @@ Mods: {
 				Tooltip:
 					'''
 					'The very fabric of this cape has been designed to guide you through the toughest days'
-					Increases damage reduction up to {0}% over time
-					Damage reduction bonus drops to -{1}% when hit
+					Increases damage resistance up to {0}% over time
+					Damage resistance bonus drops to -{1}% when hit
 					While this bonus is above {2}%, you gain up to {3} life recovery and block {4} damage attacks
 					'''
 			}
@@ -5646,7 +5861,7 @@ Mods: {
 				Tooltip:
 					'''
 					'IS THIS THING OOONNN!?~'
-					Adversely, it increases the damage you take by 40% for 30 seconds
+					{0}% reduced damage resistance per player buffed for {1} seconds, up to -{2}%
 					'''
 			}
 
@@ -6024,7 +6239,7 @@ Mods: {
 
 			HeartOfStone: {
 				DisplayName: Heart of Stone
-				Tooltip: Your defense will increase based on your depth in the world
+				Tooltip: Increases defense the deeper you are underground
 			}
 
 			HeartOfTheJungle: {
@@ -6046,7 +6261,7 @@ Mods: {
 				DisplayName: Heaven's Gate
 				Tooltip:
 					'''
-					Rapidly propels a storm of heavenly weapons that briefly bless hit enemies with 'Holy Glare'
+					Rapidly propels a storm of heavenly weapons that briefly bless hit enemies with '{$Buffs.HolyGlare.DisplayName}'
 					All damage done against holy glared enemies is increased by {0}%
 					'''
 			}
@@ -6626,7 +6841,7 @@ Mods: {
 					'One should beware of his inner greed'
 					All attacks make enemies drop more gold
 					Hitting enemies will drop extra coins
-					Damage taken increased by {0}%
+					{0}% reduced damage resistance
 					'''
 			}
 
@@ -6774,7 +6989,7 @@ Mods: {
 
 			Saba: {
 				DisplayName: Saba
-				Tooltip: Fires twin eye beams
+				Tooltip: Every fifth strike discharges a laser beam
 			}
 
 			SacredHeart: {
@@ -6790,7 +7005,7 @@ Mods: {
 				DisplayName: Sandshroud Pouch
 				Tooltip:
 					'''
-					Damaging an enemy with a yoyo grants {0}% increased damage reduction until hit
+					Damaging an enemy with a yoyo grants {0}% increased damage resistance until hit
 					This effect must recharge for {1} seconds after protecting you
 					'''
 			}
@@ -7718,7 +7933,7 @@ Mods: {
 					'''
 					'Become as unstoppable as the tides'
 					{0}% increased melee damage
-					{1}% increased damage reduction
+					{1}% increased damage resistance
 					Life regeneration increased by {2}
 					Produces a floating globule every {3} {^3:second;seconds}
 					Every globule increases your defense by {4}%
@@ -8589,7 +8804,11 @@ Mods: {
 
 			AquaiteScythe: {
 				DisplayName: Aquaite Scythe
-				Tooltip: Rapidly spins an aquatic scythe all around you
+				Tooltip:
+					'''
+					Rapidly spins an aquatic scythe all around you
+					While spinning, you can move freely in water
+					'''
 			}
 
 			ArchangelHeart: {
@@ -8756,7 +8975,7 @@ Mods: {
 				Tooltip:
 					'''
 					Rapidly spins a baton made of bone all around you
-					Your first hit every swing has a chance to release a burning bone
+					Periodically releases burning bones while damaging enemies
 					'''
 			}
 
@@ -8804,7 +9023,7 @@ Mods: {
 					'''
 					Pressing the '{$Keybinds.ArmorAbility.DisplayName}' key will summon a large aura around your cursor at the cost of {0} mana
 					Allies touched by the aura gain increased damage, damage reduction, defense, and life recovery
-					Enemies touched by the aura suffer from holy glare and take {1}% more damage from all sources
+					Enemies touched by the aura suffer from '{$Buffs.HolyGlare.DisplayName}' and take {1}% more damage from all sources
 					'''
 			}
 
@@ -8850,11 +9069,7 @@ Mods: {
 
 			ChristmasCheer: {
 				DisplayName: Christmas Cheer
-				Tooltip:
-					'''
-					Rapidly spins the spirit of Christmas all around you
-					Releases a harmless, but freezing icicle on swing
-					'''
+				Tooltip: Spins the spirit of Christmas around you, attempting to freeze nearby enemies
 			}
 
 			CleansingWaterPouch: {
@@ -9085,7 +9300,7 @@ Mods: {
 					{0}% decreased non-radiant damage
 					{1}% increased radiant damage
 					{2}% increased radiant critical strike chance
-					{3}% increased damage reduction
+					{3}% increased damage resistance
 					Healing spells will heal an additional {4} life
 					'''
 			}
@@ -9097,6 +9312,7 @@ Mods: {
 					{0}% decreased non-radiant damage
 					{1}% increased radiant damage
 					{2}% increased radiant critical strike chance
+					{3}% increased damage resistance
 					Life regeneration rate increased
 					'''
 				SetBonus: Taking damage heals nearby allies equal to {0}% of the damage taken
@@ -9109,9 +9325,10 @@ Mods: {
 					{0}% decreased non-radiant damage
 					{1}% increased radiant damage
 					{2}% increased radiant critical strike chance
-					{3}% decreased mana cost
-					{4}% increased movement speed
-					Healing spells will heal an additional {5} life
+					{3}% increased damage resistance
+					{4}% decreased mana cost
+					{5}% increased movement speed
+					Healing spells will heal an additional {6} life
 					'''
 			}
 
@@ -9137,10 +9354,9 @@ Mods: {
 				DisplayName: Forgotten Cross Necklace
 				Tooltip:
 					'''
-					Healing spells will increase the healed targets defense by {0} for {1} seconds
+					{$Items.TheLostCross.Tooltip@0}
 					Increases length of invincibility after taking damage
 					'''
-				FluffTooltip: "'Reminds you of an old friend...'"
 			}
 
 			Gauze: {
@@ -9176,14 +9392,18 @@ Mods: {
 				DisplayName: Hallowed Blessing
 				Tooltip:
 					'''
-					Fires a pulse of light that blesses enemies with 'Holy Glare'
+					Fires a pulse of light that blesses enemies with '{$Buffs.HolyGlare.DisplayName}'
 					All damage done against holy glared enemies is increased by {0}%
 					'''
 			}
 
 			HallowedScythe: {
 				DisplayName: Hallowed Scythe
-				Tooltip: Rapidly spins a hallowed scythe all around you
+				Tooltip:
+					'''
+					Rapidly spins a hallowed scythe all around you
+					Briefly applies '{$Buffs.HolyGlare.DisplayName}' to enemies, increasing the damage they take from all sources by {0}%
+					'''
 			}
 
 			HeadMirror: {
@@ -9485,7 +9705,7 @@ Mods: {
 				Tooltip:
 					'''
 					Rapidly spins a crystal baton all around you
-					The first hit of every spin will release a crystal spread
+					Periodically releases a crystal spread while damaging enemies
 					'''
 			}
 
@@ -9564,7 +9784,7 @@ Mods: {
 				Tooltip:
 					'''
 					Rapidly spins a mystical baton all around you
-					The first hit of every spin will heal all nearby allies
+					Periodically heal all nearby allies while damaging enemies
 					'''
 			}
 
@@ -10080,8 +10300,8 @@ Mods: {
 				Tooltip:
 					'''
 					Rapidly spins a hemo-scythe all around you
-					Releases a dual pulse of life force stealing blood
 					Dealing direct damage imbues your nearby allies' attacks with a chance to steal life
+					Periodically releases life-force stealing blood while damaging enemies
 					'''
 			}
 
@@ -10090,14 +10310,18 @@ Mods: {
 				Tooltip:
 					'''
 					Rapidly spins a nega-scythe all around you
-					Releases a dual pulse of corrupting flame
 					Dealing direct damage imbues your nearby allies' attacks with shadowflame
+					Periodically releases corrupting flames while damaging enemies
 					'''
 			}
 
 			TrueHallowedScythe: {
 				DisplayName: True Hallowed Scythe
-				Tooltip: Rapidly spins an enchanted scythe all around you
+				Tooltip:
+					'''
+					Rapidly spins an enchanted scythe all around you
+					Briefly applies '{$Buffs.HolyGlare.DisplayName}' to enemies, increasing the damage they take from all sources by {0}%
+					'''
 			}
 
 			TurnUndead: {
@@ -10579,11 +10803,8 @@ Mods: {
 
 			TheLostCross: {
 				DisplayName: The Lost Cross
-				Tooltip:
-					'''
-					'Reminds you of an old friend...'
-					Healing spells will increase the healed target's defense by 14 for 15 seconds
-					'''
+				Tooltip: Healing spells will increase the healed targets defense by {0} for {1} seconds
+				FluffTooltip: "'Reminds you of an old friend...'"
 			}
 
 			WitherStaff: {
@@ -10640,8 +10861,8 @@ Mods: {
 				SetBonus:
 					'''
 					Enemies are more likely to target you
-					{0}% increased damage reduction for every {1}% of life lost
-					Damage reduction increase maxes at {2}% while below {1}% life
+					{0}% increased damage resistance for every {1}% of life lost
+					Damage resistance increase maxes at {2}% while below {1}% life
 					'''
 			}
 
@@ -11317,8 +11538,8 @@ Mods: {
 				Tooltip:
 					'''
 					{0}% increased martian weapon damage
-					{1}% increased damage reduction
-					{2}% increased critical strike chance
+					{1}% increased critical strike chance
+					{2}% increased damage resistance
 					'''
 				SetBonus:
 					'''
@@ -11332,7 +11553,7 @@ Mods: {
 				Tooltip:
 					'''
 					{0}% increased martian weapon damage
-					{1}% increased damage reduction
+					{1}% increased damage resistance
 					{2}% increased movement speed
 					'''
 			}
@@ -11342,7 +11563,7 @@ Mods: {
 				Tooltip:
 					'''
 					{0}% increased martian weapon damage
-					{1}% increased damage reduction
+					{1}% increased damage resistance
 					Increases damage by {2} for every nearby enemy
 					'''
 			}
@@ -11781,7 +12002,7 @@ Mods: {
 				DisplayName: Astro Beetle Husk
 				Tooltip:
 					'''
-					{0}% increased damage reduction
+					{0}% increased damage resistance
 					You constantly generate a {1} life shield
 					'''
 			}
@@ -11800,7 +12021,7 @@ Mods: {
 				Tooltip:
 					'''
 					'This thing is pretty heavy'
-					{0}% increased damage reduction
+					{0}% increased damage resistance
 					Movement speed and jump height slightly decreased
 					Grants immunity to shambler chain-balls
 					'''
@@ -11969,9 +12190,9 @@ Mods: {
 				Tooltip:
 					'''
 					'When they turned their back on Terraria, he turned his back on them...'
-					{0}% increased damage reduction
-					{1}% increased damage
-					{2}% increased critical strike chance
+					{0}% increased damage
+					{1}% increased critical strike chance
+					{2}% increased damage resistance
 					Your Hired Demon will deal {3}% more damage and apply shadowflame to hit enemies
 					'''
 			}
@@ -12293,14 +12514,29 @@ Mods: {
 				Tooltip: Shoots a torrential whirlpool
 			}
 
+			ABardPaint: {
+				DisplayName: A Bard
+				Tooltip: "'B. Mitts'"
+			}
+
 			AdorationoftheGoldBunnyPaint: {
 				DisplayName: Adoration of the Gold Bunny
 				Tooltip: "'H. Sixfore'"
 			}
 
+			AHealerFromTheDarkPaint: {
+				DisplayName: A Healer From the Dark
+				Tooltip: "'B. Mitts'"
+			}
+
 			AquaticParadisePaint: {
 				DisplayName: Aquatic Paradise
 				Tooltip: "'C. Sonds'"
+			}
+
+			AThrowerPaint: {
+				DisplayName: A Thrower
+				Tooltip: "'B. Mitts'"
 			}
 
 			AToastPaint: {
@@ -12316,6 +12552,11 @@ Mods: {
 			BlankPainting: {
 				DisplayName: Blank Painting
 				Tooltip: "'You could paint anything!'"
+			}
+
+			BornOfAbyssPaint: {
+				DisplayName: Born of Abyss
+				Tooltip: "'T. J. Proto'"
 			}
 
 			ChorusofAndrewPaint: {
@@ -12338,6 +12579,11 @@ Mods: {
 				Tooltip: "'S. Day'"
 			}
 
+			DownTheBunnyHillPaint: {
+				DisplayName: Down the Bunny Hill
+				Tooltip: "'M. Tea'"
+			}
+
 			EarthenEnergyPaint: {
 				DisplayName: Earthen Energy
 				Tooltip: "'B. Mitts'"
@@ -12346,6 +12592,11 @@ Mods: {
 			EmpireofNightPaint: {
 				DisplayName: Empire of Night
 				Tooltip: "'M. B. Nana'"
+			}
+
+			EnnuiPaint: {
+				DisplayName: Ennui
+				Tooltip: "'B. Mitts'"
 			}
 
 			EntirelyHerePaint: {
@@ -12384,6 +12635,16 @@ Mods: {
 				Tooltip: "'H. Sixfore'"
 			}
 
+			IsThisAPigronPaint: {
+				DisplayName: Is This a Pigron?
+				Tooltip: "'O. Land'"
+			}
+
+			ItWasMadeForMeToSlamInPaint: {
+				DisplayName: It Was Made For Me To Slam In
+				Tooltip: "'T. J. Proto'"
+			}
+
 			JellyintheWaterPaint: {
 				DisplayName: Jelly in the Water
 				Tooltip: "'G. Son'"
@@ -12409,6 +12670,11 @@ Mods: {
 				Tooltip: "'S. Cratch'"
 			}
 
+			LoadEmUpPaint: {
+				DisplayName: Load 'em Up
+				Tooltip: "'Tagged by B. Mitts'"
+			}
+
 			LoudFootstepsPaint: {
 				DisplayName: Loud Footsteps
 				Tooltip: "'M. Earl'"
@@ -12419,9 +12685,29 @@ Mods: {
 				Tooltip: "'T. Flat'"
 			}
 
+			NidekTondoPaint: {
+				DisplayName: Nidek Tondo
+				Tooltip: "'O. Land'"
+			}
+
 			PaintedPiratePaint: {
 				DisplayName: Painted Pirate
 				Tooltip: "'H. Carter'"
+			}
+
+			PlantsVsEatersPaint: {
+				DisplayName: Plants vs Eaters
+				Tooltip: "'N. Blu'"
+			}
+
+			PocketPalette1Paint: {
+				DisplayName: Pocket Palette 1
+				Tooltip: "'B. Mitts'"
+			}
+
+			PocketPalette2Paint: {
+				DisplayName: Pocket Palette 2
+				Tooltip: "'B. Mitts'"
 			}
 
 			PumpkinPaint: {
@@ -12464,6 +12750,11 @@ Mods: {
 				Tooltip: "'H. Sixfore'"
 			}
 
+			TheFallPaint: {
+				DisplayName: The Fall
+				Tooltip: "'E. Jimenez'"
+			}
+
 			TheFoggyFiferPaint: {
 				DisplayName: The Foggy Fifer
 				Tooltip: "'B. Mitts'"
@@ -12479,9 +12770,19 @@ Mods: {
 				Tooltip: "'N. Blu'"
 			}
 
+			ThunderBeyondTheFlamePaint: {
+				DisplayName: Thunder Beyond the Flame
+				Tooltip: "'Anne Bourbonie'"
+			}
+
 			ThunderbirdPaint: {
 				DisplayName: Thunderbird
 				Tooltip: "'Unearthed by S. Dew'"
+			}
+
+			ThunderInHarmonyPaint: {
+				DisplayName: Thunder in Harmony
+				Tooltip: "'Anne Bourbonie'"
 			}
 
 			ThunderOverDesertSkiesPaint: {
@@ -12492,6 +12793,11 @@ Mods: {
 			TitanicTrioPaint: {
 				DisplayName: Titanic Trio
 				Tooltip: "'S. Day'"
+			}
+
+			TrackerAboveTheSeaOfCloudsPaint: {
+				DisplayName: Tracker Above the Sea of Clouds
+				Tooltip: "'O. Land'"
 			}
 
 			TrackerandHermitsPaint: {
@@ -15747,7 +16053,11 @@ Mods: {
 
 			DurasteelBlade: {
 				DisplayName: Durasteel Blade
-				Tooltip: "'Masterfully forged by the Blacksmith'"
+				Tooltip:
+					'''
+					'Masterfully forged by the Blacksmith'
+					Strikes shield your life by {0} up to {1}
+					'''
 			}
 
 			DurasteelChainsaw: {
@@ -15785,7 +16095,7 @@ Mods: {
 					'Masterfully forged by the Blacksmith'
 					{0}% increased critical strike chance
 					'''
-				SetBonus: "{0}% increased damage reduction"
+				SetBonus: "{0}% increased damage resistance"
 			}
 
 			DurasteelJackhammer: {
@@ -15815,7 +16125,11 @@ Mods: {
 
 			SteelBlade: {
 				DisplayName: Steel Blade
-				Tooltip: "'Expertly forged by the Blacksmith'"
+				Tooltip:
+					'''
+					'Expertly forged by the Blacksmith'
+					Strikes shield your life by {0} up to {1}
+					'''
 			}
 
 			SteelBow: {
@@ -15841,7 +16155,7 @@ Mods: {
 			SteelHelmet: {
 				DisplayName: Steel Helmet
 				Tooltip: "'Expertly forged by the Blacksmith'"
-				SetBonus: "{0}% increased damage reduction"
+				SetBonus: "{0}% increased damage resistance"
 			}
 
 			SteelPickaxe: {
@@ -16049,19 +16363,12 @@ Mods: {
 				DisplayName: Living Wood Acorn
 				Tooltip:
 					'''
-					Summons a living tree sprout as your chosen familiar
-					You may only have one familiar summoned at a time
-					Right click to select various actions for your familiar
-					Left click to perform your selected action
+					Summons a living tree sprout as your chosen, commandable familiar
+					The Sprout automatically attacks nearby enemies while this is your held weapon
+					[c/c87dff:Left click] to throw a spread of leaves
+					[c/c87dff:Middle click] to rally to the ground near your mouse cursor's position
+					[c/c87dff:Right click] to summon a wave of poisonous roots
 					'''
-
-				FamiliarStage: {
-					Return: Return
-					Rally: Rally
-					Target: Target
-					Attack: Attack
-					Ability: Ability
-				}
 			}
 
 			LivingWoodBoots: {
@@ -16300,7 +16607,7 @@ Mods: {
 
 					Melee: {
 						Name: Melee Focus
-						Description: "{0}% increased damage reduction"
+						Description: "{0}% increased damage resistance"
 					}
 
 					Ranged: {
@@ -16340,7 +16647,7 @@ Mods: {
 				Tooltip:
 					'''
 					Rapidly spins a prismatic scythe all around you
-					Releases damaging terrarium energy all around you on use
+					Releases damaging terrarium energy all around you while spinning
 					'''
 			}
 
@@ -16434,14 +16741,18 @@ Mods: {
 
 			MagicThorHammer: {
 				DisplayName: Thor's Hammer: Magic
-				Tooltip: Right click within your inventory to activate Melee Mode
+				Tooltip:
+					'''
+					Defeating an enemy releases sparks towards other nearby enemies
+					Right click within your inventory to activate Melee Mode
+					'''
 			}
 
 			MeleeThorHammer: {
 				DisplayName: Thor's Hammer: Melee
 				Tooltip:
 					'''
-					Has a chance to stun enemies on hit
+					Every fifth strike stuns the target and grants you brief attack speed
 					Right click within your inventory to activate Ranged Mode
 					'''
 			}
@@ -16453,7 +16764,11 @@ Mods: {
 
 			RangedThorHammer: {
 				DisplayName: Thor's Hammer: Ranged
-				Tooltip: Right click within your inventory to activate Magic Mode
+				Tooltip:
+					'''
+					Gains attack speed for every nearby enemy around you
+					Right click within your inventory to activate Magic Mode
+					'''
 			}
 
 			StrangeCrate: {
@@ -18723,6 +19038,7 @@ Mods: {
 				BeltoftheQuickResponse.DisplayName: Belt of the Quick Response
 				DewCollector.DisplayName: Dew Collector
 				SupportSash.DisplayName: Support Sash
+				BloomWeave.DisplayName: Bloom Weave
 			}
 
 			TrackPlayers: {
@@ -18732,7 +19048,7 @@ Mods: {
 				}
 
 				MusicPlayerDamage.PrefixName: Screamo
-				MusicPlayerDamageReduction.PrefixName: Punk
+				MusicPlayerDamageResistance.PrefixName: Punk
 				MusicPlayerLifeRegen.PrefixName: Soul
 				MusicPlayerMovementSpeed.PrefixName: Funk
 				MusicPlayerNotActivated.DisplayName: Track Player
@@ -18749,7 +19065,7 @@ Mods: {
 				}
 
 				TunePlayerDamage.PrefixName: Metal
-				TunePlayerDamageReduction.PrefixName: Rock
+				TunePlayerDamageResistance.PrefixName: Rock
 				TunePlayerLifeRegen.PrefixName: Jazz
 				TunePlayerMovementSpeed.PrefixName: Disco
 			}
@@ -18852,10 +19168,10 @@ Mods: {
 					}
 
 					Storage: {
-						CantSee: I can’t see anything in here.
+						CantSee: I can't see anything in here.
 						WhatAboutReaping: What about the reaping?
 						StirsWrath: This only stirs my wrath.
-						MuchToKill: But there’s still so much to kill!
+						MuchToKill: But there's still so much to kill!
 					}
 
 					PickedUp: {
@@ -19501,16 +19817,15 @@ Mods: {
 			}
 
 			HarpyStaff: {
-				FamiliarStage_Harpy: {
-					Return: Return
-					Rally: Rally
-					Target: Target
-					Attack: Attack
-					Ability: Ability
-				}
-
 				DisplayName: Harpy Staff
-				Tooltip: ""
+				Tooltip:
+					'''
+					Summons a young harpy as your chosen, commandable familiar
+					The Harpy automatically attacks nearby enemies while this is your held weapon
+					[c/c87dff:Left click] to fire a large piercing arrow
+					[c/c87dff:Middle click] to rally to your mouse cursor's position
+					[c/c87dff:Right click]
+					'''
 			}
 
 			IronBeam: {
@@ -19677,6 +19992,31 @@ Mods: {
 				DisplayName: Salivation
 				Tooltip: Every five hits releases a spread of cursed flame
 			}
+
+			FossilBrick: {
+				DisplayName: Fossil Brick
+				Tooltip: ""
+			}
+
+			FossilBrickWall: {
+				DisplayName: Fossil Brick Wall
+				Tooltip: ""
+			}
+
+			PolishedFossilBlock: {
+				DisplayName: Polished Fossil Block
+				Tooltip: ""
+			}
+
+			PolishedFossilWall: {
+				DisplayName: Polished Fossil Wall
+				Tooltip: ""
+			}
+
+			FossilRestingGround: {
+				DisplayName: Fossil Resting Ground
+				Tooltip: ""
+			}
 		}
 
 		NPCs: {
@@ -19804,6 +20144,25 @@ Mods: {
 					Vicktor: Vicktor
 					Wayland: Wayland
 					Kendall: Kendall
+				}
+
+				Dialogue: {
+					Tracker: That brute {0} is more Barbarian than Tracker! Do you have any idea how many times the oaf asked me to fix that battleaxe of his?!
+
+					Default: {
+						Regular: {
+							Demolitionist: Me and {Demolitionist} have a little routine going: he delivers me metal to smith, and I give him a heart attack by smoking near his explosives on purpose.
+							PartyGirl: I just witnessed {PartyGirl} make a knife out of chocolate that's better than half of my own blades...
+							Merchant: What does that conman {Merchant} think he's doing trying to offer his cheap trash he calls 'weapons'? If you want the real deal, you've come to the right place!
+							BloodMoon: "{?BloodMoon}Don't forget to wipe your blade if you're planning on going out there! I don't care how magical it is, those freaks' blood will rust any metal!"
+							SpecialWeapons: You know all those special weapons you find scattered about the land? I've always wondered just how they were forged in the first place. I'm an old man now, but I've still got a long journey to mastery ahead of me...
+							BladePlace: Every blade's got its place in the world: a signature weapon for a hero, a beloved knife for a chef, or maybe just some gaudy piece of junk hanging from a wall.
+							Corral: Hey brat, corral some people into helping me out at the forge. Blacksmithing ain't a single-man task, and you'll just end up with second-rate junk if you try going solo!
+							# Should probably only appear upon first interaction, but I don't want people to miss it
+							FollowedYou: "'course I followed you here, brat. I crash-coursed you on how to forge and smith weapons for yourself before you arrived here, I'll be damned if I don't get to sit back and watch the ensuing fireworks."
+							Welcome: Welcome! I'm busy workin' on a commission weapon, if you touch anything, consider it sold!
+						}
+					}
 				}
 			}
 
@@ -20003,6 +20362,7 @@ Mods: {
 
 				Census.SpawnCondition: Have any kind of shoe accessory in your inventory ([i/s1:Aglet][i/s1:HermesBoots][i/s1:RocketBoots][i/s1:WaterWalkingBoots] etc.)
 				Button2: Shine Shoes
+				PolishedShoes: There we go, {0}, good as new. It won't last long, but maybe you'll notice some more spring in your step. Make sure to stay safe out there, hero!
 
 				Names: {
 					Alfred: Alfred
@@ -20025,6 +20385,25 @@ Mods: {
 					Stanley: Stanley
 					Winston: Winston
 					Wyatt: Wyatt
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							PartyGirl: Can you believe that {PartyGirl} wanted to throw me a birthday party? I haven't had one in so long!
+							Wizard: Oh my... I think {Wizard} might be even older than I am!
+							Guide: Ah, so {Guide} has been giving you advice this whole time? It's always nice to see a young man appreciate his studies.
+							YoungerYears: In my younger years, I myself was a hero. But after a bad fall, I've since retired. Perhaps if I had better boots back then I would still be a hero today...
+							ProperFootwear: Having proper footwear is no joke, {PlayerName}. Always make sure your shoes are polished and ready for adventure!
+							LearnAlot: You can learn a lot by walking a mile in someone else's boots. If only some of these townsfolk would walk a mile in yours, then they could understand...
+							HowAreYou: How are you doing, {PlayerName}? Are you staying safe out there in the wilds?
+						}
+
+						Gendered: {
+							M: Worry not young man. While the journey may be tough, I have full confidence in your ability!
+							F: Worry not young lady. While the journey may be tough, I have full confidence in your ability!
+						}
+					}
 				}
 			}
 
@@ -20101,6 +20480,19 @@ Mods: {
 					Victor: Victor
 					Yikes: Yikes
 				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Guide: I bet {Guide} has a big juicy brain... not that I would wanna... uh... did you need something?
+							PartyGirl: "{PartyGirl}'s brain would surely taste like candy... Oh uh, hello there!"
+							CantRemember: I can't remember much about my past life... Chemicals and the like were my passion I think; I only get fragments and pieces of the truth. It's saddening at times...
+							LikeOthers: Why am I not like the others...? Oh, I'm sorry, did you need something?
+							MostPeople: Most people don't have the stomach to handle the things I sell. The trick is to not have a stomach at all!
+							ThankYou: I gotta thank you for letting me stick around. Only coming out at night is pretty boring...
+						}
+					}
+				}
 			}
 
 			BlueHag: {
@@ -20147,6 +20539,7 @@ Mods: {
 
 				Census.SpawnCondition: Defeat the {$NPCName.KingSlime}
 				Button2: Supply Ingredients
+				NoIngredients: Looks like you don't have any ingredients in your bag. If you can find enough of an ingredient I'm looking for, I can supply you with new purchasable foods. Some of these dishes will be far more powerful than my usual wares, so keep your eyes peeled for unique ingredients!
 				IngredientInterested: The cook might be interested in this: {0} / {1}
 
 				Names: {
@@ -20170,6 +20563,42 @@ Mods: {
 					Philip: Philip
 					Thomas: Thomas
 					Wolfgang: Wolfgang
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Angler: "{Angler} can be a real brat at times, but as long as he keeps providing me with fresh fish, I won't complain."
+							Dryad: Cooking for {Dryad} is no easy task. She simply refuses to eat any form of meat!
+							WitchDoctor: The last time {WitchDoctor} asked me to cook for him, he requested bugs! This truly is a strange place...
+							Orders: I've got a lot of orders from the other townsfolk right now, make it quick!
+							Survive: How did any of you survive before I arrived? What could you have possibly been eating, dirt?
+							Stuck: I'm stuck with dull knives while you wield weapons of unimaginable power? Give me a break...
+							EmptyStomach: No one should go adventuring on an empty stomach. Eat well, hero!
+							SupplyMe: Supply me with the proper ingredients, and I can make some truly powerful foods for you, hero!
+						}
+					}
+				}
+
+				QuestReward: {
+					ThoriumMod/BlueberryTart: Lovely, just enough blueberries for the job! Thanks, and please enjoy, {PlayerName}!
+					ThoriumMod/GrilledShroom: This crisp morel was just asking to be put in a dish. I hope it's to your liking!
+					ThoriumMod/PricklyJam: Pink pears can be problematic if prepared improperly. Good thing I'm a professional pear pickler!
+					ThoriumMod/QuestionableStew: Well uh... I DID cook it, though I'm not entirely sure you should eat this stuff.
+					# as of implementing it, "{$NPCs.Cook.QuestReward.ThoriumMod/QuestionableStew}" didn't work due to the /, so just duplicate the value from above
+					ThoriumMod/ObjectionableStock: Well uh... I DID cook it, though I'm not entirely sure you should eat this stuff.
+					ThoriumMod/MeanGreenStew: With just the right amount of green, this dish gets real mean. Be careful eating it!
+					ThoriumMod/GunkanMaki: I had to visit a far away land to learn how to make this dish. Hopefully you'll appreciate it!
+					ThoriumMod/MarigoldMintTea: When I was younger, my mother would always greet me with some mint tea after a long, hard day... I miss the simpler times.
+					ThoriumMod/SkyBloomCocktail: Yunno, it's not just called a 'Sky Blue Flower' because of its color. Some say they've fallen from the sky islands themselves long ago.
+					ThoriumMod/BloodyKimchi: Last time I took a bite of this stuff, I started thinking everything was out to get me... but hey, maybe that's what you're looking for?
+					ThoriumMod/BlueCheese: Ah, just what I need to help ripen this cheese! Hopefully this'll offer a little more 'pizazz' to its taste.
+					ThoriumMod/StuffedLifeFruit: I'm honored that you'd trust me with such rare commodities. Hopefully this new recipe suits your fancy!
+					ThoriumMod/ManaDelight: I myself don't know much about the Hallow, it's a rather strange place... but berries are berries, right?
+					Bacon: So the legends are true... The kitchen scholars thought this recipe was lost to time, but it's right in front of me. I can barely contain my excitement to try it out!
+					ThoriumMod/EtherianGrog: I can tell this was written by an ogre... still, the pictures give me a clear idea on how to brew this. Be careful with this stuff, it's highly potent!
+					ThoriumMod/ChiTea: Leaves? You want me to cook some food... with leaves? Well, I don't think these would really work in a salad, so how about some tea instead? I'm sure it will calm you down if you're stressed.
+					ThoriumMod/HotChocolate: These were exactly what I was missing for my special hot chocolate recipe! If you're planning on going somewhere a little chilly, these will warm you right up for sure.
 				}
 			}
 
@@ -20363,6 +20792,9 @@ Mods: {
 
 				Census.SpawnCondition: Defeat [c/4dffb8:{$NPCs.TheGrandThunderBird.DisplayName}]
 				Button2: Sandstorm ({^0:80 Silver;1 Gold})
+				NoMoney: Creating a sandstorm is a very taxing job. I would prefer to have some compensation in the form of money, please.
+				AlreadySandstorm: It seems there is already a sandstorm brewing in the desert, my friend. Be careful out there!
+				SpawnSandstorm: Although I'm only an acolyte, one of the first things we learn is how to create a sandstorm. Beware the creatures that lurk within however...
 
 				Names: {
 					Ahmad: Ahmad
@@ -20386,6 +20818,21 @@ Mods: {
 					Yazata: Yazata
 					Zerzura: Zerzura
 				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							DyeTrader: "{DyeTrader} was interested in dyeing my attire, but his choice of plant dye was 'strange' to say the least."
+							ArmsDealer: Look at {ArmsDealer} over there! He's got an entire arsenal of guns, is that really safe?
+							StrangePeople: We certainly have some strange people around this town, don't we...?
+							BirdShadows: You didn't see any giant bird shadows while you were out in the desert, did you?
+							RefillCanteen: I had originally stopped just to refill my canteen, but you seem like someone who can deal with a real threat!
+							Tale: Have you ever heard tale of the Thunder Birds? Legend says they had long protected our world from cataclysmic threats, before a disagreement between them and three individuals led to their disappearance...
+							TechniqueScroll: If you're interested in the secrets of my people, be sure to purchase a 'Blank Technique Scroll'. They offer great power to those that utilize them well...
+							SeenEvil: I have seen so much evil in my travels... I only hope someone can put a stop to them!
+						}
+					}
+				}
 			}
 
 			DissonanceSeer: {
@@ -20395,7 +20842,7 @@ Mods: {
 
 			Diverman: {
 				DisplayName: Diverman
-				BestiaryFlavorText: The Diverman is a curious adventurer that’s searching for the elusive {$Biomes.DepthsBiome.DisplayName}. He’s willing to sell you some sunken treasures.
+				BestiaryFlavorText: The Diverman is a curious adventurer that's searching for the elusive {$Biomes.DepthsBiome.DisplayName}. He's willing to sell you some sunken treasures.
 
 				TownNPCMood: {
 					Content: I'm doing alright, how about yourself?
@@ -20416,6 +20863,8 @@ Mods: {
 
 				Census.SpawnCondition: Defeat the [c/4dffb8:{$NPCs.QueenJellyfish.DisplayName}]
 				Button2: Air Tank
+				RefillTank: Here you go friend! This air tank will automatically activate when your breath reaches critical level. Come visit me afterwards and I'll refill it free of charge!
+				FullTank: Hmm, your air tank looks full to me... Did you just want to chat? I have all manner of tales to tell!
 
 				Names: {
 					Adin: Adin
@@ -20438,6 +20887,20 @@ Mods: {
 					Sam: Sam
 					Stephen: Stephen
 					Zane: Zane
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							SeaRift: "{?Homeless}Visiting that sea rift again wasn't my best idea... that mutant jellyfish almost ate me whole!"
+							VileCreature: "{?Homeless}Yuck... that vile creature almost got away with eating me! Thank you for saving me, hero."
+							AdventuredDepths: "{?!Homeless}Have you adventured into the aquatic depths yet...? Its choking atmosphere prevents most explorers from entering, but I'm confident you'll find a way around it..."
+							CollectedItems: "{?!Homeless}I've collected many marine items in my travels, hero. Would you like to purchase one?"
+							BottomOcean: "{?!Homeless}Being at the bottom of the ocean for long periods of time has taught me one thing; Always come prepared!"
+							BreathHelmet: "{?!Homeless}You would think it gets hard to breath under this helmet, but really I'm just used to it now."
+							DrinkWater: "{?!Homeless}You ever try to drink a bottle of water, while drowning, to save yourself? I know I have!"
+						}
+					}
 				}
 			}
 
@@ -20485,6 +20948,25 @@ Mods: {
 					Viridis: Viridis
 					Yarrow: Yarrow
 					Zinnia: Zinnia
+				}
+
+				Dialogue: {
+					Cook: I wonder if I can convince {0} to whip me up a salad.
+					BloodMoon0: Why don't you go fetch those seeds yourself you lazy, good for nothing-
+					BloodMoon1: I bet you don't even feel guilty about destroying the natural world to better suit your needs...
+
+					Default: {
+						Regular: {
+							WitchDoctor: Our friend there, {WitchDoctor}, is rather strange isn't he? He speaks in riddles...
+							GatheringSeeds: Gathering seeds is a bigger hassle than you would think. Nearly drowning, almost melting, freezing to- You get the idea.
+							VisitJungle: I often take visits to the jungle. I can understand the aversion to the place, but the creatures within don't seem to hassle me...
+							MotherHerbalist: My mother was a well known herbalist back in the day. She doesn't talk about my father, though. I wonder why?
+							HowToday: How does today find you, {PlayerName}? Make sure to stop and smell the roses!
+							SmallSeed: Even a small seed can grow into a mighty oak! Keep that in mind, {PlayerName}...
+							PowerfulMonsters: Defeating powerful monsters will make it safer for me to venture into different biomes in search of seeds. Check back with me regularly, {PlayerName}!
+							NaturalWorld: The natural world is quite a wonder. Every little place has its own charm. Some more than others!
+						}
+					}
 				}
 			}
 
@@ -20771,6 +21253,7 @@ Mods: {
 				BestiaryFlavorText: An ordinary-looking, if fancy, mirror in the Dungeon. Surely nothing bad will happen if you get a little closer to it, right?
 				Button: Touch
 				WarningFallback: Something is coming!
+				Interact: Before you sits a rather strange mirror. Something seems to be calling out from it...
 			}
 
 			Aquaius: {
@@ -20934,6 +21417,10 @@ Mods: {
 
 				Census.SpawnCondition: Defeat the [c/4dffb8:{$NPCs.BuriedChampion.DisplayName}]
 				Button2: Guardian Angel
+				HasRevivalExhaustion: I'm afraid I can't currently protect you, friend. Give your soul some time to heal, and then come speak to me again.
+				GiveProtection: With these shards, I have imbued you with an incredibly potent shield. Should you take fatal damage, you shall receive my protection for as long as I can hold it. Stay safe out there, my friend.
+				NoPurifiedShards: I require no money to watch over you my friend, but my protection is limited without some Purified Shards. Once you acquire 5, come visit me again.
+				AlreadyProtected: No need to fear my friend, my power is already protecting you. Come back when my power has faded.
 
 				Names: {
 					Algalon: Algalon
@@ -20956,6 +21443,21 @@ Mods: {
 					Yazata: Yazata
 					Yin: Yin
 					Zen: Zen
+				}
+
+				Dialogue: {
+					TheLostCross: Is- Is that my cross? How in the world did you manage to find it? It's been lost for so long...
+
+					Default: {
+						Regular: {
+							Angler: "{Angler} often comes to me in private to discuss things that are bothering him. Such a young age to be in his position..."
+							BloodMoon: "{?BloodMoon}Beware my friend... true evil walks among us this night."
+							AWhile: Ah, it's been a while friend. It is good to see you are well after so long!
+							GrowToday: Whether in body, mind, or spirit, always consider how you may grow today, my friend.
+							Energy: Energy, chi, spirit... it's all the same to me. There is power in all things.
+							PhysicalPower: I have no doubt of your physical power, hero. But sometimes hardship is fought in a battle of will, not strength.
+						}
+					}
 				}
 			}
 
@@ -21048,6 +21550,20 @@ Mods: {
 					Schneider: Schneider
 					Tristan: Tristan
 				}
+
+				Dialogue: {
+					TavernKeepWeaponMaster: "{0}, {1}, and I were gonna start a gym together. You want in?"
+
+					Default: {
+						Regular: {
+							Stylist: Do you think {Stylist} would give a haircut even to a brute like me...?
+							InterestingBeasts: Seen any interesting beasts lurking around lately? Minotaurs? Beholders? Gorgons?
+							Scars: Bear your scars with pride, as each one has a tale to tell... What do your scars say about you, hero?
+							BeastsFallen: Many beasts have fallen to me and my axe, but new ones are always on the prowl. Keep your eyes peeled, kid.
+							ShoulderPad: You'd be surprised how effective a single shoulder pad can be.
+						}
+					}
+				}
 			}
 
 			UFO: {
@@ -21089,6 +21605,8 @@ Mods: {
 
 				Census.SpawnCondition: Defeat the [c/4dffb8:{$NPCs.FallenBeholder.DisplayName}]
 				Button2: Hire Demon ({^0:8 Gold;10 Gold})
+				DemonPresent: "{0} blankly stares through you, as though he's not entirely there..."
+				NoMoney: I see you're lacking in coin. Remedy that and I may just help you out...
 
 				Names: {
 					Bruzo: Bruzo
@@ -21112,6 +21630,23 @@ Mods: {
 					Targup: Targup
 					Viloth: Viloth
 					NoobMaher: Noob Ma'her
+				}
+
+				Dialogue: {
+					HiredDemon: "{$NPCs.WeaponMaster.DemonPresent}"
+					DemonTongue: *So... you've gained the ability to speak in tongues, " + player.name + "? Very fascinating...*
+					NoDemonTongue: Ie... oep'wl vmnjld hrl mfnbnho he iwlmc nj hejvpli, " + player.name + "? Wlgo zmisnjmhnjv...
+
+					Default: {
+						Regular: {
+							Guide: "{Guide} keeps giving me dirty looks... It's not like I carry a doll myself."
+							LongAgo: Long ago, when this world was first taking form, my race reigned supreme. That time has passed it seems...
+							IdleChatter: I'm not one for idle chatter. If you have need of me, make it quick.
+							Obsession: My race's obsession with voodoo dolls has only become rampant just recently. It's truly a fad gone wrong...
+							HaveCoin: Should you have the coin, I would be willing to accompany you in your endeavors...
+							Warrior: A warrior without his weapon stands no chance against the ever-powering threats he must face...
+						}
+					}
 				}
 			}
 
@@ -21164,8 +21699,6 @@ Mods: {
 			AncientSparkPro.DisplayName: Ancient Spark Pro
 			AncientSparkPro2.DisplayName: Ancient Spark
 			AphrodisiacVialPro.DisplayName: Aphrodisiac Vial Pro
-			AquaBoom.DisplayName: Aqua Boom
-			AquaBoomDamage.DisplayName: Aqua Boom Damage
 			AquamarineHookPro.DisplayName: Aquamarine Hook Pro
 			AquamarineStaffPro.DisplayName: Aquamarine Staff Pro
 			AquaPelterPro.DisplayName: Aqua Pelter Pro
@@ -21496,10 +22029,11 @@ Mods: {
 			OldGodSpit.DisplayName: Old God's Spit
 			OldGodSpit2.DisplayName: Old God's Spit
 			QueenTorrent.DisplayName: Whirlpool
-			RagFinish.DisplayName: Rag Finish
-			RagFinish2.DisplayName: Rag Finish
+			RagFinish.DisplayName: Finale
+			RagFinish2.DisplayName: Finale
 			RagFinish3.DisplayName: Finale
 			RagFinish4.DisplayName: Finale
+			RagFinish5.DisplayName: Finale
 			SoulRenderLich.DisplayName: Devastating Soul Render
 			SoulSteal.DisplayName: Soul Pulse
 			ThunderBirdScreech.DisplayName: Screech
@@ -22079,7 +22613,8 @@ Mods: {
 			LootRangPro.DisplayName: Loot-a-Rang
 			LovegunPro.DisplayName: Lovegun Pro
 			MageHandPro.DisplayName: Mage Hand Pro
-			MagicThorHammerPro.DisplayName: Magic Thor Hammer Pro
+			MagicThorHammerPro.DisplayName: Thor's Hammer - Magic
+			MagicThorHammerPro2.DisplayName: Thor's Hammer - Magic
 			MantisPunchPro.DisplayName: Mantis Shrimp Punch
 			MantisPunchPro2.DisplayName: Mantis Shrimp Punch
 			MarineCatcherBobber.DisplayName: Marine Catcher Bobber
@@ -22497,7 +23032,8 @@ Mods: {
 			SpringHookPro.DisplayName: Spring Hook
 			Spud.DisplayName: Spud
 			Spud2.DisplayName: Spud2
-			SSDevastatorPro.DisplayName: S S Devastator Pro
+			SSDevastatorPro.DisplayName: S. S. Devastator
+			SSDevastatorPro2.DisplayName: S. S. Devastator
 			StalagmitePro.DisplayName: Stalagmite Pro
 			StalagmitePro2.DisplayName: Stalagmite Pro2
 			StarTrailPro.DisplayName: Star Trail
@@ -22723,8 +23259,7 @@ Mods: {
 			TitaniumStaffPro.DisplayName: Titanium Staff Pro
 			TitaniumStaffPro2.DisplayName: Titanium Staff Pro2
 			TitanJavelinPro.DisplayName: Titan Javelin Pro
-			TitanPulse.DisplayName: Titan Pulse
-			TitanPulse2.DisplayName: Titan Pulse2
+			TitanSwordPro.DisplayName: Titan Sword
 			ToothOfTheConsumerPro.DisplayName: Tooth Of The Consumer Pro
 			TorpedoPro.DisplayName: Torpedo Pro
 			TorpedoPro2.DisplayName: Torpedo Pro2
@@ -22888,8 +23423,10 @@ Mods: {
 			OmniCannonPro2.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro3.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro4.DisplayName: "{$Items.OmniCannon.DisplayName}"
-			OmegaPro2.DisplayName: Omega Pro2
+			OmegaPro2.DisplayName: Omega
 			LodestoneSluggerPro.DisplayName: Lodestone Slugger
+			DraconicMagmaStaffPro2.DisplayName: Draconic Magma Staff
+			HarpyStaffPro3.DisplayName: Harpy Staff Pro3
 		}
 
 		Tiles: {
@@ -23251,12 +23788,17 @@ Mods: {
 				}
 
 				ShowDRShieldIcon: {
-					Label: Show Damage Reduction Shield
-					Tooltip: Toggle the display of the damage reduction icon
+					Label: Show Damage Resistance Shield
+					Tooltip: Toggle the display of the damage resistance icon
+				}
+
+				DRShieldDisplayStyle: {
+					Label: Damage Resistance Shield Display Style
+					Tooltip: Whether the damage resistance icons displays damage taken or total damage resistance
 				}
 
 				DRShieldOffsetY: {
-					Label: Damage Reduction Shield Y Offset
+					Label: Damage Resistance Shield Y Offset
 					Tooltip: ""
 				}
 
@@ -23437,6 +23979,20 @@ Mods: {
 					ToggleAllOff: Toggle All Off
 				}
 			}
+
+			DRShieldDisplayStyle: {
+				Tooltip: ""
+
+				DamageTaken: {
+					Label: Damage Taken
+					Tooltip: ""
+				}
+
+				TotalDamageResistance: {
+					Label: Total Damage Resistance
+					Tooltip: ""
+				}
+			}
 		}
 
 		RecipeGroups.Any: "{0} {1}"
@@ -23455,7 +24011,6 @@ Mods: {
 			Normal: Normal
 			HibernationCharm: Hibernation Charm
 			SoundDevice: Sound Device
-			OmniShield: Omni Shield
 			SpearTip: Spear Tip
 			SoulStorage: Soul Storage
 			LifeGuard: Life Guard
@@ -23512,14 +24067,17 @@ Mods: {
 			Tracker.ContractCompletedNotification: Tracker contract completed: {0}
 
 			InformationalIcons: {
-				Endurance: {
+				DamageResistance: {
 					Text:
 						'''
-						Total: {0}% damage reduction
-						Vanilla: {1}%
-						Thorium: {2}%
+						{0}x Damage Taken
+						Damage is reduced by {1}%, then divided by {2}%
 						'''
-					Extra: ({0}% before cap)
+					TextAlt:
+						'''
+						{0}% Total Damage Resistance
+						Damage is reduced by {1}%, then divided by {2}%
+						'''
 				}
 
 				Healer: {
@@ -23674,6 +24232,68 @@ Mods: {
 			HealStreak: "{0} life heal streak"
 			CloseCall: Close call
 			Freebie: Freebie!
+		}
+
+		GlobalDialogue: {
+			Merchant0_M: Ah, a man of music! How well can you carry a tune?
+			Merchant0_F: Ah, a woman of music! How well can you carry a tune?
+			Merchant1: You know, people would pay good money for quality music like yours. Care to hear my business proposition...?
+			Merchant2: In my younger years I was quite the experienced bard too! I've since left that behind me, though.
+			Nurse0: Are you sure you really need my help healing you and your allies? You seem to have it under control...
+			Nurse1: Another healer in town? Ugh, this will be bad for business...
+			Mechanic0: Say, if you're going to explore the dungeon, keep an eye out for this bizarre mirror. I only caught a glance at it while tied up, but it gave me serious heebie-jeebies...
+			Mechanic1: How I got kidnapped in the first place? One of their guys had crazy illusion magic, had me convinced I was being brought in to help install some new lighting!
+			Pirate0: Aye, so the legends be true... A great and terrible beast lurks beneath the depths, matey. Best if you go and handle it, eh?
+			Pirate1: Aye, I once saw a sea demon risin' from those depths. Somethin' dark, somethin' ancient, somethin'... uhh... You gonna buy somethin'?!
+			SkeletonMerchant0: Got a special deal for ya, straight from this poor lot who wandered into that old Bat's lair unprepared.
+			SkeletonMerchant1: You see lots when you wander these caverns, y'know? Other day I stumbled upon this chamber absolutely drenched in blood! Sight shook me to my bones, I'll tell you what!
+			Angler0: I couldn't believe my eyes when I saw {0} walk into town! Now I can lounge back and let HIM do all the cooking!
+
+			DreamEater: {
+				Angler0: Yeah, yeah, everyone's going crazy over your 'saving the world' thing. But have you saved the 200 fancy fish I've asked for? If not then it's back to work, minion!
+				Angler1: "'Ocean Essences', huh? Do you think if I have enough, I'll become the Supreme God-Emperor of all Fishkind?! I've got a new quest for you, Supreme Helper Minion! Get for me 100 MILLION of those Ocean thingies, pronto!"
+				ArmsDealer: Peace is all fine and dandy, but what am I supposed to use as target practice now?!
+				Blacksmith: Heh, I told you from day one, brat: I came here to watch the fireworks, and you sure delivered.
+				Clothier: Ever since you freed me from my curse, I figured you were tailor-made for this whole hero business.
+				Cobbler: I can't believe it, never in a million years... But look at you, standing so triumphantly! Ha ha hah! Congratulations, but more importantly: thank you, from the bottom of my heart, hero. Thanks to your incredible bravery, an old friend of mine can rest easy now...
+				ConfusedZombie: I barely remember anything from before I died, but that doesn't mean I can't make new memories. I'll be sure to remember your victory for as long as this body can move!
+				Cook: I could see the battle from here. To think you would risk your life to save us from something as overwhelming as... that. Take a seat kid, I'll cook your favorite meal - it's on me.
+				Cyborg: Simply incredible. I had calculated your odds of survival at less than 0.001% against those creatures and yet here you stand. Truly the will of man is a thing of wonder.
+				Demolitionist: What a series of fireworks that purple guy let out! Can't help but take it as a challenge; one pyrotechnics show that'll blow your socks off, comin' right up!
+				DesertAcolyte: It seems I was right to place my trust in you, my friend. You've protected us from every threat that arose, and for that, I'm truly grateful. Maybe now I can finally relax a little.
+				Diverman: Not bad, kid... Not bad at all. Hopefully you've had fun during all of your adventures out there. I guess you could say I've always been keeping an eye on you.
+				Druid: Normally I'd say something like, 'nature finds a way', but I'm not even sure if Mother Nature could survive if you failed to stop those spirits' carnage... Please take these lilies, in gratitude for your courage!
+				Dryad: To think a threat even more dangerous than the Moon Lord existed out there... It makes me wonder what else lies beyond what we see. Let's not worry about that for now though, {PlayerName}, we should celebrate your victory!
+				DyeTrader: Ah... must you keep that crown above your head, darling? The colors are rich, but its aesthetic is... garish.
+				GoblinTinkerer: I thought for sure we were all doomed when those creatures emerged so I jumped the gun on a confession of mine. It ended up working out though, so maybe I'm glad we almost all died!
+				Golfer: I'd say that battle looked like a hole in one to me, {PlayerName}. Maybe you can finally relax after all that ceaseless fighting and play some golf with me; What do you say?
+				Guide: Congratulations on your victory! I'm sure you've already noticed, but each of the primordial spirits left behind part of their essence over the domain they control after you defeated them. They're as powerful as they sound, and you can make some extremely potent gear with them. As always, I can help you see what you can craft with them!
+				Mechanic: It seems like things are gonna be a lot more peaceful from here on out. Maybe now I can finally focus on my machines... and maybe someone special to me.
+				Merchant: Amazing work, friend! I sold off all my 'end of the world' merchandise, and now thanks to you, I can actually live long enough to kick back and enjoy the benefits!
+				Nurse: I assume that you won't be having too many injuries from here on out? Shame, there goes my greatest money maker.
+				OldMan: I see you're quite the curious person... Thought I might say something interesting, hm? Well savor your victory for now. Our true master will return one day, and when he does, this world will know death once more.
+				Painter: Not another word, {PlayerName}! I'm already starting my newest masterpiece: a capturing of your stupendous battle!
+				PartyGirl_M: That crown! Does that mean you're now the KING OF THE UNIVERSE?! Do you know what this calls for?! The greatest coronation party EVER!!
+				PartyGirl_F: That crown! Does that mean you're now the QUEEN OF THE UNIVERSE?! Do you know what this calls for?! The greatest coronation party EVER!!
+				Pirate: Best be reckonin' that travelin' the seven seas will be smoother sailin' than a newborn's behind now that the Lady High Tide has been quell'd... And prob'ly high time for this ol' swashbuckler to set voyage for a new adventure!
+				Princess: Thank you, {PlayerName}, from the bottom of my heart. It's thanks to you that my subjects and I can enjoy peace and prosperity once more. You're my knight in shining armor!
+				SantaClaus_M: If saving the world doesn't make you a good boy, then I don't know what does. No coal for you this year!
+				SantaClaus_F: If saving the world doesn't make you a good girl, then I don't know what does. No coal for you this year!
+				SkeletonMerchant: Take a gander at that crown above your head! Just which poor sap did you nab that from?
+				Spiritualist: From the moment we first spoke I sensed something special within you. Your spirit exudes an incredible energy, one that I'm honored to have witnessed. Stay golden my friend.
+				Steampunker: An endless source of fire and water fell from those creatures you say? Oy, that sounds like a great way to generate some steam!
+				Stylist: Wasn't aware the primordial forces of Terraria had a sense of humor. 'I saved the world and all I got was this gaudy crown' and all that, right hun?
+				DD2Bartender: Well now. Even back in Etheria I haven't seen a hero defend their home with such bravery and tenacity before. Maybe you do measure up after all.
+				TaxCollector: I see that fancy crown above your head, alright. Bah! You already acted like a despot, now you have the looks to back it up. Just separate me from my lovely gold and leave!
+				Tracker: A reality-ending nightmare entity, kid? You certainly don't cut corners, there's no way I can top that!
+				TravellingMerchant: Hey, I'm back in town! Did I miss anything exciting...?
+				Truffle: I would have never seen the things I've seen recently if I had stayed underground, so thank you for that wonderful - and totally not at all terrifying - show!
+				WeaponMaster0: I was exiled from my people when I chose to side with your kind. They thought me foolish, placing faith in those that dwelled above. I'm sure they're feeling rather foolish themselves after what you've just accomplished. Well done, {PlayerName}.
+				WeaponMaster1: "{0} blankly stares through you... though you swear he's got a small smile..."
+				WitchDoctor: Heroism inspires legends, legends inspire heroism.
+				Wizard: Everyone is quite lively right now! I'm so glad all of you remembered that today was my birthday!
+				BestiaryGirl: Okay, like, wait. One more time. You say there were three of them? Okay yeah, and what did they look like exactly? Like, for real? This bestiary entry is gonna really test my drawing skills, huh?
+			}
 		}
 	}
 }

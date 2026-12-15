@@ -1,5 +1,222 @@
 Mods: {
 	ThoriumMod: {
+		Achievements: {
+			ALotARangAchievement: {
+				FriendlyName: A-Lot-a-rang
+				Description: Collect {0} items using a loot-a-rang found from chests deep underground.
+			}
+
+			AMarblelousVictoryAchievement: {
+				FriendlyName: A Marblelous Victory
+				Description: Defeat the {$NPCs.BuriedChampion.DisplayName}, a peerless warrior thought to be lost to the annals of time.
+			}
+
+			BadBloodAchievement: {
+				FriendlyName: Bad Blood
+				Description: Discover a mysterious bloodstained chamber hidden deep underground.
+			}
+
+			BasicLichAchievement: {
+				FriendlyName: Basic Lich
+				Description: Defeat the {$NPCs.Lich.DisplayName}, the cadaveric disciple to the defiler of life.
+			}
+
+			BeheldAndFelledAchievement: {
+				FriendlyName: Beheld and Felled
+				Description: Defeat the {$NPCs.FallenBeholder.DisplayName}, an eldritch scourge from another dimension.
+			}
+
+			ChiefOfStaffAchievement: {
+				FriendlyName: Chief of Staff
+				Description: Obtain a healing streak of {0} or above.
+			}
+
+			DownForTheViscountAchievement: {
+				FriendlyName: Down for the Viscount
+				Description: Defeat the {$NPCs.Viscount.DisplayName}, the oversized despot of the caverns.
+			}
+
+			EarlyThunderBirdAchievement: {
+				FriendlyName: Early (Thunder) Bird
+				Description: Defeat {$NPCs.TheGrandThunderBird.DisplayName} within {0} real-world minutes of entering a newly-generated world.
+			}
+
+			EventHorizonAchievement: {
+				FriendlyName: Event Horizon
+				Description: Trap {0} or more enemies in a single black hole simultaneously.
+			}
+
+			FlowerPlowerAchievement: {
+				FriendlyName: Flower Plower
+				Description: Defeat {$NPCs.CorpseBloom.DisplayName}, a noxious flora prowling the underground jungle.
+			}
+
+			FullEnsembleAchievement: {
+				FriendlyName: 全员合奏
+				Description: 同时让所有的吟游诗人咒音增幅激活。
+			}
+
+			FullUpAchievement: {
+				FriendlyName: Full Up
+				Description: Attain the maximum inspiration and movement speed possible without accessories or buffs.
+			}
+
+			GettingToTheCoreAchievement: {
+				FriendlyName: 深入核心
+				Description: 制作一个元素核心，由整颗行星分量的金属熔铸的合金。
+			}
+
+			GoneButNotForgottenAchievement: {
+				FriendlyName: Gone, But Not Forgotten
+				Description: Defeat the {$NPCs.ForgottenOne.DisplayName}, the nightmarish being lurking in the deepest depths.
+			}
+
+			GuardianAngelAchievement: {
+				FriendlyName: Guardian Angel
+				Description: Save an ally with a healing spell just before they die.
+			}
+
+			GutBusterAchievement: {
+				FriendlyName: Gut Buster
+				Description: Supply the {$NPCs.Cook.DisplayName} with every possible ingredient he could use.
+			}
+
+			HellOfAFindAchievement: {
+				FriendlyName: Hell of a Find
+				Description: Discover a scarlet chest in the deepest, magma-filled levels underground and open its contents.
+			}
+
+			HitTheBeatAchievement: {
+				FriendlyName: Hit the Beat
+				Description: Defeat an enemy in a single blow with a fully powered-up big instrument.
+			}
+
+			HomeTurfAchievement: {
+				FriendlyName: Home Turf
+				Description: Plant and grow an exotic tree on astroturf.
+			}
+
+			ImagineAchievement: {
+				FriendlyName: Imagine...
+				Description: Wear {0} pairs of shoes on your one pair of legs. Somehow.
+			}
+
+			JellyfishJamboreeAchievement: {
+				FriendlyName: Jellyfish Jamboree
+				Description: Defeat the {$NPCs.QueenJellyfish.DisplayName}, the mutant matriarch of all jellyfish.
+			}
+
+			KeepingTrackAchievement: {
+				FriendlyName: Keeping Track
+				Description: Complete all the monster contracts given by the {$NPCs.Tracker.DisplayName}.
+			}
+
+			MakeItRainAchievement: {
+				FriendlyName: Make it Rain
+				Description: Collect over {0} platinum using money-generating items.
+			}
+
+			MakingGreatStridesAchievement: {
+				FriendlyName: Making Great Strides
+				Description: Defeat a {$NPCs.BoreanStrider.DisplayName}, a gargantuan spider that appears only in the harshest blizzards.
+			}
+
+			MirrorMatchAchievement: {
+				FriendlyName: Mirror Match
+				Description: Defeat the {$NPCs.Illusionist.DisplayName}, an arcane artificer lurking from a mirrored dimension.
+			}
+
+			MonsterMashAchievement: {
+				FriendlyName: Monster Mash
+				Description: Defeat {$NPCs.PatchWerk.DisplayName}, a monstrous amalgamate of the bloodstained night.
+			}
+
+			NewKidsOnTheBlockAchievement: {
+				FriendlyName: New Kids on the Block
+				Description: Have all the newly available town NPCs living in your world.
+			}
+
+			NoSwingWastedAchievement: {
+				FriendlyName: No Swing Wasted
+				Description: Defeat a boss using only sheath strikes.
+			}
+
+			OooSparklyAchievement: {
+				FriendlyName: Ooo! Sparkly!
+				Description: Mine your first nugget of strange, unknown ore.
+			}
+
+			PainInTheGlassAchievement: {
+				FriendlyName: Pain in the Glass
+				Description: Get fooled by a mischievous mirror's fake items {0} times.
+			}
+
+			PrivateCollectionAchievement: {
+				FriendlyName: Private Collection
+				Description: Collect one of every painting in the Thorium Mod.
+			}
+
+			RagnarokedTheHouseAchievement: {
+				FriendlyName: Ragnaröked the House
+				Description: Defeat every boss and mini-boss in the Thorium Mod.
+			}
+
+			SaviorOfTerrariaAchievement: {
+				FriendlyName: Savior of Terraria
+				Description: Stop {$Common.ThePrimordials}, trio of reality-tearing menaces, and save Terraria.
+			}
+
+			ShockAndCawAchievement: {
+				FriendlyName: Shock and Caw
+				Description: Defeat {$NPCs.TheGrandThunderBird.DisplayName}, the stunning overseer of the desert skies.
+			}
+
+			TheBestYouCanBeAchievement: {
+				FriendlyName: The Best You Can Be
+				Description: Obtain and consume every permanent boost, both familiar and new.
+			}
+
+			TookForGraniteAchievement: {
+				FriendlyName: Took for Granite
+				Description: Defeat the {$NPCs.GraniteEnergyStorm.DisplayName}, a supercharged anomaly energizing the granite caves.
+			}
+
+			ToolsOfTheTradeAchievement: {
+				FriendlyName: Tools of the Trade
+				Description: Obtain and learn every secret thrower technique.
+			}
+
+			UseYourImaginationAchievement: {
+				FriendlyName: Use Your Imagination
+				Description: Craft an inspiration fragment out of fallen stars and thorium, and consume it.
+			}
+
+			UtterlyFinishedOffAchievement: {
+				FriendlyName: Utterly Finished Off
+				Description: Defeat the {$NPCs.StarScouter.DisplayName}, a sightseer from a far away planet.
+			}
+
+			WaterYouExpectingAchievement: {
+				FriendlyName: Water You Expecting?
+				Description: Delve into the aquatic depths under the ocean, and find a lost treasure chest.
+			}
+
+			WaveDasherAchievement: {
+				FriendlyName: Wave Dasher
+				Description: Discover and consume your first crystal wave under the ocean.
+			}
+
+			WorldlyAffairAchievement: {
+				FriendlyName: Worldly Affair
+				Description: Obtain and use a world engine to change the difficulty of the world.
+			}
+
+			YouMustBeJokingAchievement: {
+				FriendlyName: You Must Be Joking...
+				Description: Use a world engine when it doesn't matter. You know the button is right there, right?
+			}
+		}
+
 		Announcements: {
 			WorldEngineChange: 世界难度已改为{0}。
 			LodestoneWarning1: 你的世界已散播地脉矿！
@@ -235,7 +452,7 @@ Mods: {
 
 			BeetleCarapace: {
 				DisplayName: 甲虫甲壳
-				Description: 增加{0}%伤害减免并可以反弹伤害
+				Description: 增加{0}%伤害抗性并可以反弹伤害
 			}
 
 			BlightFever: {
@@ -433,9 +650,9 @@ Mods: {
 				Description: 治疗法术会额外治疗{0}点生命值
 			}
 
-			AuraDamageReduction: {
-				DisplayName: 光环: 伤害减免
-				Description: 伤害减免增加{0}%
+			AuraDamageResistance: {
+				DisplayName: 光环: 伤害抗性
+				Description: 伤害抗性增加{0}%
 			}
 
 			BloodBoost: {
@@ -480,7 +697,7 @@ Mods: {
 
 			CrystalWishBuff: {
 				DisplayName: 水晶之愿
-				Description: 伤害减免增加{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			Cured: {
@@ -520,12 +737,13 @@ Mods: {
 
 			DreamMegaphoneBuff: {
 				DisplayName: 梦想扩音器
-				Description: 伤害增加20%
+				Description: 伤害增加{0}%
 			}
 
 			DreamMegaphoneDebuff: {
 				DisplayName: 梦想扩音器
-				Description: 所受伤害增加40%
+				Description: ""
+				Effect: 伤害抗性降低{0}%
 			}
 
 			DreamWeaversHoodDebuff: {
@@ -558,7 +776,7 @@ Mods: {
 				Description: 所受到的光辉伤害增加{0}点
 			}
 
-			ForgottenCrossNecklaceBuff: {
+			TheLostCrossBuff: {
 				DisplayName: 神圣之御
 				Description: 防御增加{0}点
 			}
@@ -625,7 +843,7 @@ Mods: {
 
 			MarrowScepterBuff: {
 				DisplayName: 骨质盔甲
-				Description: 伤害减免增加{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			Mortality: {
@@ -650,7 +868,7 @@ Mods: {
 
 			ProtectiveEnergy: {
 				DisplayName: 能量庇护
-				Description: 伤害减免增加5%
+				Description: 伤害抗性增加{0}%
 			}
 
 			QuickRecovery: {
@@ -660,7 +878,7 @@ Mods: {
 
 			SerpentsBubbleWandBuff: {
 				DisplayName: 海蛇泡泡
-				Description: 生命恢复速率增加，伤害减免增加{0}%
+				Description: 生命恢复速率增加，伤害抗性增加{0}%
 			}
 
 			ShieldDroneBeaconBuff: {
@@ -686,7 +904,7 @@ Mods: {
 
 			SpiritualistProtectionBuff: {
 				DisplayName: 庇护: 守护
-				Description: 伤害减免增加{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			SpiritualistRecoveryBuff: {
@@ -1220,7 +1438,7 @@ Mods: {
 
 			RapierBuff: {
 				DisplayName: 防守姿态
-				Description: 所受伤害降低{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			RealityBearer: {
@@ -1240,7 +1458,7 @@ Mods: {
 
 			YoyoProtectionBuff: {
 				DisplayName: 悠悠庇护
-				Description: 你所受到的下次攻击的伤害会降低{0}%
+				Description: 你对下次攻击的伤害抗性增加{0}%
 			}
 
 			YoyoProtectionDebuff: {
@@ -1540,7 +1758,7 @@ Mods: {
 
 			VampiresCurseBuff: {
 				DisplayName: 吸血鬼之咒
-				Description: 你被强行变成了一只虚弱的蝙蝠！
+				Description: 你被强行变成了一只毫无防御的蝙蝠！
 			}
 
 			WarmongerBuff: {
@@ -1723,8 +1941,8 @@ Mods: {
 			}
 
 			DamageReduction: {
-				DisplayName: 伤害减免
-				Tooltip: 受到的伤害降低{0}%
+				DisplayName: 伤害抗性
+				Tooltip: 伤害抗性增加{0}%
 			}
 
 			Defense: {
@@ -2356,15 +2574,6 @@ Mods: {
 					'''
 					让诱人的种子传播扩散
 					伤害敌怪会获得短暂的生命恢复
-					'''
-			}
-
-			BloomWeave: {
-				DisplayName: 繁花布
-				Tooltip:
-					'''
-					“这块布的质量不像你见过的任何东西”
-					[c/70DB93:获取方式：世纪之花/世纪之花宝藏袋掉落]
 					'''
 			}
 
@@ -3702,7 +3911,7 @@ Mods: {
 				DisplayName: 恐惧驱散者
 				Tooltip:
 					'''
-					降低{0}%所受伤害
+					伤害抗性增加{0}%
 					敌怪不太可能瞄准你
 					'''
 			}
@@ -4743,7 +4952,8 @@ Mods: {
 					'''
 					“注入永恒的血液”
 					敌怪更有可能以你为目标
-					{0}%概率完全抵消到来的伤害
+					增加{0}%伤害抗性
+					{1}%概率抵消到来的伤害
 					'''
 			}
 
@@ -4771,7 +4981,8 @@ Mods: {
 				Tooltip:
 					'''
 					“注入永恒的血液”
-					增加{0}%移动速度
+					增加{0}%伤害抗性
+					增加{1}%移动速度
 					'''
 			}
 
@@ -4785,7 +4996,7 @@ Mods: {
 				Tooltip:
 					'''
 					“注入永恒的血液”
-					增加{0}%伤害减免
+					增加{0}%伤害抗性
 					'''
 				SetBonus: 最大生命值增加{0}
 			}
@@ -5370,7 +5581,7 @@ Mods: {
 				DisplayName: 甲虫冲击波
 				Tooltip:
 					'''
-					开火时会增加{0}%伤害减免
+					开火时会增加{0}%伤害抗性
 					开火时会降低{1}%移动速度
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
@@ -5424,7 +5635,7 @@ Mods: {
 				DisplayName: 爆炸盾
 				Tooltip:
 					'''
-					所受伤害降低{0}%
+					伤害抗性增加{0}%
 					免疫敌怪击退且敌怪更有可能攻击你
 					每{1}秒，受到伤害会在你周围释放一场不稳定的爆炸
 					爆炸伤害与你的防御相关
@@ -5441,7 +5652,7 @@ Mods: {
 				Tooltip:
 					'''
 					你的悠悠球伤害会造成霜冻并有概率冻结敌怪
-					用悠悠球对敌怪造成伤害会提供你{0}%伤害减免，直到受击
+					用悠悠球对敌怪造成伤害会提供你{0}%伤害抗性，直到受击
 					此效果在保护你后必须花{1}秒重新充能
 					'''
 			}
@@ -5550,8 +5761,8 @@ Mods: {
 				Tooltip:
 					'''
 					“这款披风的结构旨在引导你度过艰难的日子”
-					你随时间获取至多{0}%伤害减免
-					受击时会将此加成变为-{1}%伤害减免
+					你随时间获取至多{0}%伤害抗性
+					受击时会将此加成变为-{1}%伤害抗性
 					当此加成高于{2}%时，你会获得至多{3}点生命恢复并能阻挡{4}次伤害性攻击
 					'''
 			}
@@ -5774,7 +5985,7 @@ Mods: {
 				Tooltip:
 					'''
 					“这东西OOONNN!?~”
-					相反，它会增加40%你所受的伤害，持续30秒
+					每个受增幅的玩家降低{0}%伤害抗性，持续{1}秒，至多-{2}%
 					'''
 			}
 
@@ -6153,7 +6364,7 @@ Mods: {
 
 			HeartOfStone: {
 				DisplayName: 岩石之心
-				Tooltip: 你的防御会随你在世界中的深度增加
+				Tooltip: 你在地下越深，增加的防御越多
 			}
 
 			HeartOfTheJungle: {
@@ -6176,7 +6387,7 @@ Mods: {
 				DisplayName: 天国之门
 				Tooltip:
 					'''
-					快速释放天国武器风暴，用“神圣之怒”短暂祝福击中的敌怪
+					快速释放天国武器风暴，用“{$Buffs.HolyGlare.DisplayName}”短暂祝福击中的敌怪
 					受神圣之怒影响的敌怪所受伤害增加{0}%
 					'''
 			}
@@ -6760,7 +6971,7 @@ Mods: {
 					“一个人应当小心内心的贪婪”
 					所有攻击使敌怪掉落更多金
 					击中的敌怪会掉落额外钱币
-					受到的伤害增加{0}%
+					伤害抗性降低{0}%
 					'''
 			}
 
@@ -6908,7 +7119,7 @@ Mods: {
 
 			Saba: {
 				DisplayName: 圣剑
-				Tooltip: 发射双子眼光束
+				Tooltip: 每五次击中释放激光束
 			}
 
 			SacredHeart: {
@@ -6924,7 +7135,7 @@ Mods: {
 				DisplayName: 沙罩袋
 				Tooltip:
 					'''
-					用悠悠球伤害敌怪会提供你{0}%伤害减免，直到受击
+					用悠悠球伤害敌怪会提供你{0}%伤害抗性，直到受击
 					此效果在保护你后必须重新充能{1}秒
 					'''
 			}
@@ -7853,7 +8064,7 @@ Mods: {
 					'''
 					“变得像潮汐一样势不可挡”
 					增加{0}%近战伤害
-					增加{1}%伤害减免
+					增加{1}%伤害抗性
 					生命再生增加{2}
 					每{3}秒产生一个漂浮球
 					每颗球会增加{4}%防御
@@ -8725,7 +8936,11 @@ Mods: {
 
 			AquaiteScythe: {
 				DisplayName: 海波镰刀
-				Tooltip: 快速在你周围旋转一把海波镰刀
+				Tooltip:
+					'''
+					快速在你周围旋转一把海波镰刀
+					旋转时你可以在水中自由移动
+					'''
 			}
 
 			ArchangelHeart: {
@@ -8892,7 +9107,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一根由骨头制作的棒子
-					每次挥舞首次击中有概率释放一颗燃烧骨头
+					伤害敌怪时定期释放燃烧骨头
 					'''
 			}
 
@@ -8944,7 +9159,7 @@ Mods: {
 					'''
 					按下“{$Keybinds.ArmorAbility.DisplayName}”键会消耗{0}魔力在你的光标周围召唤一个大型光环
 					光环接触的队友会获得伤害，伤害减免，防御和生命恢复的提升
-					光环接触的敌怪会受到神圣之怒且受到所有来源的伤害增加{1}%
+					光环接触的敌怪会受到“{$Buffs.HolyGlare.DisplayName}”且受到所有来源的伤害增加{1}%
 					'''
 			}
 
@@ -8994,11 +9209,7 @@ Mods: {
 
 			ChristmasCheer: {
 				DisplayName: 圣诞祝福
-				Tooltip:
-					'''
-					快速在你周围旋转圣诞节的意志
-					挥舞时释放一道无害但冻结的冰锥
-					'''
+				Tooltip: 在你周围旋转圣诞意志，会试图冻结附近敌怪
 			}
 
 			CleansingWaterPouch: {
@@ -9230,7 +9441,7 @@ Mods: {
 					降低{0}%非光辉伤害
 					增加{1}%光辉伤害
 					增加{2}%光辉暴击率
-					增加{3}%伤害减免
+					增加{3}%伤害抗性
 					治疗法术会额外治疗{4}点生命值
 					'''
 			}
@@ -9242,6 +9453,7 @@ Mods: {
 					降低{0}%非光辉伤害
 					增加{1}%光辉伤害
 					增加{2}%光辉暴击率
+					增加{3}%伤害抗性
 					生命再生速率增加
 					'''
 				SetBonus: 受到伤害会治疗附近队友所受伤害{0}%的生命值
@@ -9254,9 +9466,10 @@ Mods: {
 					降低{0}%非光辉伤害
 					增加{1}%光辉伤害
 					增加{2}%光辉暴击率
-					降低{3}%魔力消耗
-					增加{4}%移动速度
-					治疗法术会额外治疗{5}点生命值
+					增加{3}%伤害抗性
+					降低{4}%魔力消耗
+					增加{5}%移动速度
+					治疗法术会额外治疗{6}点生命值
 					'''
 			}
 
@@ -9282,10 +9495,9 @@ Mods: {
 				DisplayName: 追忆十字项链
 				Tooltip:
 					'''
-					治疗法术会增加被治疗目标{0}点防御，持续{1}秒
+					{$Items.TheLostCross.Tooltip@0}
 					延长受伤后的无敌帧时间
 					'''
-				FluffTooltip: “让你想起一位老朋友……”
 			}
 
 			Gauze: {
@@ -9321,14 +9533,18 @@ Mods: {
 				DisplayName: 圣神祝福
 				Tooltip:
 					'''
-					发射一道光脉冲，用“神圣之怒”祝福敌怪
+					发射一道光脉冲，用“{$Buffs.HolyGlare.DisplayName}”祝福敌怪
 					对受到神圣之怒敌怪造成的伤害增加{0}%
 					'''
 			}
 
 			HallowedScythe: {
 				DisplayName: 神圣镰刀
-				Tooltip: 快速在你周围旋转一把神圣镰刀
+				Tooltip:
+					'''
+					快速在你周围旋转一把神圣镰刀
+					对敌怪短暂施加“{$Buffs.HolyGlare.DisplayName}”，让它们受到的伤害增加{0}%
+					'''
 			}
 
 			HeadMirror: {
@@ -9638,7 +9854,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一根水晶棍棒
-					每次旋转首次击中会释放一阵水晶
+					伤害敌怪时定期释放一阵水晶
 					'''
 			}
 
@@ -9717,7 +9933,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一根神秘棍棒
-					每次旋转首次击中敌怪会治疗附近队友
+					伤害敌怪时会定期治疗附近队友
 					'''
 			}
 
@@ -10238,8 +10454,8 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一把血镰刀
-					释放吸血的双重脉冲
 					直接造成伤害时会为你附近队友的攻击注入生命偷取特性
+					伤害敌怪时定期释放可以偷取生命力的血液
 					'''
 			}
 
@@ -10248,14 +10464,18 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一把带负面效果的镰刀
-					释放腐化火焰的双重脉冲
 					直接造成伤害时会为你附近队友的攻击注入暗夜能量
+					伤害敌怪时定期释放腐化火焰
 					'''
 			}
 
 			TrueHallowedScythe: {
 				DisplayName: 真·神圣镰刀
-				Tooltip: 快速在你周围旋转一把附魔镰刀
+				Tooltip:
+					'''
+					快速在你周围旋转一把附魔镰刀
+					对敌怪短暂施加“{$Buffs.HolyGlare.DisplayName}”，让它们受到的伤害增加{0}%
+					'''
 			}
 
 			TurnUndead: {
@@ -10739,11 +10959,8 @@ Mods: {
 
 			TheLostCross: {
 				DisplayName: 遗失十字架
-				Tooltip:
-					'''
-					“让你想起一位老朋友……”
-					治疗法术会增加被治疗目标14点防御，持续15秒
-					'''
+				Tooltip: 治疗法术会增加被治疗目标{0}点防御，持续{1}秒
+				FluffTooltip: “让你想起一位老朋友……”
 			}
 
 			WitherStaff: {
@@ -10800,8 +11017,8 @@ Mods: {
 				SetBonus:
 					'''
 					敌怪更有可能以你为目标
-					每失去{1}%生命值增加{0}%伤害减免
-					低于{1}%生命值时伤害减免到达最大{2}%
+					每失去{1}%生命值增加{0}%伤害抗性
+					低于{1}%生命值时伤害抗性到达最大{2}%
 					'''
 			}
 
@@ -11477,8 +11694,8 @@ Mods: {
 				Tooltip:
 					'''
 					增加{0}%火星武器伤害
-					增加{1}%伤害减免
-					增加{2}%暴击率
+					增加{1}%暴击率
+					增加{2}%伤害抗性
 					'''
 				SetBonus:
 					'''
@@ -11492,7 +11709,7 @@ Mods: {
 				Tooltip:
 					'''
 					增加{0}%火星武器伤害
-					增加{1}%伤害减免
+					增加{1}%伤害抗性
 					增加{2}%移动速度
 					'''
 			}
@@ -11502,7 +11719,7 @@ Mods: {
 				Tooltip:
 					'''
 					增加{0}%火星武器伤害
-					增加{1}%伤害减免
+					增加{1}%伤害抗性
 					每个附近敌怪增加{2}点伤害
 					'''
 			}
@@ -11961,7 +12178,7 @@ Mods: {
 				DisplayName: 太空甲虫壳
 				Tooltip:
 					'''
-					伤害减免增加{0}%
+					伤害抗性增加{0}%
 					你会持续生成{1}点的生命护盾
 					'''
 			}
@@ -11980,7 +12197,7 @@ Mods: {
 				Tooltip:
 					'''
 					“它很重”
-					伤害减免增加{0}%
+					伤害抗性增加{0}%
 					移动速度和跳跃高度略微降低
 					免疫蹒跚者的链球
 					'''
@@ -12150,9 +12367,9 @@ Mods: {
 				Tooltip:
 					'''
 					“当他们背弃泰拉瑞亚时，他背弃了他们……”
-					增加{0}%伤害减免
-					增加{1}%伤害
-					增加{2}%暴击率
+					增加{0}%伤害
+					增加{1}%暴击率
+					增加{2}%伤害抗性
 					你的受雇恶魔会多造成{3}%伤害并对击中的敌怪施加暗影焰
 					'''
 			}
@@ -12495,14 +12712,29 @@ Mods: {
 				Tooltip: 发射一道涡流
 			}
 
+			ABardPaint: {
+				DisplayName: 一位吟游诗人
+				Tooltip: “B. Mitts”
+			}
+
 			AdorationoftheGoldBunnyPaint: {
 				DisplayName: 金兔的崇拜
 				Tooltip: “H. Sixfore”
 			}
 
+			AHealerFromTheDarkPaint: {
+				DisplayName: 来自黑暗的牧师
+				Tooltip: “B. Mitts”
+			}
+
 			AquaticParadisePaint: {
 				DisplayName: 水上乐园
 				Tooltip: “C. Sonds”
+			}
+
+			AThrowerPaint: {
+				DisplayName: 一位投手
+				Tooltip: “B. Mitts”
 			}
 
 			AToastPaint: {
@@ -12518,6 +12750,11 @@ Mods: {
 			BlankPainting: {
 				DisplayName: 空白画作
 				Tooltip: “你可以画任何东西！”
+			}
+
+			BornOfAbyssPaint: {
+				DisplayName: 深渊诞生
+				Tooltip: “T. J. Proto”
 			}
 
 			ChorusofAndrewPaint: {
@@ -12540,6 +12777,11 @@ Mods: {
 				Tooltip: “S. Day”
 			}
 
+			DownTheBunnyHillPaint: {
+				DisplayName: 骑兔下丘
+				Tooltip: “M. Tea”
+			}
+
 			EarthenEnergyPaint: {
 				DisplayName: 大地的能量
 				Tooltip: “B. Mitts”
@@ -12548,6 +12790,11 @@ Mods: {
 			EmpireofNightPaint: {
 				DisplayName: 夜之帝国
 				Tooltip: “M. B. Nana”
+			}
+
+			EnnuiPaint: {
+				DisplayName: 倦怠
+				Tooltip: “B. Mitts”
 			}
 
 			EntirelyHerePaint: {
@@ -12586,6 +12833,16 @@ Mods: {
 				Tooltip: “H. Sixfore”
 			}
 
+			IsThisAPigronPaint: {
+				DisplayName: 这是只猪龙吗？
+				Tooltip: “O. Land”
+			}
+
+			ItWasMadeForMeToSlamInPaint: {
+				DisplayName: 为我造来猛砸的
+				Tooltip: “T. J. Proto”
+			}
+
 			JellyintheWaterPaint: {
 				DisplayName: 水母
 				Tooltip: “G. Son”
@@ -12611,6 +12868,11 @@ Mods: {
 				Tooltip: “S. Cratch”
 			}
 
+			LoadEmUpPaint: {
+				DisplayName: 装填上膛
+				Tooltip: “B. Mitts的涂鸦签名”
+			}
+
 			LoudFootstepsPaint: {
 				DisplayName: 大踏步
 				Tooltip: “M. Earl”
@@ -12621,9 +12883,29 @@ Mods: {
 				Tooltip: “T. Flat”
 			}
 
+			NidekTondoPaint: {
+				DisplayName: Nidek圆画
+				Tooltip: “O. Land”
+			}
+
 			PaintedPiratePaint: {
 				DisplayName: 彩绘海盗
 				Tooltip: “H. Carter”
+			}
+
+			PlantsVsEatersPaint: {
+				DisplayName: 植物大战吞噬者
+				Tooltip: “N. Blu”
+			}
+
+			PocketPalette1Paint: {
+				DisplayName: 便携调色板1
+				Tooltip: “B. Mitts”
+			}
+
+			PocketPalette2Paint: {
+				DisplayName: 便携调色板2
+				Tooltip: “B. Mitts”
 			}
 
 			PumpkinPaint: {
@@ -12666,6 +12948,11 @@ Mods: {
 				Tooltip: “H. Sixfore”
 			}
 
+			TheFallPaint: {
+				DisplayName: 陨落
+				Tooltip: “E. Jimenez”
+			}
+
 			TheFoggyFiferPaint: {
 				DisplayName: 雾气缭绕
 				Tooltip: “B. Mitts”
@@ -12681,9 +12968,19 @@ Mods: {
 				Tooltip: “N. Blu”
 			}
 
+			ThunderBeyondTheFlamePaint: {
+				DisplayName: 火焰外的雷鹰
+				Tooltip: “Anne Bourbonie”
+			}
+
 			ThunderbirdPaint: {
 				DisplayName: 雷鸟
 				Tooltip: “S. Dew”
+			}
+
+			ThunderInHarmonyPaint: {
+				DisplayName: 和谐的雷鹰
+				Tooltip: “Anne Bourbonie”
 			}
 
 			ThunderOverDesertSkiesPaint: {
@@ -12694,6 +12991,11 @@ Mods: {
 			TitanicTrioPaint: {
 				DisplayName: 末日乐章
 				Tooltip: “S. Day”
+			}
+
+			TrackerAboveTheSeaOfCloudsPaint: {
+				DisplayName: 云海之上的赏金猎人
+				Tooltip: “O. Land”
 			}
 
 			TrackerandHermitsPaint: {
@@ -15966,7 +16268,11 @@ Mods: {
 
 			DurasteelBlade: {
 				DisplayName: 耐钢剑
-				Tooltip: “由铁匠精湛锻造”
+				Tooltip:
+					'''
+					“由铁匠精湛锻造”
+					命中时添加{0}点生命护盾，至多{1}
+					'''
 			}
 
 			DurasteelChainsaw: {
@@ -16004,7 +16310,7 @@ Mods: {
 					“由铁匠精湛锻造”
 					增加{0}%暴击率
 					'''
-				SetBonus: 增加{0}%伤害减免
+				SetBonus: 增加{0}%伤害抗性
 			}
 
 			DurasteelJackhammer: {
@@ -16034,7 +16340,11 @@ Mods: {
 
 			SteelBlade: {
 				DisplayName: 钢剑
-				Tooltip: “由铁匠专业锻造”
+				Tooltip:
+					'''
+					“由铁匠专业锻造”
+					命中时添加{0}点生命护盾，至多{1}
+					'''
 			}
 
 			SteelBow: {
@@ -16060,7 +16370,7 @@ Mods: {
 			SteelHelmet: {
 				DisplayName: 钢盔
 				Tooltip: “由铁匠专业锻造”
-				SetBonus: 增加{0}%伤害减免
+				SetBonus: 增加{0}%伤害抗性
 			}
 
 			SteelPickaxe: {
@@ -16268,19 +16578,12 @@ Mods: {
 				DisplayName: 生命木橡子
 				Tooltip:
 					'''
-					召唤一个生命木芽孢作为你选择的伙伴
-					同时只能存在一个伙伴
-					右键为你的伙伴选择各种行为
-					左键施展选择的行为
+					召唤一个生命木芽孢作为你选择的，可以命令的伙伴
+					当你手持这把武器时芽孢会自动攻击附近敌怪
+					[c/c87dff:左键点击]投掷一阵叶片
+					[c/c87dff:中键点击]将其召唤到你光标位置附近的地面上
+					[c/c87dff:右键点击]召唤一波剧毒根系
 					'''
-
-				FamiliarStage: {
-					Return: 返回
-					Rally: 集合
-					Target: 目标
-					Attack: 攻击
-					Ability: 特殊能力
-				}
 			}
 
 			LivingWoodBoots: {
@@ -16519,7 +16822,7 @@ Mods: {
 
 					Melee: {
 						Name: 近战专注
-						Description: 增加{0}%伤害减免
+						Description: 增加{0}%伤害抗性
 					}
 
 					Ranged: {
@@ -16559,7 +16862,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一把棱光镰刀
-					使用时在你周围释放伤害性元素能量
+					旋转时在你周围释放伤害性元素能量
 					'''
 			}
 
@@ -16653,14 +16956,18 @@ Mods: {
 
 			MagicThorHammer: {
 				DisplayName: 索尔之锤: 魔法
-				Tooltip: 物品栏中右键激活近战模式
+				Tooltip:
+					'''
+					击杀敌怪后向附近其他敌怪释放火花
+					物品栏中右键激活近战模式
+					'''
 			}
 
 			MeleeThorHammer: {
 				DisplayName: 索尔之锤: 近战
 				Tooltip:
 					'''
-					击中时有概率晕眩敌怪
+					每第五次命中晕眩目标并为你短暂增加攻击速度
 					物品栏中右键激活远程模式
 					'''
 			}
@@ -16672,7 +16979,11 @@ Mods: {
 
 			RangedThorHammer: {
 				DisplayName: 索尔之锤: 远程
-				Tooltip: 物品栏中右键激活魔法模式
+				Tooltip:
+					'''
+					你周围每有一个敌怪就增加攻击速度
+					物品栏中右键激活魔法模式
+					'''
 			}
 
 			StrangeCrate: {
@@ -18961,6 +19272,7 @@ Mods: {
 				BeltoftheQuickResponse.DisplayName: Belt of the Quick Response
 				DewCollector.DisplayName: Dew Collector
 				SupportSash.DisplayName: Support Sash
+				BloomWeave.DisplayName: Bloom Weave
 			}
 
 			TrackPlayers: {
@@ -18970,7 +19282,7 @@ Mods: {
 				}
 
 				MusicPlayerDamage.PrefixName: Screamo
-				MusicPlayerDamageReduction.PrefixName: Punk
+				MusicPlayerDamageResistance.PrefixName: Punk
 				MusicPlayerLifeRegen.PrefixName: Soul
 				MusicPlayerMovementSpeed.PrefixName: Funk
 				MusicPlayerNotActivated.DisplayName: 音轨播放器
@@ -18987,7 +19299,7 @@ Mods: {
 				}
 
 				TunePlayerDamage.PrefixName: Metal
-				TunePlayerDamageReduction.PrefixName: Rock
+				TunePlayerDamageResistance.PrefixName: Rock
 				TunePlayerLifeRegen.PrefixName: Jazz
 				TunePlayerMovementSpeed.PrefixName: Disco
 			}
@@ -19743,16 +20055,15 @@ Mods: {
 			}
 
 			HarpyStaff: {
-				FamiliarStage_Harpy: {
-					Return: 返回
-					Rally: 集合
-					Target: 瞄准
-					Attack: 攻击
-					Ability: 能力
-				}
-
 				DisplayName: 鸟妖法杖
-				Tooltip: ""
+				Tooltip:
+					'''
+					召唤一只小鸟妖作为你选择的，可以命令的伙伴
+					当你手持这把武器时鸟妖会自动攻击附近敌怪
+					[c/c87dff:左键点击]发射一根大型穿透箭矢
+					[c/c87dff:中键点击]将其召唤到你光标位置
+					[c/c87dff:右键点击]
+					'''
 			}
 
 			IronBeam: {
@@ -19919,6 +20230,31 @@ Mods: {
 				DisplayName: 吐涎
 				Tooltip: 每五次命中会释放一阵诅咒焰
 			}
+
+			FossilBrick: {
+				DisplayName: 化石砖
+				Tooltip: ""
+			}
+
+			FossilBrickWall: {
+				DisplayName: 化石砖墙
+				Tooltip: ""
+			}
+
+			PolishedFossilBlock: {
+				DisplayName: 抛光化石块
+				Tooltip: ""
+			}
+
+			PolishedFossilWall: {
+				DisplayName: 抛光化石墙
+				Tooltip: ""
+			}
+
+			FossilRestingGround: {
+				DisplayName: 化石长眠地
+				Tooltip: ""
+			}
 		}
 
 		NPCs: {
@@ -20046,6 +20382,25 @@ Mods: {
 					Vicktor: Vicktor
 					Wayland: Wayland
 					Kendall: Kendall
+				}
+
+				Dialogue: {
+					Tracker: That brute {0} is more Barbarian than Tracker! Do you have any idea how many times the oaf asked me to fix that battleaxe of his?!
+
+					Default: {
+						Regular: {
+							Demolitionist: Me and {Demolitionist} have a little routine going: he delivers me metal to smith, and I give him a heart attack by smoking near his explosives on purpose.
+							PartyGirl: I just witnessed {PartyGirl} make a knife out of chocolate that's better than half of my own blades...
+							Merchant: What does that conman {Merchant} think he's doing trying to offer his cheap trash he calls 'weapons'? If you want the real deal, you've come to the right place!
+							BloodMoon: "{?BloodMoon}Don't forget to wipe your blade if you're planning on going out there! I don't care how magical it is, those freaks' blood will rust any metal!"
+							SpecialWeapons: You know all those special weapons you find scattered about the land? I've always wondered just how they were forged in the first place. I'm an old man now, but I've still got a long journey to mastery ahead of me...
+							BladePlace: Every blade's got its place in the world: a signature weapon for a hero, a beloved knife for a chef, or maybe just some gaudy piece of junk hanging from a wall.
+							Corral: Hey brat, corral some people into helping me out at the forge. Blacksmithing ain't a single-man task, and you'll just end up with second-rate junk if you try going solo!
+							# Should probably only appear upon first interaction, but I don't want people to miss it
+							FollowedYou: "'course I followed you here, brat. I crash-coursed you on how to forge and smith weapons for yourself before you arrived here, I'll be damned if I don't get to sit back and watch the ensuing fireworks."
+							Welcome: Welcome! I'm busy workin' on a commission weapon, if you touch anything, consider it sold!
+						}
+					}
 				}
 			}
 
@@ -20245,6 +20600,7 @@ Mods: {
 
 				Census.SpawnCondition: 在你的物品栏中有鞋子饰品（[i/s1:Aglet][i/s1:HermesBoots][i/s1:RocketBoots][i/s1:WaterWalkingBoots]等）
 				Button2: 擦亮鞋子
+				PolishedShoes: There we go, {0}, good as new. It won't last long, but maybe you'll notice some more spring in your step. Make sure to stay safe out there, hero!
 
 				Names: {
 					Alfred: Alfred
@@ -20267,6 +20623,25 @@ Mods: {
 					Stanley: Stanley
 					Winston: Winston
 					Wyatt: Wyatt
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							PartyGirl: Can you believe that {PartyGirl} wanted to throw me a birthday party? I haven't had one in so long!
+							Wizard: Oh my... I think {Wizard} might be even older than I am!
+							Guide: Ah, so {Guide} has been giving you advice this whole time? It's always nice to see a young man appreciate his studies.
+							YoungerYears: In my younger years, I myself was a hero. But after a bad fall, I've since retired. Perhaps if I had better boots back then I would still be a hero today...
+							ProperFootwear: Having proper footwear is no joke, {PlayerName}. Always make sure your shoes are polished and ready for adventure!
+							LearnAlot: You can learn a lot by walking a mile in someone else's boots. If only some of these townsfolk would walk a mile in yours, then they could understand...
+							HowAreYou: How are you doing, {PlayerName}? Are you staying safe out there in the wilds?
+						}
+
+						Gendered: {
+							M: Worry not young man. While the journey may be tough, I have full confidence in your ability!
+							F: Worry not young lady. While the journey may be tough, I have full confidence in your ability!
+						}
+					}
 				}
 			}
 
@@ -20343,6 +20718,19 @@ Mods: {
 					Victor: Victor
 					Yikes: Yikes
 				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Guide: I bet {Guide} has a big juicy brain... not that I would wanna... uh... did you need something?
+							PartyGirl: "{PartyGirl}'s brain would surely taste like candy... Oh uh, hello there!"
+							CantRemember: I can't remember much about my past life... Chemicals and the like were my passion I think; I only get fragments and pieces of the truth. It's saddening at times...
+							LikeOthers: Why am I not like the others...? Oh, I'm sorry, did you need something?
+							MostPeople: Most people don't have the stomach to handle the things I sell. The trick is to not have a stomach at all!
+							ThankYou: I gotta thank you for letting me stick around. Only coming out at night is pretty boring...
+						}
+					}
+				}
 			}
 
 			BlueHag: {
@@ -20389,6 +20777,7 @@ Mods: {
 
 				Census.SpawnCondition: 击败{$NPCName.KingSlime}
 				Button2: 供应原料
+				NoIngredients: Looks like you don't have any ingredients in your bag. If you can find enough of an ingredient I'm looking for, I can supply you with new purchasable foods. Some of these dishes will be far more powerful than my usual wares, so keep your eyes peeled for unique ingredients!
 				IngredientInterested: 厨师可能会对此感兴趣：{0}/{1}
 
 				Names: {
@@ -20412,6 +20801,42 @@ Mods: {
 					Philip: Philip
 					Thomas: Thomas
 					Wolfgang: Wolfgang
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Angler: "{Angler} can be a real brat at times, but as long as he keeps providing me with fresh fish, I won't complain."
+							Dryad: Cooking for {Dryad} is no easy task. She simply refuses to eat any form of meat!
+							WitchDoctor: The last time {WitchDoctor} asked me to cook for him, he requested bugs! This truly is a strange place...
+							Orders: I've got a lot of orders from the other townsfolk right now, make it quick!
+							Survive: How did any of you survive before I arrived? What could you have possibly been eating, dirt?
+							Stuck: I'm stuck with dull knives while you wield weapons of unimaginable power? Give me a break...
+							EmptyStomach: No one should go adventuring on an empty stomach. Eat well, hero!
+							SupplyMe: Supply me with the proper ingredients, and I can make some truly powerful foods for you, hero!
+						}
+					}
+				}
+
+				QuestReward: {
+					ThoriumMod/BlueberryTart: Lovely, just enough blueberries for the job! Thanks, and please enjoy, {PlayerName}!
+					ThoriumMod/GrilledShroom: This crisp morel was just asking to be put in a dish. I hope it's to your liking!
+					ThoriumMod/PricklyJam: Pink pears can be problematic if prepared improperly. Good thing I'm a professional pear pickler!
+					ThoriumMod/QuestionableStew: Well uh... I DID cook it, though I'm not entirely sure you should eat this stuff.
+					# as of implementing it, "{$NPCs.Cook.QuestReward.ThoriumMod/QuestionableStew}" didn't work due to the /, so just duplicate the value from above
+					ThoriumMod/ObjectionableStock: Well uh... I DID cook it, though I'm not entirely sure you should eat this stuff.
+					ThoriumMod/MeanGreenStew: With just the right amount of green, this dish gets real mean. Be careful eating it!
+					ThoriumMod/GunkanMaki: I had to visit a far away land to learn how to make this dish. Hopefully you'll appreciate it!
+					ThoriumMod/MarigoldMintTea: When I was younger, my mother would always greet me with some mint tea after a long, hard day... I miss the simpler times.
+					ThoriumMod/SkyBloomCocktail: Yunno, it's not just called a 'Sky Blue Flower' because of its color. Some say they've fallen from the sky islands themselves long ago.
+					ThoriumMod/BloodyKimchi: Last time I took a bite of this stuff, I started thinking everything was out to get me... but hey, maybe that's what you're looking for?
+					ThoriumMod/BlueCheese: Ah, just what I need to help ripen this cheese! Hopefully this'll offer a little more 'pizazz' to its taste.
+					ThoriumMod/StuffedLifeFruit: I'm honored that you'd trust me with such rare commodities. Hopefully this new recipe suits your fancy!
+					ThoriumMod/ManaDelight: I myself don't know much about the Hallow, it's a rather strange place... but berries are berries, right?
+					Bacon: So the legends are true... The kitchen scholars thought this recipe was lost to time, but it's right in front of me. I can barely contain my excitement to try it out!
+					ThoriumMod/EtherianGrog: I can tell this was written by an ogre... still, the pictures give me a clear idea on how to brew this. Be careful with this stuff, it's highly potent!
+					ThoriumMod/ChiTea: Leaves? You want me to cook some food... with leaves? Well, I don't think these would really work in a salad, so how about some tea instead? I'm sure it will calm you down if you're stressed.
+					ThoriumMod/HotChocolate: These were exactly what I was missing for my special hot chocolate recipe! If you're planning on going somewhere a little chilly, these will warm you right up for sure.
 				}
 			}
 
@@ -20605,6 +21030,9 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.TheGrandThunderBird.DisplayName}]
 				Button2: 沙尘暴（{^0:80银;1金}）
+				NoMoney: Creating a sandstorm is a very taxing job. I would prefer to have some compensation in the form of money, please.
+				AlreadySandstorm: It seems there is already a sandstorm brewing in the desert, my friend. Be careful out there!
+				SpawnSandstorm: Although I'm only an acolyte, one of the first things we learn is how to create a sandstorm. Beware the creatures that lurk within however...
 
 				Names: {
 					Ahmad: Ahmad
@@ -20627,6 +21055,21 @@ Mods: {
 					Sassan: Sassan
 					Yazata: Yazata
 					Zerzura: Zerzura
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							DyeTrader: "{DyeTrader} was interested in dyeing my attire, but his choice of plant dye was 'strange' to say the least."
+							ArmsDealer: Look at {ArmsDealer} over there! He's got an entire arsenal of guns, is that really safe?
+							StrangePeople: We certainly have some strange people around this town, don't we...?
+							BirdShadows: You didn't see any giant bird shadows while you were out in the desert, did you?
+							RefillCanteen: I had originally stopped just to refill my canteen, but you seem like someone who can deal with a real threat!
+							Tale: Have you ever heard tale of the Thunder Birds? Legend says they had long protected our world from cataclysmic threats, before a disagreement between them and three individuals led to their disappearance...
+							TechniqueScroll: If you're interested in the secrets of my people, be sure to purchase a 'Blank Technique Scroll'. They offer great power to those that utilize them well...
+							SeenEvil: I have seen so much evil in my travels... I only hope someone can put a stop to them!
+						}
+					}
 				}
 			}
 
@@ -20658,6 +21101,8 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.QueenJellyfish.DisplayName}]
 				Button2: 紧急空气瓶
+				RefillTank: Here you go friend! This air tank will automatically activate when your breath reaches critical level. Come visit me afterwards and I'll refill it free of charge!
+				FullTank: Hmm, your air tank looks full to me... Did you just want to chat? I have all manner of tales to tell!
 
 				Names: {
 					Adin: Adin
@@ -20680,6 +21125,20 @@ Mods: {
 					Sam: Sam
 					Stephen: Stephen
 					Zane: Zane
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							SeaRift: "{?Homeless}Visiting that sea rift again wasn't my best idea... that mutant jellyfish almost ate me whole!"
+							VileCreature: "{?Homeless}Yuck... that vile creature almost got away with eating me! Thank you for saving me, hero."
+							AdventuredDepths: "{?!Homeless}Have you adventured into the aquatic depths yet...? Its choking atmosphere prevents most explorers from entering, but I'm confident you'll find a way around it..."
+							CollectedItems: "{?!Homeless}I've collected many marine items in my travels, hero. Would you like to purchase one?"
+							BottomOcean: "{?!Homeless}Being at the bottom of the ocean for long periods of time has taught me one thing; Always come prepared!"
+							BreathHelmet: "{?!Homeless}You would think it gets hard to breath under this helmet, but really I'm just used to it now."
+							DrinkWater: "{?!Homeless}You ever try to drink a bottle of water, while drowning, to save yourself? I know I have!"
+						}
+					}
 				}
 			}
 
@@ -20727,6 +21186,25 @@ Mods: {
 					Viridis: Viridis
 					Yarrow: Yarrow
 					Zinnia: Zinnia
+				}
+
+				Dialogue: {
+					Cook: I wonder if I can convince {0} to whip me up a salad.
+					BloodMoon0: Why don't you go fetch those seeds yourself you lazy, good for nothing-
+					BloodMoon1: I bet you don't even feel guilty about destroying the natural world to better suit your needs...
+
+					Default: {
+						Regular: {
+							WitchDoctor: Our friend there, {WitchDoctor}, is rather strange isn't he? He speaks in riddles...
+							GatheringSeeds: Gathering seeds is a bigger hassle than you would think. Nearly drowning, almost melting, freezing to- You get the idea.
+							VisitJungle: I often take visits to the jungle. I can understand the aversion to the place, but the creatures within don't seem to hassle me...
+							MotherHerbalist: My mother was a well known herbalist back in the day. She doesn't talk about my father, though. I wonder why?
+							HowToday: How does today find you, {PlayerName}? Make sure to stop and smell the roses!
+							SmallSeed: Even a small seed can grow into a mighty oak! Keep that in mind, {PlayerName}...
+							PowerfulMonsters: Defeating powerful monsters will make it safer for me to venture into different biomes in search of seeds. Check back with me regularly, {PlayerName}!
+							NaturalWorld: The natural world is quite a wonder. Every little place has its own charm. Some more than others!
+						}
+					}
 				}
 			}
 
@@ -21013,6 +21491,7 @@ Mods: {
 				BestiaryFlavorText: 地牢里一面看起来平常的镜子。如果你离它更近一点肯定不会发生什么坏事，对吧？
 				Button: 触摸
 				WarningFallback: 有什么东西要来了！
+				Interact: Before you sits a rather strange mirror. Something seems to be calling out from it...
 			}
 
 			Aquaius: {
@@ -21176,6 +21655,10 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.BuriedChampion.DisplayName}]
 				Button2: 守护天使
+				HasRevivalExhaustion: I'm afraid I can't currently protect you, friend. Give your soul some time to heal, and then come speak to me again.
+				GiveProtection: With these shards, I have imbued you with an incredibly potent shield. Should you take fatal damage, you shall receive my protection for as long as I can hold it. Stay safe out there, my friend.
+				NoPurifiedShards: I require no money to watch over you my friend, but my protection is limited without some Purified Shards. Once you acquire 5, come visit me again.
+				AlreadyProtected: No need to fear my friend, my power is already protecting you. Come back when my power has faded.
 
 				Names: {
 					Algalon: Algalon
@@ -21198,6 +21681,21 @@ Mods: {
 					Yazata: Yazata
 					Yin: Yin
 					Zen: Zen
+				}
+
+				Dialogue: {
+					TheLostCross: Is- Is that my cross? How in the world did you manage to find it? It's been lost for so long...
+
+					Default: {
+						Regular: {
+							Angler: "{Angler} often comes to me in private to discuss things that are bothering him. Such a young age to be in his position..."
+							BloodMoon: "{?BloodMoon}Beware my friend... true evil walks among us this night."
+							AWhile: Ah, it's been a while friend. It is good to see you are well after so long!
+							GrowToday: Whether in body, mind, or spirit, always consider how you may grow today, my friend.
+							Energy: Energy, chi, spirit... it's all the same to me. There is power in all things.
+							PhysicalPower: I have no doubt of your physical power, hero. But sometimes hardship is fought in a battle of will, not strength.
+						}
+					}
 				}
 			}
 
@@ -21290,6 +21788,20 @@ Mods: {
 					Schneider: Schneider
 					Tristan: Tristan
 				}
+
+				Dialogue: {
+					TavernKeepWeaponMaster: "{0}, {1}, and I were gonna start a gym together. You want in?"
+
+					Default: {
+						Regular: {
+							Stylist: Do you think {Stylist} would give a haircut even to a brute like me...?
+							InterestingBeasts: Seen any interesting beasts lurking around lately? Minotaurs? Beholders? Gorgons?
+							Scars: Bear your scars with pride, as each one has a tale to tell... What do your scars say about you, hero?
+							BeastsFallen: Many beasts have fallen to me and my axe, but new ones are always on the prowl. Keep your eyes peeled, kid.
+							ShoulderPad: You'd be surprised how effective a single shoulder pad can be.
+						}
+					}
+				}
 			}
 
 			UFO: {
@@ -21331,6 +21843,8 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.FallenBeholder.DisplayName}]
 				Button2: 受雇恶魔 ({^0:8金;10金})
+				DemonPresent: "{0} blankly stares through you, as though he's not entirely there..."
+				NoMoney: I see you're lacking in coin. Remedy that and I may just help you out...
 
 				Names: {
 					Bruzo: Bruzo
@@ -21354,6 +21868,23 @@ Mods: {
 					Targup: Targup
 					Viloth: Viloth
 					NoobMaher: Noob Ma'her
+				}
+
+				Dialogue: {
+					HiredDemon: "{$NPCs.WeaponMaster.DemonPresent}"
+					DemonTongue: *So... you've gained the ability to speak in tongues, " + player.name + "? Very fascinating...*
+					NoDemonTongue: Ie... oep'wl vmnjld hrl mfnbnho he iwlmc nj hejvpli, " + player.name + "? Wlgo zmisnjmhnjv...
+
+					Default: {
+						Regular: {
+							Guide: "{Guide} keeps giving me dirty looks... It's not like I carry a doll myself."
+							LongAgo: Long ago, when this world was first taking form, my race reigned supreme. That time has passed it seems...
+							IdleChatter: I'm not one for idle chatter. If you have need of me, make it quick.
+							Obsession: My race's obsession with voodoo dolls has only become rampant just recently. It's truly a fad gone wrong...
+							HaveCoin: Should you have the coin, I would be willing to accompany you in your endeavors...
+							Warrior: A warrior without his weapon stands no chance against the ever-powering threats he must face...
+						}
+					}
 				}
 			}
 
@@ -21406,8 +21937,6 @@ Mods: {
 			AncientSparkPro.DisplayName: 冥古雷星
 			AncientSparkPro2.DisplayName: 冥古之雷
 			AphrodisiacVialPro.DisplayName: 春药瓶
-			AquaBoom.DisplayName: 水爆
-			AquaBoomDamage.DisplayName: 水爆之伤
 			AquamarineHookPro.DisplayName: 海蓝宝石钩
 			AquamarineStaffPro.DisplayName: 海蓝法弹
 			AquaPelterPro.DisplayName: 高压水铳
@@ -21742,6 +22271,7 @@ Mods: {
 			RagFinish2.DisplayName: 终曲
 			RagFinish3.DisplayName: 终曲
 			RagFinish4.DisplayName: 终曲
+			RagFinish5.DisplayName: 终曲
 			SoulRenderLich.DisplayName: 毁灭灵魂镰刀
 			SoulSteal.DisplayName: 灵魂脉冲
 			ThunderBirdScreech.DisplayName: 尖啸
@@ -22321,7 +22851,8 @@ Mods: {
 			LootRangPro.DisplayName: 收集回力镖
 			LovegunPro.DisplayName: 爱之枪
 			MageHandPro.DisplayName: 法师之手
-			MagicThorHammerPro.DisplayName: 索尔之锤
+			MagicThorHammerPro.DisplayName: 索尔之锤 - 魔法
+			MagicThorHammerPro2.DisplayName: 索尔之锤 - 魔法
 			MantisPunchPro.DisplayName: 螳螂虾之拳
 			MantisPunchPro2.DisplayName: 螳螂虾之拳
 			MarineCatcherBobber.DisplayName: 软骨捕鱼者
@@ -22740,6 +23271,7 @@ Mods: {
 			Spud.DisplayName: 马铃薯
 			Spud2.DisplayName: 马铃薯
 			SSDevastatorPro.DisplayName: 七海搅碎者
+			SSDevastatorPro2.DisplayName: 七海搅碎者
 			StalagmitePro.DisplayName: 炎笋
 			StalagmitePro2.DisplayName: 炎笋
 			StarTrailPro.DisplayName: 星轨
@@ -22965,8 +23497,7 @@ Mods: {
 			TitaniumStaffPro.DisplayName: 钛金法杖
 			TitaniumStaffPro2.DisplayName: 钛金法杖2
 			TitanJavelinPro.DisplayName: 泰坦标枪
-			TitanPulse.DisplayName: 泰坦脉动
-			TitanPulse2.DisplayName: 泰坦脉动2
+			TitanSwordPro.DisplayName: 泰坦剑
 			ToothOfTheConsumerPro.DisplayName: 肉食者之牙
 			TorpedoPro.DisplayName: 鱼雷
 			TorpedoPro2.DisplayName: 鱼雷2
@@ -23130,8 +23661,10 @@ Mods: {
 			OmniCannonPro2.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro3.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro4.DisplayName: "{$Items.OmniCannon.DisplayName}"
-			OmegaPro2.DisplayName: 欧米茄2
+			OmegaPro2.DisplayName: 欧米茄
 			LodestoneSluggerPro.DisplayName: 地脉重机枪
+			DraconicMagmaStaffPro2.DisplayName: 熔岩龙法杖
+			HarpyStaffPro3.DisplayName: 鸟妖法杖
 		}
 
 		Tiles: {
@@ -23492,12 +24025,17 @@ Mods: {
 				}
 
 				ShowDRShieldIcon: {
-					Label: 显示伤害减免护盾
-					Tooltip: 切换伤害减免图标的显示
+					Label: 显示伤害抗性护盾
+					Tooltip: 切换伤害抗性图标的显示
+				}
+
+				DRShieldDisplayStyle: {
+					Label: 伤害抗性护盾显示风格
+					Tooltip: 决定伤害抗性图标显示受到的伤害还是总伤害抗性
 				}
 
 				DRShieldOffsetY: {
-					Label: 伤害减免护盾Y值偏移
+					Label: 伤害抗性护盾Y值偏移
 					Tooltip: ""
 				}
 
@@ -23678,6 +24216,20 @@ Mods: {
 					ToggleAllOff: 切换全部关闭
 				}
 			}
+
+			DRShieldDisplayStyle: {
+				Tooltip: ""
+
+				DamageTaken: {
+					Label: 受到的伤害
+					Tooltip: ""
+				}
+
+				TotalDamageResistance: {
+					Label: 总伤害抗性
+					Tooltip: ""
+				}
+			}
 		}
 
 		RecipeGroups.Any: "{0}{1}"
@@ -23696,7 +24248,6 @@ Mods: {
 			Normal: 普通
 			HibernationCharm: 休眠护符
 			SoundDevice: 音箱
-			OmniShield: 全能护盾
 			SpearTip: 矛尖
 			SoulStorage: 灵魂储存
 			LifeGuard: 生命护卫
@@ -23754,14 +24305,17 @@ Mods: {
 			Tracker.ContractCompletedNotification: 赏金猎人合同{0}已完成
 
 			InformationalIcons: {
-				Endurance: {
+				DamageResistance: {
 					Text:
 						'''
-						合计: {0}%伤害减免
-						原版: {1}%
-						瑟银: {2}%
+						受到的伤害：{0}x
+						伤害降低{1}%，然后除以{2}%
 						'''
-					Extra: （到达上限前{0}%）
+					TextAlt:
+						'''
+						总伤害抗性：{0}%
+						伤害降低{1}%，然后除以{2}%
+						'''
 				}
 
 				Healer: {
@@ -23916,6 +24470,68 @@ Mods: {
 			HealStreak: "{0}生命治疗量"
 			CloseCall: 死里逃生
 			Freebie: 赠品！
+		}
+
+		GlobalDialogue: {
+			Merchant0_M: Ah, a man of music! How well can you carry a tune?
+			Merchant0_F: Ah, a woman of music! How well can you carry a tune?
+			Merchant1: You know, people would pay good money for quality music like yours. Care to hear my business proposition...?
+			Merchant2: In my younger years I was quite the experienced bard too! I've since left that behind me, though.
+			Nurse0: Are you sure you really need my help healing you and your allies? You seem to have it under control...
+			Nurse1: Another healer in town? Ugh, this will be bad for business...
+			Mechanic0: Say, if you're going to explore the dungeon, keep an eye out for this bizarre mirror. I only caught a glance at it while tied up, but it gave me serious heebie-jeebies...
+			Mechanic1: How I got kidnapped in the first place? One of their guys had crazy illusion magic, had me convinced I was being brought in to help install some new lighting!
+			Pirate0: Aye, so the legends be true... A great and terrible beast lurks beneath the depths, matey. Best if you go and handle it, eh?
+			Pirate1: Aye, I once saw a sea demon risin' from those depths. Somethin' dark, somethin' ancient, somethin'... uhh... You gonna buy somethin'?!
+			SkeletonMerchant0: Got a special deal for ya, straight from this poor lot who wandered into that old Bat's lair unprepared.
+			SkeletonMerchant1: You see lots when you wander these caverns, y'know? Other day I stumbled upon this chamber absolutely drenched in blood! Sight shook me to my bones, I'll tell you what!
+			Angler0: I couldn't believe my eyes when I saw {0} walk into town! Now I can lounge back and let HIM do all the cooking!
+
+			DreamEater: {
+				Angler0: Yeah, yeah, everyone's going crazy over your 'saving the world' thing. But have you saved the 200 fancy fish I've asked for? If not then it's back to work, minion!
+				Angler1: "'Ocean Essences', huh? Do you think if I have enough, I'll become the Supreme God-Emperor of all Fishkind?! I've got a new quest for you, Supreme Helper Minion! Get for me 100 MILLION of those Ocean thingies, pronto!"
+				ArmsDealer: Peace is all fine and dandy, but what am I supposed to use as target practice now?!
+				Blacksmith: Heh, I told you from day one, brat: I came here to watch the fireworks, and you sure delivered.
+				Clothier: Ever since you freed me from my curse, I figured you were tailor-made for this whole hero business.
+				Cobbler: I can't believe it, never in a million years... But look at you, standing so triumphantly! Ha ha hah! Congratulations, but more importantly: thank you, from the bottom of my heart, hero. Thanks to your incredible bravery, an old friend of mine can rest easy now...
+				ConfusedZombie: I barely remember anything from before I died, but that doesn't mean I can't make new memories. I'll be sure to remember your victory for as long as this body can move!
+				Cook: I could see the battle from here. To think you would risk your life to save us from something as overwhelming as... that. Take a seat kid, I'll cook your favorite meal - it's on me.
+				Cyborg: Simply incredible. I had calculated your odds of survival at less than 0.001% against those creatures and yet here you stand. Truly the will of man is a thing of wonder.
+				Demolitionist: What a series of fireworks that purple guy let out! Can't help but take it as a challenge; one pyrotechnics show that'll blow your socks off, comin' right up!
+				DesertAcolyte: It seems I was right to place my trust in you, my friend. You've protected us from every threat that arose, and for that, I'm truly grateful. Maybe now I can finally relax a little.
+				Diverman: Not bad, kid... Not bad at all. Hopefully you've had fun during all of your adventures out there. I guess you could say I've always been keeping an eye on you.
+				Druid: Normally I'd say something like, 'nature finds a way', but I'm not even sure if Mother Nature could survive if you failed to stop those spirits' carnage... Please take these lilies, in gratitude for your courage!
+				Dryad: To think a threat even more dangerous than the Moon Lord existed out there... It makes me wonder what else lies beyond what we see. Let's not worry about that for now though, {PlayerName}, we should celebrate your victory!
+				DyeTrader: Ah... must you keep that crown above your head, darling? The colors are rich, but its aesthetic is... garish.
+				GoblinTinkerer: I thought for sure we were all doomed when those creatures emerged so I jumped the gun on a confession of mine. It ended up working out though, so maybe I'm glad we almost all died!
+				Golfer: I'd say that battle looked like a hole in one to me, {PlayerName}. Maybe you can finally relax after all that ceaseless fighting and play some golf with me; What do you say?
+				Guide: Congratulations on your victory! I'm sure you've already noticed, but each of the primordial spirits left behind part of their essence over the domain they control after you defeated them. They're as powerful as they sound, and you can make some extremely potent gear with them. As always, I can help you see what you can craft with them!
+				Mechanic: It seems like things are gonna be a lot more peaceful from here on out. Maybe now I can finally focus on my machines... and maybe someone special to me.
+				Merchant: Amazing work, friend! I sold off all my 'end of the world' merchandise, and now thanks to you, I can actually live long enough to kick back and enjoy the benefits!
+				Nurse: I assume that you won't be having too many injuries from here on out? Shame, there goes my greatest money maker.
+				OldMan: I see you're quite the curious person... Thought I might say something interesting, hm? Well savor your victory for now. Our true master will return one day, and when he does, this world will know death once more.
+				Painter: Not another word, {PlayerName}! I'm already starting my newest masterpiece: a capturing of your stupendous battle!
+				PartyGirl_M: That crown! Does that mean you're now the KING OF THE UNIVERSE?! Do you know what this calls for?! The greatest coronation party EVER!!
+				PartyGirl_F: That crown! Does that mean you're now the QUEEN OF THE UNIVERSE?! Do you know what this calls for?! The greatest coronation party EVER!!
+				Pirate: Best be reckonin' that travelin' the seven seas will be smoother sailin' than a newborn's behind now that the Lady High Tide has been quell'd... And prob'ly high time for this ol' swashbuckler to set voyage for a new adventure!
+				Princess: Thank you, {PlayerName}, from the bottom of my heart. It's thanks to you that my subjects and I can enjoy peace and prosperity once more. You're my knight in shining armor!
+				SantaClaus_M: If saving the world doesn't make you a good boy, then I don't know what does. No coal for you this year!
+				SantaClaus_F: If saving the world doesn't make you a good girl, then I don't know what does. No coal for you this year!
+				SkeletonMerchant: Take a gander at that crown above your head! Just which poor sap did you nab that from?
+				Spiritualist: From the moment we first spoke I sensed something special within you. Your spirit exudes an incredible energy, one that I'm honored to have witnessed. Stay golden my friend.
+				Steampunker: An endless source of fire and water fell from those creatures you say? Oy, that sounds like a great way to generate some steam!
+				Stylist: Wasn't aware the primordial forces of Terraria had a sense of humor. 'I saved the world and all I got was this gaudy crown' and all that, right hun?
+				DD2Bartender: Well now. Even back in Etheria I haven't seen a hero defend their home with such bravery and tenacity before. Maybe you do measure up after all.
+				TaxCollector: I see that fancy crown above your head, alright. Bah! You already acted like a despot, now you have the looks to back it up. Just separate me from my lovely gold and leave!
+				Tracker: A reality-ending nightmare entity, kid? You certainly don't cut corners, there's no way I can top that!
+				TravellingMerchant: Hey, I'm back in town! Did I miss anything exciting...?
+				Truffle: I would have never seen the things I've seen recently if I had stayed underground, so thank you for that wonderful - and totally not at all terrifying - show!
+				WeaponMaster0: I was exiled from my people when I chose to side with your kind. They thought me foolish, placing faith in those that dwelled above. I'm sure they're feeling rather foolish themselves after what you've just accomplished. Well done, {PlayerName}.
+				WeaponMaster1: "{0} blankly stares through you... though you swear he's got a small smile..."
+				WitchDoctor: Heroism inspires legends, legends inspire heroism.
+				Wizard: Everyone is quite lively right now! I'm so glad all of you remembered that today was my birthday!
+				BestiaryGirl: Okay, like, wait. One more time. You say there were three of them? Okay yeah, and what did they look like exactly? Like, for real? This bestiary entry is gonna really test my drawing skills, huh?
+			}
 		}
 	}
 }
