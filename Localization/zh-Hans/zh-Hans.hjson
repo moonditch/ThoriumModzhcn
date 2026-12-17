@@ -24473,64 +24473,64 @@ Mods: {
 		}
 
 		GlobalDialogue: {
-			Merchant0_M: Ah, a man of music! How well can you carry a tune?
-			Merchant0_F: Ah, a woman of music! How well can you carry a tune?
-			Merchant1: You know, people would pay good money for quality music like yours. Care to hear my business proposition...?
-			Merchant2: In my younger years I was quite the experienced bard too! I've since left that behind me, though.
-			Nurse0: Are you sure you really need my help healing you and your allies? You seem to have it under control...
-			Nurse1: Another healer in town? Ugh, this will be bad for business...
-			Mechanic0: Say, if you're going to explore the dungeon, keep an eye out for this bizarre mirror. I only caught a glance at it while tied up, but it gave me serious heebie-jeebies...
-			Mechanic1: How I got kidnapped in the first place? One of their guys had crazy illusion magic, had me convinced I was being brought in to help install some new lighting!
-			Pirate0: Aye, so the legends be true... A great and terrible beast lurks beneath the depths, matey. Best if you go and handle it, eh?
-			Pirate1: Aye, I once saw a sea demon risin' from those depths. Somethin' dark, somethin' ancient, somethin'... uhh... You gonna buy somethin'?!
-			SkeletonMerchant0: Got a special deal for ya, straight from this poor lot who wandered into that old Bat's lair unprepared.
-			SkeletonMerchant1: You see lots when you wander these caverns, y'know? Other day I stumbled upon this chamber absolutely drenched in blood! Sight shook me to my bones, I'll tell you what!
-			Angler0: I couldn't believe my eyes when I saw {0} walk into town! Now I can lounge back and let HIM do all the cooking!
+			Merchant0_M: 啊，玩音乐的小伙！你会演奏什么曲子呢？
+			Merchant0_F: 啊，玩音乐的姑娘！你会演奏什么曲子呢？
+			Merchant1: 你知道，人们会花高价听你的这样的高质量演奏。想听听我的商业建议吗……？
+			Merchant2: 在我年轻的时候，我也是一位经验丰富的吟游诗人！不过，我已经不干这行很久了。
+			Nurse0: 你确定你真的需要我帮忙治疗你和你的队友吗？你自己就能搞定吧……
+			Nurse1: 镇子里有另一个治疗师？噢，一定会影响生意……
+			Mechanic0: 喂，如果你要去探索地牢，一定要留意那面奇怪的镜子。我被绑着的时候只看了它一眼，就让我觉得坐立不安……
+			Mechanic1: 我一开始是怎么被绑架的？他们中有个家伙会疯狂的幻觉魔法，让我确信我是被请来帮忙安装照明设备的！
+			Pirate0: 是啊，所以传说是真的……一头可怕的巨大怪兽潜伏在深海，伙计。最好你去处理，嗯？
+			Pirate1: 是的，我曾经看到一个海怪从深海浮上来。有些黑暗，有些古老，有些……呃……你要买东西？！
+			SkeletonMerchant0: 要和我这个毫无准备地走进那只老蝙蝠的巢穴的可怜家伙来点特别的交易吗？
+			SkeletonMerchant1: 当你在这些洞穴徘徊时会看到很多东西。有一天，我偶然发现了一个满是鲜血的房间！我告诉你，这景象震撼我的骨髓！
+			Angler0: 我不敢相信{0}搬进了镇子! 现在我可以休息，让他来烹鱼了!
 
 			DreamEater: {
-				Angler0: Yeah, yeah, everyone's going crazy over your 'saving the world' thing. But have you saved the 200 fancy fish I've asked for? If not then it's back to work, minion!
-				Angler1: "'Ocean Essences', huh? Do you think if I have enough, I'll become the Supreme God-Emperor of all Fishkind?! I've got a new quest for you, Supreme Helper Minion! Get for me 100 MILLION of those Ocean thingies, pronto!"
-				ArmsDealer: Peace is all fine and dandy, but what am I supposed to use as target practice now?!
-				Blacksmith: Heh, I told you from day one, brat: I came here to watch the fireworks, and you sure delivered.
-				Clothier: Ever since you freed me from my curse, I figured you were tailor-made for this whole hero business.
-				Cobbler: I can't believe it, never in a million years... But look at you, standing so triumphantly! Ha ha hah! Congratulations, but more importantly: thank you, from the bottom of my heart, hero. Thanks to your incredible bravery, an old friend of mine can rest easy now...
-				ConfusedZombie: I barely remember anything from before I died, but that doesn't mean I can't make new memories. I'll be sure to remember your victory for as long as this body can move!
-				Cook: I could see the battle from here. To think you would risk your life to save us from something as overwhelming as... that. Take a seat kid, I'll cook your favorite meal - it's on me.
-				Cyborg: Simply incredible. I had calculated your odds of survival at less than 0.001% against those creatures and yet here you stand. Truly the will of man is a thing of wonder.
-				Demolitionist: What a series of fireworks that purple guy let out! Can't help but take it as a challenge; one pyrotechnics show that'll blow your socks off, comin' right up!
-				DesertAcolyte: It seems I was right to place my trust in you, my friend. You've protected us from every threat that arose, and for that, I'm truly grateful. Maybe now I can finally relax a little.
-				Diverman: Not bad, kid... Not bad at all. Hopefully you've had fun during all of your adventures out there. I guess you could say I've always been keeping an eye on you.
-				Druid: Normally I'd say something like, 'nature finds a way', but I'm not even sure if Mother Nature could survive if you failed to stop those spirits' carnage... Please take these lilies, in gratitude for your courage!
-				Dryad: To think a threat even more dangerous than the Moon Lord existed out there... It makes me wonder what else lies beyond what we see. Let's not worry about that for now though, {PlayerName}, we should celebrate your victory!
-				DyeTrader: Ah... must you keep that crown above your head, darling? The colors are rich, but its aesthetic is... garish.
-				GoblinTinkerer: I thought for sure we were all doomed when those creatures emerged so I jumped the gun on a confession of mine. It ended up working out though, so maybe I'm glad we almost all died!
-				Golfer: I'd say that battle looked like a hole in one to me, {PlayerName}. Maybe you can finally relax after all that ceaseless fighting and play some golf with me; What do you say?
-				Guide: Congratulations on your victory! I'm sure you've already noticed, but each of the primordial spirits left behind part of their essence over the domain they control after you defeated them. They're as powerful as they sound, and you can make some extremely potent gear with them. As always, I can help you see what you can craft with them!
-				Mechanic: It seems like things are gonna be a lot more peaceful from here on out. Maybe now I can finally focus on my machines... and maybe someone special to me.
-				Merchant: Amazing work, friend! I sold off all my 'end of the world' merchandise, and now thanks to you, I can actually live long enough to kick back and enjoy the benefits!
-				Nurse: I assume that you won't be having too many injuries from here on out? Shame, there goes my greatest money maker.
-				OldMan: I see you're quite the curious person... Thought I might say something interesting, hm? Well savor your victory for now. Our true master will return one day, and when he does, this world will know death once more.
-				Painter: Not another word, {PlayerName}! I'm already starting my newest masterpiece: a capturing of your stupendous battle!
-				PartyGirl_M: That crown! Does that mean you're now the KING OF THE UNIVERSE?! Do you know what this calls for?! The greatest coronation party EVER!!
-				PartyGirl_F: That crown! Does that mean you're now the QUEEN OF THE UNIVERSE?! Do you know what this calls for?! The greatest coronation party EVER!!
-				Pirate: Best be reckonin' that travelin' the seven seas will be smoother sailin' than a newborn's behind now that the Lady High Tide has been quell'd... And prob'ly high time for this ol' swashbuckler to set voyage for a new adventure!
-				Princess: Thank you, {PlayerName}, from the bottom of my heart. It's thanks to you that my subjects and I can enjoy peace and prosperity once more. You're my knight in shining armor!
-				SantaClaus_M: If saving the world doesn't make you a good boy, then I don't know what does. No coal for you this year!
-				SantaClaus_F: If saving the world doesn't make you a good girl, then I don't know what does. No coal for you this year!
-				SkeletonMerchant: Take a gander at that crown above your head! Just which poor sap did you nab that from?
-				Spiritualist: From the moment we first spoke I sensed something special within you. Your spirit exudes an incredible energy, one that I'm honored to have witnessed. Stay golden my friend.
-				Steampunker: An endless source of fire and water fell from those creatures you say? Oy, that sounds like a great way to generate some steam!
-				Stylist: Wasn't aware the primordial forces of Terraria had a sense of humor. 'I saved the world and all I got was this gaudy crown' and all that, right hun?
-				DD2Bartender: Well now. Even back in Etheria I haven't seen a hero defend their home with such bravery and tenacity before. Maybe you do measure up after all.
-				TaxCollector: I see that fancy crown above your head, alright. Bah! You already acted like a despot, now you have the looks to back it up. Just separate me from my lovely gold and leave!
-				Tracker: A reality-ending nightmare entity, kid? You certainly don't cut corners, there's no way I can top that!
-				TravellingMerchant: Hey, I'm back in town! Did I miss anything exciting...?
-				Truffle: I would have never seen the things I've seen recently if I had stayed underground, so thank you for that wonderful - and totally not at all terrifying - show!
-				WeaponMaster0: I was exiled from my people when I chose to side with your kind. They thought me foolish, placing faith in those that dwelled above. I'm sure they're feeling rather foolish themselves after what you've just accomplished. Well done, {PlayerName}.
-				WeaponMaster1: "{0} blankly stares through you... though you swear he's got a small smile..."
-				WitchDoctor: Heroism inspires legends, legends inspire heroism.
-				Wizard: Everyone is quite lively right now! I'm so glad all of you remembered that today was my birthday!
-				BestiaryGirl: Okay, like, wait. One more time. You say there were three of them? Okay yeah, and what did they look like exactly? Like, for real? This bestiary entry is gonna really test my drawing skills, huh?
+				Angler0: 对，对，每个人都为你“拯救世界”的事情而疯狂。但你攒到了我要的200条鱼吗？没有，那就回去工作吧，奴才！
+				Angler1: “海洋精华”，哈？如果我搞到了足够多，我就可以成为鱼类的至高神皇吗？！我有个新任务给你，终极得力仆从！给我搞来一亿个海洋那啥的，立刻就去！
+				ArmsDealer: 和平是美好的，但我现在该拿什么做打靶练习呢？！
+				Blacksmith: 嘿，小子，我到这儿的第一天就和你说了：我来这儿是为了看一场烟火盛宴的，而你真的做到了。
+				Clothier: 自从你把我从诅咒中解放出来，我就觉得你是为成为英雄而生的。
+				Cobbler: 我简直不敢相信，就算过了百万年也不敢……不过看看你，就站在我面前，如此欢欣鼓舞！哈哈哈！祝贺你，但更重要的是，衷心的感谢你，我的英雄。多亏了你那难以置信的无畏精神，我的一位老友终于可以放下心弦了……
+				ConfusedZombie: 我几乎不记得生前的事情，但这不意味着我不能创造新的记忆。只要这具躯体还能动弹，我就永远不会忘记你的胜利！
+				Cook: 我在这里看到了那场战斗。想到你能不顾生命危险救我们于水火之中……坐下吧，孩子，我做了你最爱的饭菜——我请客。
+				Cyborg: 简直难以置信。我计算过你和这些生物作战的生存几率不到0.001%，但你活了下来。人的意志真是令人惊奇。
+				Demolitionist: 那个紫色的东西放场了盛大的烟花！我忍不住想要挑战它；一场会让你大吃一惊的烟火表演马上就要上演了！
+				DesertAcolyte: 看来我对你的信任是正确的，朋友。每一次，你都能保护我们免受灾难，真是太感激了。我现在应该能放松一些了。
+				Diverman: 不错啊，孩子……还不错。希望你在所有的冒险中都玩得很开心。我想说我一直在看着你。
+				Druid: 通常我会说“大自然会有办法的”，如果你不能阻止那些灵魂的厮杀，大自然母亲是否还能生存……请收下这些百合花，感谢你的勇气！
+				Dryad: 一想到有比月亮领主更危险的威胁存在……我就会考虑除了我们所知之外还潜藏者什么。不过，现在我们不要担心，{PlayerName}，我们应该庆祝你的胜利！
+				DyeTrader: 啊……亲爱的，你必须把那顶王冠戴在头上吗？颜色是很丰富，但在审美上有点……过于花哨了。
+				GoblinTinkerer: 当那些生物出现时，我确信我们都死定了，所以我仓促的跑去表白了。但最终还是解决了，所以也许我该庆祝我们的劫后余生！
+				Golfer: 我想说这场战斗对我来说就像是一杆进洞，{PlayerName}。也许你终于可以在无休止的战斗之后放松下来，和我一起打打高尔夫球；你说呢？
+				Guide: 祝贺你的胜利！我相信你已经注意到了，在你击败他们之后，每个始生灾灵都在他们掌握的领域留下了部分精华。它们和听起来一样强大，你可以用它们制作一些非常强力的装备。和往常一样，我可以帮你看看你能用它们制作什么！
+				Mechanic: 看来从现在开始，会变得更加和平了。也许现在我终于可以专注于我的机器了……或是对我来说特别的人。
+				Merchant: 干得好，朋友！我所有的“世界末日用”商品都卖出去了，现在多亏了你，我也可以活得足够长来放松，享受这些利润了！
+				Nurse: 我想从现在开始你应该不会受伤了吧？真遗憾，我少了一个最赚钱的客户。
+				OldMan: 看来你是个很好奇的人……觉得我可能会说一些有趣的话，嗯？现在好好享受你的胜利吧。我们真正的主人总有一天会回来的，当他回来的时候，这个世界将再次认识死亡。
+				Painter: 不必再说了，{PlayerName}！我已经开始创作我的最新杰作：你惊人的战斗瞬间！
+				PartyGirl_M: 那个王冠！这是否意味着你现在是宇宙之王？！你知道这需要什么吗？！有史以来最棒的加冕派对！！
+				PartyGirl_F: 那个王冠！这是否意味着你现在是宇宙女王？！你知道这需要什么吗？！有史以来最棒的加冕派对！！
+				Pirate: 往好处想，既然潮汐之灵已经平息，在七大洋中航行将比婴儿的后背更平稳……也许是这个老海盗开始新的冒险的时候了！
+				Princess: 谢谢你，{PlayerName}，我发自内心的感谢您。因为你，我和我的臣民才能继续享受和平与繁荣，你就是我身穿闪耀盔甲的骑士！
+				SantaClaus_M: 如果拯救世界的小男孩都不是好孩子，那就没有好孩子了。今年不给你煤！
+				SantaClaus_F: 如果拯救世界的小女孩都不是好孩子，那就没有好孩子了。今年不给你煤！
+				SkeletonMerchant: 看看你头上的王冠！你从哪个可怜的笨蛋那里抢来的？
+				Spiritualist: 从我们第一次交谈的那一刻起，我就感觉到你身上有一种特别的东西。你的精神散发出一种不可思议的力量，我很荣幸目睹了这种力量。保持很好我的朋友。
+				Steampunker: 你说那些生物身上源源不断地冒出火和水？噢，这听起来像是产生蒸汽的好方法！
+				Stylist: 没想到泰拉瑞亚的原始力量这么幽默。”我拯救了世界，我得到的只是这顶花哨的王冠什么的，对吧？
+				DD2Bartender: 好了。即使在埃特里亚，我也从未见过英雄如此勇敢和坚定地保卫家园。也许你确实满足了期望。
+				TaxCollector: 我看到你头顶上那顶花哨的皇冠了，呸！你的行径已经是暴君了，现在外表上也是了。又一次拿走我可爱的金子，然后离开！
+				Tracker: 一个终结现实的噩梦实体，孩子？你当然不会走捷径，我不可能超过你！
+				TravellingMerchant: 嘿，我回来了！我错过了什么激动人心的事情吗……？
+				Truffle: 如果我一直待在地下，我就永远不会看到我最近看到的这些，所以谢谢你的精彩，一点也不可怕的 - 表演！
+				WeaponMaster0: 当我选择站在你这一边时，我就被我的种族驱逐了。他们以为我愚蠢，相信天上的神。我敢肯定，在你刚刚完成的事情之后，他们自己也觉得很愚蠢。干得好，{PlayerName}。
+				WeaponMaster1: "{0}迷茫地凝视着你……不过你发誓它带着一丝微笑……"
+				WitchDoctor: 英雄气概造就传奇，传奇造就英雄气概。
+				Wizard: 现在每个人都很活跃！我很高兴你们都记得今天是我的生日！
+				BestiaryGirl: 好吧，等等。再来一次。你说他们有三个？好吧，是的，它们具体是什么样子的？真实些？这个图鉴条目真的考验我的绘画技巧，嗯？
 			}
 		}
 	}
