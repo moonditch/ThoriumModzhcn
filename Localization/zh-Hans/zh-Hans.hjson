@@ -2,218 +2,218 @@ Mods: {
 	ThoriumMod: {
 		Achievements: {
 			ALotARangAchievement: {
-				FriendlyName: A-Lot-a-rang
-				Description: Collect {0} items using a loot-a-rang found from chests deep underground.
+				FriendlyName: 一标多收
+				Description: 用地下深处宝箱中找到的收集回力标收集{0}件物品。
 			}
 
 			AMarblelousVictoryAchievement: {
-				FriendlyName: A Marblelous Victory
-				Description: Defeat the {$NPCs.BuriedChampion.DisplayName}, a peerless warrior thought to be lost to the annals of time.
+				FriendlyName: 大理不凡的胜利
+				Description: 击败{$NPCs.BuriedChampion.DisplayName}，被认为遗忘在岁月中的无双战士。
 			}
 
 			BadBloodAchievement: {
-				FriendlyName: Bad Blood
-				Description: Discover a mysterious bloodstained chamber hidden deep underground.
+				FriendlyName: 坏血
+				Description: 发现隐藏在地下深处的神秘污血密室。
 			}
 
 			BasicLichAchievement: {
-				FriendlyName: Basic Lich
-				Description: Defeat the {$NPCs.Lich.DisplayName}, the cadaveric disciple to the defiler of life.
+				FriendlyName: 基本巫妖
+				Description: 击败{$NPCs.Lich.DisplayName}，生命亵渎者的尸骸化信徒。
 			}
 
 			BeheldAndFelledAchievement: {
-				FriendlyName: Beheld and Felled
-				Description: Defeat the {$NPCs.FallenBeholder.DisplayName}, an eldritch scourge from another dimension.
+				FriendlyName: 见证与陨落
+				Description: 击败{$NPCs.FallenBeholder.DisplayName}，来自另一个维度的奇异灾祸。
 			}
 
 			ChiefOfStaffAchievement: {
-				FriendlyName: Chief of Staff
-				Description: Obtain a healing streak of {0} or above.
+				FriendlyName: 外科主任
+				Description: 获得至少{0}点的治疗连击。
 			}
 
 			DownForTheViscountAchievement: {
-				FriendlyName: Down for the Viscount
-				Description: Defeat the {$NPCs.Viscount.DisplayName}, the oversized despot of the caverns.
+				FriendlyName: 子爵出局
+				Description: 击败{$NPCs.Viscount.DisplayName}，洞穴中的硕大暴君。
 			}
 
 			EarlyThunderBirdAchievement: {
-				FriendlyName: Early (Thunder) Bird
-				Description: Defeat {$NPCs.TheGrandThunderBird.DisplayName} within {0} real-world minutes of entering a newly-generated world.
+				FriendlyName: 早（雷）鸟
+				Description: 进入新生成的世界并在现实时间{0}分钟内击败{$NPCs.TheGrandThunderBird.DisplayName}。
 			}
 
 			EventHorizonAchievement: {
-				FriendlyName: Event Horizon
-				Description: Trap {0} or more enemies in a single black hole simultaneously.
+				FriendlyName: 黑洞边缘
+				Description: 用单个黑洞同时困住至少{0}个敌怪。
 			}
 
 			FlowerPlowerAchievement: {
-				FriendlyName: Flower Plower
-				Description: Defeat {$NPCs.CorpseBloom.DisplayName}, a noxious flora prowling the underground jungle.
+				FriendlyName: 犁花
+				Description: 击败{$NPCs.CorpseBloom.DisplayName}，潜伏在地下丛林的有毒植物。
 			}
 
 			FullEnsembleAchievement: {
 				FriendlyName: 全员合奏
-				Description: 同时让所有的吟游诗人咒音增幅激活。
+				Description: 同时激活所有的吟游诗人咒音增幅。
 			}
 
 			FullUpAchievement: {
-				FriendlyName: Full Up
-				Description: Attain the maximum inspiration and movement speed possible without accessories or buffs.
+				FriendlyName: 满格
+				Description: 不依靠饰品和增益的情况下到达最大灵感值和移动速度。
 			}
 
 			GettingToTheCoreAchievement: {
-				FriendlyName: 深入核心
-				Description: 制作一个元素核心，由整颗行星分量的金属熔铸的合金。
+				FriendlyName: 直达核心
+				Description: 制作元素核心，由整颗行星分量的金属熔铸的合金。
 			}
 
 			GoneButNotForgottenAchievement: {
-				FriendlyName: Gone, But Not Forgotten
-				Description: Defeat the {$NPCs.ForgottenOne.DisplayName}, the nightmarish being lurking in the deepest depths.
+				FriendlyName: 逝而不忘
+				Description: 击败{$NPCs.ForgottenOne.DisplayName}，隐藏在深渊最深处的梦魇般的存在。
 			}
 
 			GuardianAngelAchievement: {
-				FriendlyName: Guardian Angel
-				Description: Save an ally with a healing spell just before they die.
+				FriendlyName: 守卫天使
+				Description: 在队友将死之际用治疗法术挽救他们。
 			}
 
 			GutBusterAchievement: {
-				FriendlyName: Gut Buster
-				Description: Supply the {$NPCs.Cook.DisplayName} with every possible ingredient he could use.
+				FriendlyName: 肠道破坏者
+				Description: 向{$NPCs.Cook.DisplayName}供应他能使用的所有可能材料。
 			}
 
 			HellOfAFindAchievement: {
-				FriendlyName: Hell of a Find
-				Description: Discover a scarlet chest in the deepest, magma-filled levels underground and open its contents.
+				FriendlyName: 地狱级发现
+				Description: 发现地下最深处，岩浆层的绯红箱并打开它。
 			}
 
 			HitTheBeatAchievement: {
-				FriendlyName: Hit the Beat
-				Description: Defeat an enemy in a single blow with a fully powered-up big instrument.
+				FriendlyName: 一锤定音
+				Description: 用完全蓄能的大型乐器一击击败敌怪。
 			}
 
 			HomeTurfAchievement: {
-				FriendlyName: Home Turf
-				Description: Plant and grow an exotic tree on astroturf.
+				FriendlyName: 自家草皮
+				Description: 在人造草皮上种植并培育一棵异域树木。
 			}
 
 			ImagineAchievement: {
-				FriendlyName: Imagine...
-				Description: Wear {0} pairs of shoes on your one pair of legs. Somehow.
+				FriendlyName: 想象一下……
+				Description: 一双腿上穿{0}双鞋。怎么整的。
 			}
 
 			JellyfishJamboreeAchievement: {
-				FriendlyName: Jellyfish Jamboree
-				Description: Defeat the {$NPCs.QueenJellyfish.DisplayName}, the mutant matriarch of all jellyfish.
+				FriendlyName: 水母狂欢
+				Description: 击败{$NPCs.QueenJellyfish.DisplayName}，所有水母的变异族长。
 			}
 
 			KeepingTrackAchievement: {
-				FriendlyName: Keeping Track
-				Description: Complete all the monster contracts given by the {$NPCs.Tracker.DisplayName}.
+				FriendlyName: 追踪有术
+				Description: 完成{$NPCs.Tracker.DisplayName}提供的所有怪物合同。
 			}
 
 			MakeItRainAchievement: {
-				FriendlyName: Make it Rain
-				Description: Collect over {0} platinum using money-generating items.
+				FriendlyName: 财源滚滚
+				Description: 使用钱币生成物品收集超过{0}铂金。
 			}
 
 			MakingGreatStridesAchievement: {
-				FriendlyName: Making Great Strides
-				Description: Defeat a {$NPCs.BoreanStrider.DisplayName}, a gargantuan spider that appears only in the harshest blizzards.
+				FriendlyName: 长足进展
+				Description: 击败{$NPCs.BoreanStrider.DisplayName}，仅出现在最猛烈暴风雪中的巨型蜘蛛。
 			}
 
 			MirrorMatchAchievement: {
-				FriendlyName: Mirror Match
-				Description: Defeat the {$NPCs.Illusionist.DisplayName}, an arcane artificer lurking from a mirrored dimension.
+				FriendlyName: 镜像对决
+				Description: 击败{$NPCs.Illusionist.DisplayName}，潜伏于镜像维度的奥术工匠。
 			}
 
 			MonsterMashAchievement: {
-				FriendlyName: Monster Mash
-				Description: Defeat {$NPCs.PatchWerk.DisplayName}, a monstrous amalgamate of the bloodstained night.
+				FriendlyName: 怪物杂烩
+				Description: 击败{$NPCs.PatchWerk.DisplayName}，血夜的怪物聚合体。
 			}
 
 			NewKidsOnTheBlockAchievement: {
-				FriendlyName: New Kids on the Block
-				Description: Have all the newly available town NPCs living in your world.
+				FriendlyName: 街区的新伙伴
+				Description: 世界中入住所有新的城镇NPC。
 			}
 
 			NoSwingWastedAchievement: {
-				FriendlyName: No Swing Wasted
-				Description: Defeat a boss using only sheath strikes.
+				FriendlyName: 百挥百中
+				Description: 只用剑鞘攻击击败一个Boss。
 			}
 
 			OooSparklyAchievement: {
-				FriendlyName: Ooo! Sparkly!
-				Description: Mine your first nugget of strange, unknown ore.
+				FriendlyName: 哦！亮晶晶！
+				Description: 开采第一块奇特的未知矿石。
 			}
 
 			PainInTheGlassAchievement: {
-				FriendlyName: Pain in the Glass
-				Description: Get fooled by a mischievous mirror's fake items {0} times.
+				FriendlyName: 镜中钉
+				Description: 被调皮镜子的假物品骗到{0}次。
 			}
 
 			PrivateCollectionAchievement: {
-				FriendlyName: Private Collection
-				Description: Collect one of every painting in the Thorium Mod.
+				FriendlyName: 私人收藏
+				Description: 收集瑟银模组中的每幅绘画作品。
 			}
 
 			RagnarokedTheHouseAchievement: {
-				FriendlyName: Ragnaröked the House
-				Description: Defeat every boss and mini-boss in the Thorium Mod.
+				FriendlyName: 诸神黄昏般震撼全场
+				Description: 击败瑟银模组中的每个Boss和迷你Boss。
 			}
 
 			SaviorOfTerrariaAchievement: {
-				FriendlyName: Savior of Terraria
-				Description: Stop {$Common.ThePrimordials}, trio of reality-tearing menaces, and save Terraria.
+				FriendlyName: 泰拉瑞亚救世主
+				Description: 阻止{$Common.ThePrimordials}，三个撕裂现实的威胁并拯救泰拉瑞亚。
 			}
 
 			ShockAndCawAchievement: {
-				FriendlyName: Shock and Caw
-				Description: Defeat {$NPCs.TheGrandThunderBird.DisplayName}, the stunning overseer of the desert skies.
+				FriendlyName: 震慑鸦鸣
+				Description: 击败{$NPCs.TheGrandThunderBird.DisplayName}，沙漠天空的惊艳主宰。
 			}
 
 			TheBestYouCanBeAchievement: {
-				FriendlyName: The Best You Can Be
-				Description: Obtain and consume every permanent boost, both familiar and new.
+				FriendlyName: 登峰造极
+				Description: 获取并使用每个永久性能力提升，包括熟悉的和新的。
 			}
 
 			TookForGraniteAchievement: {
-				FriendlyName: Took for Granite
-				Description: Defeat the {$NPCs.GraniteEnergyStorm.DisplayName}, a supercharged anomaly energizing the granite caves.
+				FriendlyName: 理所当岩
+				Description: 击败{$NPCs.GraniteEnergyStorm.DisplayName}，注能花岗岩洞穴的超载异象。
 			}
 
 			ToolsOfTheTradeAchievement: {
-				FriendlyName: Tools of the Trade
-				Description: Obtain and learn every secret thrower technique.
+				FriendlyName: 看家本领
+				Description: 获取并学习每个秘密投掷卷轴。
 			}
 
 			UseYourImaginationAchievement: {
-				FriendlyName: Use Your Imagination
-				Description: Craft an inspiration fragment out of fallen stars and thorium, and consume it.
+				FriendlyName: 发挥你的想象
+				Description: 用坠落之星和瑟银锭制作灵感碎片并使用它。
 			}
 
 			UtterlyFinishedOffAchievement: {
-				FriendlyName: Utterly Finished Off
-				Description: Defeat the {$NPCs.StarScouter.DisplayName}, a sightseer from a far away planet.
+				FriendlyName: 赶尽杀绝
+				Description: 击败{$NPCs.StarScouter.DisplayName}，来自遥远星球的观星者。
 			}
 
 			WaterYouExpectingAchievement: {
-				FriendlyName: Water You Expecting?
-				Description: Delve into the aquatic depths under the ocean, and find a lost treasure chest.
+				FriendlyName: 你期待水吗？
+				Description: 深入海洋下的深海并找到遗失的宝藏箱。
 			}
 
 			WaveDasherAchievement: {
-				FriendlyName: Wave Dasher
-				Description: Discover and consume your first crystal wave under the ocean.
+				FriendlyName: 凌波微步
+				Description: 在海洋下发现并使用第一个水晶波痕。
 			}
 
 			WorldlyAffairAchievement: {
-				FriendlyName: Worldly Affair
-				Description: Obtain and use a world engine to change the difficulty of the world.
+				FriendlyName: 世事变迁
+				Description: 获得世界引擎并用它改变世界的难度。
 			}
 
 			YouMustBeJokingAchievement: {
-				FriendlyName: You Must Be Joking...
-				Description: Use a world engine when it doesn't matter. You know the button is right there, right?
+				FriendlyName: 你开玩笑的吧……
+				Description: 在无关紧要的时候使用世界引擎。你知道按钮就在那儿，对吧？
 			}
 		}
 
