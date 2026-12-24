@@ -1,5 +1,222 @@
 Mods: {
 	ThoriumMod: {
+		Achievements: {
+			ALotARangAchievement: {
+				FriendlyName: 一标多收
+				Description: 用地下深处宝箱中找到的收集回力标收集{0}件物品。
+			}
+
+			AMarblelousVictoryAchievement: {
+				FriendlyName: 大理不凡的胜利
+				Description: 击败{$NPCs.BuriedChampion.DisplayName}，被认为遗忘在岁月中的无双战士。
+			}
+
+			BadBloodAchievement: {
+				FriendlyName: 坏血
+				Description: 发现隐藏在地下深处的神秘污血密室。
+			}
+
+			BasicLichAchievement: {
+				FriendlyName: 基本巫妖
+				Description: 击败{$NPCs.Lich.DisplayName}，生命亵渎者的尸骸化信徒。
+			}
+
+			BeheldAndFelledAchievement: {
+				FriendlyName: 见证与陨落
+				Description: 击败{$NPCs.FallenBeholder.DisplayName}，来自另一个维度的奇异灾祸。
+			}
+
+			ChiefOfStaffAchievement: {
+				FriendlyName: 外科主任
+				Description: 获得至少{0}点的治疗连击。
+			}
+
+			DownForTheViscountAchievement: {
+				FriendlyName: 子爵出局
+				Description: 击败{$NPCs.Viscount.DisplayName}，洞穴中的硕大暴君。
+			}
+
+			EarlyThunderBirdAchievement: {
+				FriendlyName: 早（雷）鸟
+				Description: 进入新生成的世界并在现实时间{0}分钟内击败{$NPCs.TheGrandThunderBird.DisplayName}。
+			}
+
+			EventHorizonAchievement: {
+				FriendlyName: 黑洞边缘
+				Description: 用单个黑洞同时困住至少{0}个敌怪。
+			}
+
+			FlowerPlowerAchievement: {
+				FriendlyName: 犁花
+				Description: 击败{$NPCs.CorpseBloom.DisplayName}，潜伏在地下丛林的有毒植物。
+			}
+
+			FullEnsembleAchievement: {
+				FriendlyName: 全员合奏
+				Description: 同时激活所有的吟游诗人咒音增幅。
+			}
+
+			FullUpAchievement: {
+				FriendlyName: 满格
+				Description: 不依靠饰品和增益的情况下到达最大灵感值和移动速度。
+			}
+
+			GettingToTheCoreAchievement: {
+				FriendlyName: 直达核心
+				Description: 制作元素核心，由整颗行星分量的金属熔铸的合金。
+			}
+
+			GoneButNotForgottenAchievement: {
+				FriendlyName: 逝而不忘
+				Description: 击败{$NPCs.ForgottenOne.DisplayName}，隐藏在深渊最深处的梦魇般的存在。
+			}
+
+			GuardianAngelAchievement: {
+				FriendlyName: 守卫天使
+				Description: 在队友将死之际用治疗法术挽救他们。
+			}
+
+			GutBusterAchievement: {
+				FriendlyName: 肠道破坏者
+				Description: 向{$NPCs.Cook.DisplayName}供应他能使用的所有可能材料。
+			}
+
+			HellOfAFindAchievement: {
+				FriendlyName: 地狱级发现
+				Description: 发现地下最深处，岩浆层的绯红箱并打开它。
+			}
+
+			HitTheBeatAchievement: {
+				FriendlyName: 一锤定音
+				Description: 用完全蓄能的大型乐器一击击败敌怪。
+			}
+
+			HomeTurfAchievement: {
+				FriendlyName: 自家草皮
+				Description: 在人造草皮上种植并培育一棵异域树木。
+			}
+
+			ImagineAchievement: {
+				FriendlyName: 想象一下……
+				Description: 一双腿上穿{0}双鞋。怎么整的。
+			}
+
+			JellyfishJamboreeAchievement: {
+				FriendlyName: 水母狂欢
+				Description: 击败{$NPCs.QueenJellyfish.DisplayName}，所有水母的变异族长。
+			}
+
+			KeepingTrackAchievement: {
+				FriendlyName: 追踪有术
+				Description: 完成{$NPCs.Tracker.DisplayName}提供的所有怪物合同。
+			}
+
+			MakeItRainAchievement: {
+				FriendlyName: 财源滚滚
+				Description: 使用钱币生成物品收集超过{0}铂金。
+			}
+
+			MakingGreatStridesAchievement: {
+				FriendlyName: 长足进展
+				Description: 击败{$NPCs.BoreanStrider.DisplayName}，仅出现在最猛烈暴风雪中的巨型蜘蛛。
+			}
+
+			MirrorMatchAchievement: {
+				FriendlyName: 镜像对决
+				Description: 击败{$NPCs.Illusionist.DisplayName}，潜伏于镜像维度的奥术工匠。
+			}
+
+			MonsterMashAchievement: {
+				FriendlyName: 怪物杂烩
+				Description: 击败{$NPCs.PatchWerk.DisplayName}，血夜的怪物聚合体。
+			}
+
+			NewKidsOnTheBlockAchievement: {
+				FriendlyName: 街区的新伙伴
+				Description: 世界中入住所有新的城镇NPC。
+			}
+
+			NoSwingWastedAchievement: {
+				FriendlyName: 百挥百中
+				Description: 只用剑鞘攻击击败一个Boss。
+			}
+
+			OooSparklyAchievement: {
+				FriendlyName: 哦！亮晶晶！
+				Description: 开采第一块奇特的未知矿石。
+			}
+
+			PainInTheGlassAchievement: {
+				FriendlyName: 镜中钉
+				Description: 被调皮镜子的假物品骗到{0}次。
+			}
+
+			PrivateCollectionAchievement: {
+				FriendlyName: 私人收藏
+				Description: 收集瑟银模组中的每幅绘画作品。
+			}
+
+			RagnarokedTheHouseAchievement: {
+				FriendlyName: 诸神黄昏般震撼全场
+				Description: 击败瑟银模组中的每个Boss和迷你Boss。
+			}
+
+			SaviorOfTerrariaAchievement: {
+				FriendlyName: 泰拉瑞亚救世主
+				Description: 阻止{$Common.ThePrimordials}，三个撕裂现实的威胁并拯救泰拉瑞亚。
+			}
+
+			ShockAndCawAchievement: {
+				FriendlyName: 震慑鸦鸣
+				Description: 击败{$NPCs.TheGrandThunderBird.DisplayName}，沙漠天空的惊艳主宰。
+			}
+
+			TheBestYouCanBeAchievement: {
+				FriendlyName: 登峰造极
+				Description: 获取并使用每个永久性能力提升，包括熟悉的和新的。
+			}
+
+			TookForGraniteAchievement: {
+				FriendlyName: 理所当岩
+				Description: 击败{$NPCs.GraniteEnergyStorm.DisplayName}，注能花岗岩洞穴的超载异象。
+			}
+
+			ToolsOfTheTradeAchievement: {
+				FriendlyName: 看家本领
+				Description: 获取并学习每个秘密投掷卷轴。
+			}
+
+			UseYourImaginationAchievement: {
+				FriendlyName: 发挥你的想象
+				Description: 用坠落之星和瑟银锭制作灵感碎片并使用它。
+			}
+
+			UtterlyFinishedOffAchievement: {
+				FriendlyName: 赶尽杀绝
+				Description: 击败{$NPCs.StarScouter.DisplayName}，来自遥远星球的观星者。
+			}
+
+			WaterYouExpectingAchievement: {
+				FriendlyName: 你期待水吗？
+				Description: 深入海洋下的深海并找到遗失的宝藏箱。
+			}
+
+			WaveDasherAchievement: {
+				FriendlyName: 凌波微步
+				Description: 在海洋下发现并使用第一个水晶波痕。
+			}
+
+			WorldlyAffairAchievement: {
+				FriendlyName: 世事变迁
+				Description: 获得世界引擎并用它改变世界的难度。
+			}
+
+			YouMustBeJokingAchievement: {
+				FriendlyName: 你开玩笑的吧……
+				Description: 在无关紧要的时候使用世界引擎。你知道按钮就在那儿，对吧？
+			}
+		}
+
 		Announcements: {
 			WorldEngineChange: 世界难度已改为{0}。
 			LodestoneWarning1: 你的世界已散播地脉矿！
@@ -235,7 +452,7 @@ Mods: {
 
 			BeetleCarapace: {
 				DisplayName: 甲虫甲壳
-				Description: 增加{0}%伤害减免并可以反弹伤害
+				Description: 增加{0}%伤害抗性并可以反弹伤害
 			}
 
 			BlightFever: {
@@ -433,9 +650,9 @@ Mods: {
 				Description: 治疗法术会额外治疗{0}点生命值
 			}
 
-			AuraDamageReduction: {
-				DisplayName: 光环: 伤害减免
-				Description: 伤害减免增加{0}%
+			AuraDamageResistance: {
+				DisplayName: 光环: 伤害抗性
+				Description: 伤害抗性增加{0}%
 			}
 
 			BloodBoost: {
@@ -480,7 +697,7 @@ Mods: {
 
 			CrystalWishBuff: {
 				DisplayName: 水晶之愿
-				Description: 伤害减免增加{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			Cured: {
@@ -520,12 +737,13 @@ Mods: {
 
 			DreamMegaphoneBuff: {
 				DisplayName: 梦想扩音器
-				Description: 伤害增加20%
+				Description: 伤害增加{0}%
 			}
 
 			DreamMegaphoneDebuff: {
 				DisplayName: 梦想扩音器
-				Description: 所受伤害增加40%
+				Description: ""
+				Effect: 伤害抗性降低{0}%
 			}
 
 			DreamWeaversHoodDebuff: {
@@ -558,7 +776,7 @@ Mods: {
 				Description: 所受到的光辉伤害增加{0}点
 			}
 
-			ForgottenCrossNecklaceBuff: {
+			TheLostCrossBuff: {
 				DisplayName: 神圣之御
 				Description: 防御增加{0}点
 			}
@@ -625,7 +843,7 @@ Mods: {
 
 			MarrowScepterBuff: {
 				DisplayName: 骨质盔甲
-				Description: 伤害减免增加{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			Mortality: {
@@ -650,7 +868,7 @@ Mods: {
 
 			ProtectiveEnergy: {
 				DisplayName: 能量庇护
-				Description: 伤害减免增加5%
+				Description: 伤害抗性增加{0}%
 			}
 
 			QuickRecovery: {
@@ -660,7 +878,7 @@ Mods: {
 
 			SerpentsBubbleWandBuff: {
 				DisplayName: 海蛇泡泡
-				Description: 生命恢复速率增加，伤害减免增加{0}%
+				Description: 生命恢复速率增加，伤害抗性增加{0}%
 			}
 
 			ShieldDroneBeaconBuff: {
@@ -686,7 +904,7 @@ Mods: {
 
 			SpiritualistProtectionBuff: {
 				DisplayName: 庇护: 守护
-				Description: 伤害减免增加{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			SpiritualistRecoveryBuff: {
@@ -1220,7 +1438,7 @@ Mods: {
 
 			RapierBuff: {
 				DisplayName: 防守姿态
-				Description: 所受伤害降低{0}%
+				Description: 伤害抗性增加{0}%
 			}
 
 			RealityBearer: {
@@ -1240,7 +1458,7 @@ Mods: {
 
 			YoyoProtectionBuff: {
 				DisplayName: 悠悠庇护
-				Description: 你所受到的下次攻击的伤害会降低{0}%
+				Description: 你对下次攻击的伤害抗性增加{0}%
 			}
 
 			YoyoProtectionDebuff: {
@@ -1540,7 +1758,7 @@ Mods: {
 
 			VampiresCurseBuff: {
 				DisplayName: 吸血鬼之咒
-				Description: 你被强行变成了一只虚弱的蝙蝠！
+				Description: 你被强行变成了一只毫无防御的蝙蝠！
 			}
 
 			WarmongerBuff: {
@@ -1723,8 +1941,8 @@ Mods: {
 			}
 
 			DamageReduction: {
-				DisplayName: 伤害减免
-				Tooltip: 受到的伤害降低{0}%
+				DisplayName: 伤害抗性
+				Tooltip: 伤害抗性增加{0}%
 			}
 
 			Defense: {
@@ -2356,15 +2574,6 @@ Mods: {
 					'''
 					让诱人的种子传播扩散
 					伤害敌怪会获得短暂的生命恢复
-					'''
-			}
-
-			BloomWeave: {
-				DisplayName: 繁花布
-				Tooltip:
-					'''
-					“这块布的质量不像你见过的任何东西”
-					[c/70DB93:获取方式：世纪之花/世纪之花宝藏袋掉落]
 					'''
 			}
 
@@ -3702,7 +3911,7 @@ Mods: {
 				DisplayName: 恐惧驱散者
 				Tooltip:
 					'''
-					降低{0}%所受伤害
+					伤害抗性增加{0}%
 					敌怪不太可能瞄准你
 					'''
 			}
@@ -4743,7 +4952,8 @@ Mods: {
 					'''
 					“注入永恒的血液”
 					敌怪更有可能以你为目标
-					{0}%概率完全抵消到来的伤害
+					增加{0}%伤害抗性
+					{1}%概率抵消到来的伤害
 					'''
 			}
 
@@ -4771,7 +4981,8 @@ Mods: {
 				Tooltip:
 					'''
 					“注入永恒的血液”
-					增加{0}%移动速度
+					增加{0}%伤害抗性
+					增加{1}%移动速度
 					'''
 			}
 
@@ -4785,7 +4996,7 @@ Mods: {
 				Tooltip:
 					'''
 					“注入永恒的血液”
-					增加{0}%伤害减免
+					增加{0}%伤害抗性
 					'''
 				SetBonus: 最大生命值增加{0}
 			}
@@ -5370,7 +5581,7 @@ Mods: {
 				DisplayName: 甲虫冲击波
 				Tooltip:
 					'''
-					开火时会增加{0}%伤害减免
+					开火时会增加{0}%伤害抗性
 					开火时会降低{1}%移动速度
 					{$CommonItemTooltip.PercentChanceToSaveAmmo}
 					'''
@@ -5424,7 +5635,7 @@ Mods: {
 				DisplayName: 爆炸盾
 				Tooltip:
 					'''
-					所受伤害降低{0}%
+					伤害抗性增加{0}%
 					免疫敌怪击退且敌怪更有可能攻击你
 					每{1}秒，受到伤害会在你周围释放一场不稳定的爆炸
 					爆炸伤害与你的防御相关
@@ -5441,7 +5652,7 @@ Mods: {
 				Tooltip:
 					'''
 					你的悠悠球伤害会造成霜冻并有概率冻结敌怪
-					用悠悠球对敌怪造成伤害会提供你{0}%伤害减免，直到受击
+					用悠悠球对敌怪造成伤害会提供你{0}%伤害抗性，直到受击
 					此效果在保护你后必须花{1}秒重新充能
 					'''
 			}
@@ -5550,8 +5761,8 @@ Mods: {
 				Tooltip:
 					'''
 					“这款披风的结构旨在引导你度过艰难的日子”
-					你随时间获取至多{0}%伤害减免
-					受击时会将此加成变为-{1}%伤害减免
+					你随时间获取至多{0}%伤害抗性
+					受击时会将此加成变为-{1}%伤害抗性
 					当此加成高于{2}%时，你会获得至多{3}点生命恢复并能阻挡{4}次伤害性攻击
 					'''
 			}
@@ -5774,7 +5985,7 @@ Mods: {
 				Tooltip:
 					'''
 					“这东西OOONNN!?~”
-					相反，它会增加40%你所受的伤害，持续30秒
+					每个受增幅的玩家降低{0}%伤害抗性，持续{1}秒，至多-{2}%
 					'''
 			}
 
@@ -6153,7 +6364,7 @@ Mods: {
 
 			HeartOfStone: {
 				DisplayName: 岩石之心
-				Tooltip: 你的防御会随你在世界中的深度增加
+				Tooltip: 你在地下越深，增加的防御越多
 			}
 
 			HeartOfTheJungle: {
@@ -6176,7 +6387,7 @@ Mods: {
 				DisplayName: 天国之门
 				Tooltip:
 					'''
-					快速释放天国武器风暴，用“神圣之怒”短暂祝福击中的敌怪
+					快速释放天国武器风暴，用“{$Buffs.HolyGlare.DisplayName}”短暂祝福击中的敌怪
 					受神圣之怒影响的敌怪所受伤害增加{0}%
 					'''
 			}
@@ -6760,7 +6971,7 @@ Mods: {
 					“一个人应当小心内心的贪婪”
 					所有攻击使敌怪掉落更多金
 					击中的敌怪会掉落额外钱币
-					受到的伤害增加{0}%
+					伤害抗性降低{0}%
 					'''
 			}
 
@@ -6908,7 +7119,7 @@ Mods: {
 
 			Saba: {
 				DisplayName: 圣剑
-				Tooltip: 发射双子眼光束
+				Tooltip: 每五次击中释放激光束
 			}
 
 			SacredHeart: {
@@ -6924,7 +7135,7 @@ Mods: {
 				DisplayName: 沙罩袋
 				Tooltip:
 					'''
-					用悠悠球伤害敌怪会提供你{0}%伤害减免，直到受击
+					用悠悠球伤害敌怪会提供你{0}%伤害抗性，直到受击
 					此效果在保护你后必须重新充能{1}秒
 					'''
 			}
@@ -7853,7 +8064,7 @@ Mods: {
 					'''
 					“变得像潮汐一样势不可挡”
 					增加{0}%近战伤害
-					增加{1}%伤害减免
+					增加{1}%伤害抗性
 					生命再生增加{2}
 					每{3}秒产生一个漂浮球
 					每颗球会增加{4}%防御
@@ -8725,7 +8936,11 @@ Mods: {
 
 			AquaiteScythe: {
 				DisplayName: 海波镰刀
-				Tooltip: 快速在你周围旋转一把海波镰刀
+				Tooltip:
+					'''
+					快速在你周围旋转一把海波镰刀
+					旋转时你可以在水中自由移动
+					'''
 			}
 
 			ArchangelHeart: {
@@ -8892,7 +9107,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一根由骨头制作的棒子
-					每次挥舞首次击中有概率释放一颗燃烧骨头
+					伤害敌怪时定期释放燃烧骨头
 					'''
 			}
 
@@ -8944,7 +9159,7 @@ Mods: {
 					'''
 					按下“{$Keybinds.ArmorAbility.DisplayName}”键会消耗{0}魔力在你的光标周围召唤一个大型光环
 					光环接触的队友会获得伤害，伤害减免，防御和生命恢复的提升
-					光环接触的敌怪会受到神圣之怒且受到所有来源的伤害增加{1}%
+					光环接触的敌怪会受到“{$Buffs.HolyGlare.DisplayName}”且受到所有来源的伤害增加{1}%
 					'''
 			}
 
@@ -8994,11 +9209,7 @@ Mods: {
 
 			ChristmasCheer: {
 				DisplayName: 圣诞祝福
-				Tooltip:
-					'''
-					快速在你周围旋转圣诞节的意志
-					挥舞时释放一道无害但冻结的冰锥
-					'''
+				Tooltip: 在你周围旋转圣诞意志，会试图冻结附近敌怪
 			}
 
 			CleansingWaterPouch: {
@@ -9230,7 +9441,7 @@ Mods: {
 					降低{0}%非光辉伤害
 					增加{1}%光辉伤害
 					增加{2}%光辉暴击率
-					增加{3}%伤害减免
+					增加{3}%伤害抗性
 					治疗法术会额外治疗{4}点生命值
 					'''
 			}
@@ -9242,6 +9453,7 @@ Mods: {
 					降低{0}%非光辉伤害
 					增加{1}%光辉伤害
 					增加{2}%光辉暴击率
+					增加{3}%伤害抗性
 					生命再生速率增加
 					'''
 				SetBonus: 受到伤害会治疗附近队友所受伤害{0}%的生命值
@@ -9254,9 +9466,10 @@ Mods: {
 					降低{0}%非光辉伤害
 					增加{1}%光辉伤害
 					增加{2}%光辉暴击率
-					降低{3}%魔力消耗
-					增加{4}%移动速度
-					治疗法术会额外治疗{5}点生命值
+					增加{3}%伤害抗性
+					降低{4}%魔力消耗
+					增加{5}%移动速度
+					治疗法术会额外治疗{6}点生命值
 					'''
 			}
 
@@ -9282,10 +9495,9 @@ Mods: {
 				DisplayName: 追忆十字项链
 				Tooltip:
 					'''
-					治疗法术会增加被治疗目标{0}点防御，持续{1}秒
+					{$Items.TheLostCross.Tooltip@0}
 					延长受伤后的无敌帧时间
 					'''
-				FluffTooltip: “让你想起一位老朋友……”
 			}
 
 			Gauze: {
@@ -9321,14 +9533,18 @@ Mods: {
 				DisplayName: 圣神祝福
 				Tooltip:
 					'''
-					发射一道光脉冲，用“神圣之怒”祝福敌怪
+					发射一道光脉冲，用“{$Buffs.HolyGlare.DisplayName}”祝福敌怪
 					对受到神圣之怒敌怪造成的伤害增加{0}%
 					'''
 			}
 
 			HallowedScythe: {
 				DisplayName: 神圣镰刀
-				Tooltip: 快速在你周围旋转一把神圣镰刀
+				Tooltip:
+					'''
+					快速在你周围旋转一把神圣镰刀
+					对敌怪短暂施加“{$Buffs.HolyGlare.DisplayName}”，让它们受到的伤害增加{0}%
+					'''
 			}
 
 			HeadMirror: {
@@ -9638,7 +9854,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一根水晶棍棒
-					每次旋转首次击中会释放一阵水晶
+					伤害敌怪时定期释放一阵水晶
 					'''
 			}
 
@@ -9717,7 +9933,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一根神秘棍棒
-					每次旋转首次击中敌怪会治疗附近队友
+					伤害敌怪时会定期治疗附近队友
 					'''
 			}
 
@@ -10238,8 +10454,8 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一把血镰刀
-					释放吸血的双重脉冲
 					直接造成伤害时会为你附近队友的攻击注入生命偷取特性
+					伤害敌怪时定期释放可以偷取生命力的血液
 					'''
 			}
 
@@ -10248,14 +10464,18 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一把带负面效果的镰刀
-					释放腐化火焰的双重脉冲
 					直接造成伤害时会为你附近队友的攻击注入暗夜能量
+					伤害敌怪时定期释放腐化火焰
 					'''
 			}
 
 			TrueHallowedScythe: {
 				DisplayName: 真·神圣镰刀
-				Tooltip: 快速在你周围旋转一把附魔镰刀
+				Tooltip:
+					'''
+					快速在你周围旋转一把附魔镰刀
+					对敌怪短暂施加“{$Buffs.HolyGlare.DisplayName}”，让它们受到的伤害增加{0}%
+					'''
 			}
 
 			TurnUndead: {
@@ -10739,11 +10959,8 @@ Mods: {
 
 			TheLostCross: {
 				DisplayName: 遗失十字架
-				Tooltip:
-					'''
-					“让你想起一位老朋友……”
-					治疗法术会增加被治疗目标14点防御，持续15秒
-					'''
+				Tooltip: 治疗法术会增加被治疗目标{0}点防御，持续{1}秒
+				FluffTooltip: “让你想起一位老朋友……”
 			}
 
 			WitherStaff: {
@@ -10800,8 +11017,8 @@ Mods: {
 				SetBonus:
 					'''
 					敌怪更有可能以你为目标
-					每失去{1}%生命值增加{0}%伤害减免
-					低于{1}%生命值时伤害减免到达最大{2}%
+					每失去{1}%生命值增加{0}%伤害抗性
+					低于{1}%生命值时伤害抗性到达最大{2}%
 					'''
 			}
 
@@ -11477,8 +11694,8 @@ Mods: {
 				Tooltip:
 					'''
 					增加{0}%火星武器伤害
-					增加{1}%伤害减免
-					增加{2}%暴击率
+					增加{1}%暴击率
+					增加{2}%伤害抗性
 					'''
 				SetBonus:
 					'''
@@ -11492,7 +11709,7 @@ Mods: {
 				Tooltip:
 					'''
 					增加{0}%火星武器伤害
-					增加{1}%伤害减免
+					增加{1}%伤害抗性
 					增加{2}%移动速度
 					'''
 			}
@@ -11502,7 +11719,7 @@ Mods: {
 				Tooltip:
 					'''
 					增加{0}%火星武器伤害
-					增加{1}%伤害减免
+					增加{1}%伤害抗性
 					每个附近敌怪增加{2}点伤害
 					'''
 			}
@@ -11961,7 +12178,7 @@ Mods: {
 				DisplayName: 太空甲虫壳
 				Tooltip:
 					'''
-					伤害减免增加{0}%
+					伤害抗性增加{0}%
 					你会持续生成{1}点的生命护盾
 					'''
 			}
@@ -11980,7 +12197,7 @@ Mods: {
 				Tooltip:
 					'''
 					“它很重”
-					伤害减免增加{0}%
+					伤害抗性增加{0}%
 					移动速度和跳跃高度略微降低
 					免疫蹒跚者的链球
 					'''
@@ -12150,9 +12367,9 @@ Mods: {
 				Tooltip:
 					'''
 					“当他们背弃泰拉瑞亚时，他背弃了他们……”
-					增加{0}%伤害减免
-					增加{1}%伤害
-					增加{2}%暴击率
+					增加{0}%伤害
+					增加{1}%暴击率
+					增加{2}%伤害抗性
 					你的受雇恶魔会多造成{3}%伤害并对击中的敌怪施加暗影焰
 					'''
 			}
@@ -12495,14 +12712,29 @@ Mods: {
 				Tooltip: 发射一道涡流
 			}
 
+			ABardPaint: {
+				DisplayName: 一位吟游诗人
+				Tooltip: “B. Mitts”
+			}
+
 			AdorationoftheGoldBunnyPaint: {
 				DisplayName: 金兔的崇拜
 				Tooltip: “H. Sixfore”
 			}
 
+			AHealerFromTheDarkPaint: {
+				DisplayName: 来自黑暗的牧师
+				Tooltip: “B. Mitts”
+			}
+
 			AquaticParadisePaint: {
 				DisplayName: 水上乐园
 				Tooltip: “C. Sonds”
+			}
+
+			AThrowerPaint: {
+				DisplayName: 一位投手
+				Tooltip: “B. Mitts”
 			}
 
 			AToastPaint: {
@@ -12518,6 +12750,11 @@ Mods: {
 			BlankPainting: {
 				DisplayName: 空白画作
 				Tooltip: “你可以画任何东西！”
+			}
+
+			BornOfAbyssPaint: {
+				DisplayName: 深渊诞生
+				Tooltip: “T. J. Proto”
 			}
 
 			ChorusofAndrewPaint: {
@@ -12540,6 +12777,11 @@ Mods: {
 				Tooltip: “S. Day”
 			}
 
+			DownTheBunnyHillPaint: {
+				DisplayName: 骑兔下丘
+				Tooltip: “M. Tea”
+			}
+
 			EarthenEnergyPaint: {
 				DisplayName: 大地的能量
 				Tooltip: “B. Mitts”
@@ -12548,6 +12790,11 @@ Mods: {
 			EmpireofNightPaint: {
 				DisplayName: 夜之帝国
 				Tooltip: “M. B. Nana”
+			}
+
+			EnnuiPaint: {
+				DisplayName: 倦怠
+				Tooltip: “B. Mitts”
 			}
 
 			EntirelyHerePaint: {
@@ -12586,6 +12833,16 @@ Mods: {
 				Tooltip: “H. Sixfore”
 			}
 
+			IsThisAPigronPaint: {
+				DisplayName: 这是只猪龙吗？
+				Tooltip: “O. Land”
+			}
+
+			ItWasMadeForMeToSlamInPaint: {
+				DisplayName: 为我造来猛砸的
+				Tooltip: “T. J. Proto”
+			}
+
 			JellyintheWaterPaint: {
 				DisplayName: 水母
 				Tooltip: “G. Son”
@@ -12611,6 +12868,11 @@ Mods: {
 				Tooltip: “S. Cratch”
 			}
 
+			LoadEmUpPaint: {
+				DisplayName: 装填上膛
+				Tooltip: “B. Mitts的涂鸦签名”
+			}
+
 			LoudFootstepsPaint: {
 				DisplayName: 大踏步
 				Tooltip: “M. Earl”
@@ -12621,9 +12883,29 @@ Mods: {
 				Tooltip: “T. Flat”
 			}
 
+			NidekTondoPaint: {
+				DisplayName: Nidek圆画
+				Tooltip: “O. Land”
+			}
+
 			PaintedPiratePaint: {
 				DisplayName: 彩绘海盗
 				Tooltip: “H. Carter”
+			}
+
+			PlantsVsEatersPaint: {
+				DisplayName: 植物大战吞噬者
+				Tooltip: “N. Blu”
+			}
+
+			PocketPalette1Paint: {
+				DisplayName: 便携调色板1
+				Tooltip: “B. Mitts”
+			}
+
+			PocketPalette2Paint: {
+				DisplayName: 便携调色板2
+				Tooltip: “B. Mitts”
 			}
 
 			PumpkinPaint: {
@@ -12666,6 +12948,11 @@ Mods: {
 				Tooltip: “H. Sixfore”
 			}
 
+			TheFallPaint: {
+				DisplayName: 陨落
+				Tooltip: “E. Jimenez”
+			}
+
 			TheFoggyFiferPaint: {
 				DisplayName: 雾气缭绕
 				Tooltip: “B. Mitts”
@@ -12681,9 +12968,19 @@ Mods: {
 				Tooltip: “N. Blu”
 			}
 
+			ThunderBeyondTheFlamePaint: {
+				DisplayName: 火焰外的雷鹰
+				Tooltip: “Anne Bourbonie”
+			}
+
 			ThunderbirdPaint: {
 				DisplayName: 雷鸟
 				Tooltip: “S. Dew”
+			}
+
+			ThunderInHarmonyPaint: {
+				DisplayName: 和谐的雷鹰
+				Tooltip: “Anne Bourbonie”
 			}
 
 			ThunderOverDesertSkiesPaint: {
@@ -12694,6 +12991,11 @@ Mods: {
 			TitanicTrioPaint: {
 				DisplayName: 末日乐章
 				Tooltip: “S. Day”
+			}
+
+			TrackerAboveTheSeaOfCloudsPaint: {
+				DisplayName: 云海之上的赏金猎人
+				Tooltip: “O. Land”
 			}
 
 			TrackerandHermitsPaint: {
@@ -15966,7 +16268,11 @@ Mods: {
 
 			DurasteelBlade: {
 				DisplayName: 耐钢剑
-				Tooltip: “由铁匠精湛锻造”
+				Tooltip:
+					'''
+					“由铁匠精湛锻造”
+					命中时添加{0}点生命护盾，至多{1}
+					'''
 			}
 
 			DurasteelChainsaw: {
@@ -16004,7 +16310,7 @@ Mods: {
 					“由铁匠精湛锻造”
 					增加{0}%暴击率
 					'''
-				SetBonus: 增加{0}%伤害减免
+				SetBonus: 增加{0}%伤害抗性
 			}
 
 			DurasteelJackhammer: {
@@ -16034,7 +16340,11 @@ Mods: {
 
 			SteelBlade: {
 				DisplayName: 钢剑
-				Tooltip: “由铁匠专业锻造”
+				Tooltip:
+					'''
+					“由铁匠专业锻造”
+					命中时添加{0}点生命护盾，至多{1}
+					'''
 			}
 
 			SteelBow: {
@@ -16060,7 +16370,7 @@ Mods: {
 			SteelHelmet: {
 				DisplayName: 钢盔
 				Tooltip: “由铁匠专业锻造”
-				SetBonus: 增加{0}%伤害减免
+				SetBonus: 增加{0}%伤害抗性
 			}
 
 			SteelPickaxe: {
@@ -16268,19 +16578,12 @@ Mods: {
 				DisplayName: 生命木橡子
 				Tooltip:
 					'''
-					召唤一个生命木芽孢作为你选择的伙伴
-					同时只能存在一个伙伴
-					右键为你的伙伴选择各种行为
-					左键施展选择的行为
+					召唤一个生命木芽孢作为你选择的，可以命令的伙伴
+					当你手持这把武器时芽孢会自动攻击附近敌怪
+					[c/c87dff:左键点击]投掷一阵叶片
+					[c/c87dff:中键点击]将其召唤到你光标位置附近的地面上
+					[c/c87dff:右键点击]召唤一波剧毒根系
 					'''
-
-				FamiliarStage: {
-					Return: 返回
-					Rally: 集合
-					Target: 目标
-					Attack: 攻击
-					Ability: 特殊能力
-				}
 			}
 
 			LivingWoodBoots: {
@@ -16519,7 +16822,7 @@ Mods: {
 
 					Melee: {
 						Name: 近战专注
-						Description: 增加{0}%伤害减免
+						Description: 增加{0}%伤害抗性
 					}
 
 					Ranged: {
@@ -16559,7 +16862,7 @@ Mods: {
 				Tooltip:
 					'''
 					快速在你周围旋转一把棱光镰刀
-					使用时在你周围释放伤害性元素能量
+					旋转时在你周围释放伤害性元素能量
 					'''
 			}
 
@@ -16653,14 +16956,18 @@ Mods: {
 
 			MagicThorHammer: {
 				DisplayName: 索尔之锤: 魔法
-				Tooltip: 物品栏中右键激活近战模式
+				Tooltip:
+					'''
+					击杀敌怪后向附近其他敌怪释放火花
+					物品栏中右键激活近战模式
+					'''
 			}
 
 			MeleeThorHammer: {
 				DisplayName: 索尔之锤: 近战
 				Tooltip:
 					'''
-					击中时有概率晕眩敌怪
+					每第五次命中晕眩目标并为你短暂增加攻击速度
 					物品栏中右键激活远程模式
 					'''
 			}
@@ -16672,7 +16979,11 @@ Mods: {
 
 			RangedThorHammer: {
 				DisplayName: 索尔之锤: 远程
-				Tooltip: 物品栏中右键激活魔法模式
+				Tooltip:
+					'''
+					你周围每有一个敌怪就增加攻击速度
+					物品栏中右键激活魔法模式
+					'''
 			}
 
 			StrangeCrate: {
@@ -18961,6 +19272,7 @@ Mods: {
 				BeltoftheQuickResponse.DisplayName: Belt of the Quick Response
 				DewCollector.DisplayName: Dew Collector
 				SupportSash.DisplayName: Support Sash
+				BloomWeave.DisplayName: Bloom Weave
 			}
 
 			TrackPlayers: {
@@ -18970,7 +19282,7 @@ Mods: {
 				}
 
 				MusicPlayerDamage.PrefixName: Screamo
-				MusicPlayerDamageReduction.PrefixName: Punk
+				MusicPlayerDamageResistance.PrefixName: Punk
 				MusicPlayerLifeRegen.PrefixName: Soul
 				MusicPlayerMovementSpeed.PrefixName: Funk
 				MusicPlayerNotActivated.DisplayName: 音轨播放器
@@ -18987,7 +19299,7 @@ Mods: {
 				}
 
 				TunePlayerDamage.PrefixName: Metal
-				TunePlayerDamageReduction.PrefixName: Rock
+				TunePlayerDamageResistance.PrefixName: Rock
 				TunePlayerLifeRegen.PrefixName: Jazz
 				TunePlayerMovementSpeed.PrefixName: Disco
 			}
@@ -19743,16 +20055,15 @@ Mods: {
 			}
 
 			HarpyStaff: {
-				FamiliarStage_Harpy: {
-					Return: 返回
-					Rally: 集合
-					Target: 瞄准
-					Attack: 攻击
-					Ability: 能力
-				}
-
 				DisplayName: 鸟妖法杖
-				Tooltip: ""
+				Tooltip:
+					'''
+					召唤一只小鸟妖作为你选择的，可以命令的伙伴
+					当你手持这把武器时鸟妖会自动攻击附近敌怪
+					[c/c87dff:左键点击]发射一根大型穿透箭矢
+					[c/c87dff:中键点击]将其召唤到你光标位置
+					[c/c87dff:右键点击]
+					'''
 			}
 
 			IronBeam: {
@@ -19919,6 +20230,31 @@ Mods: {
 				DisplayName: 吐涎
 				Tooltip: 每五次命中会释放一阵诅咒焰
 			}
+
+			FossilBrick: {
+				DisplayName: 化石砖
+				Tooltip: ""
+			}
+
+			FossilBrickWall: {
+				DisplayName: 化石砖墙
+				Tooltip: ""
+			}
+
+			PolishedFossilBlock: {
+				DisplayName: 抛光化石块
+				Tooltip: ""
+			}
+
+			PolishedFossilWall: {
+				DisplayName: 抛光化石墙
+				Tooltip: ""
+			}
+
+			FossilRestingGround: {
+				DisplayName: 化石长眠地
+				Tooltip: ""
+			}
 		}
 
 		NPCs: {
@@ -20046,6 +20382,25 @@ Mods: {
 					Vicktor: Vicktor
 					Wayland: Wayland
 					Kendall: Kendall
+				}
+
+				Dialogue: {
+					Tracker: "{0}那个野蛮人简直比暴君更加残暴！你知道那个混蛋叫我帮他修了多少次战斧吗？！"
+
+					Default: {
+						Regular: {
+							Demolitionist: 我和{Demolitionist}有一些无聊的日常互动：他把金属交给我锻造，而我故意在他的爆炸物附近吸烟，吓他个心脏病发作。
+							PartyGirl: 我刚刚亲眼目睹{PartyGirl}用巧克力造出了一把刀具，甚至比我一半的作品都要好……
+							Merchant: "{Merchant}那个江湖骗子，以为自己在卖什么所谓的“武器”？事实上那只是一些廉价垃圾罢了。如果你在找真正的武器，那你就来对地方了！"
+							BloodMoon: "{?BloodMoon}如果你打算在这个点外出，别忘了擦干净你的武器！我不在乎这玩意有多魔幻，但那些怪物的血能腐蚀任何金属！"
+							SpecialWeapons: 你了解你找到的那些特殊武器吗？它们散落在这片土地的各处。我毕生的梦想就是搞清楚究它们最初是如何锻造的。现在我已经老了，但我还有很长的路要走……
+							BladePlace: 这个世界上，任何一把刀都有属于自己的归宿：英雄的英勇之证，厨子心爱的菜刀，或者，仅仅是一些挂在墙上华而不实的垃圾。
+							Corral: 嘿！小子，绑一些人到铁匠铺来给我打下手。锻造可不是什么能单干的活计，如果你试图独自搞定一切，那就只能得到一些二流的垃圾货！
+							# Should probably only appear upon first interaction, but I don't want people to miss it
+							FollowedYou: 我当然是跟着你到这儿来的，小子。在你抵达这里前，我给你上过锻造速成班，教你如何为自己打造武器，要是我不坐下来欣赏后续的烟火盛宴，那可太他妈的混账了。
+							Welcome: 欢迎光临！我正忙着打造一件客户委托的武器，要是你碰坏了什么东西，那赔偿可就算你头上了！
+						}
+					}
 				}
 			}
 
@@ -20245,6 +20600,7 @@ Mods: {
 
 				Census.SpawnCondition: 在你的物品栏中有鞋子饰品（[i/s1:Aglet][i/s1:HermesBoots][i/s1:RocketBoots][i/s1:WaterWalkingBoots]等）
 				Button2: 擦亮鞋子
+				PolishedShoes: 好了，{0}，你的鞋子焕然如新。虽然不能保持太久，但也许你能感觉到你的脚步更加轻快自如了。在外一定要注意安全，英雄！
 
 				Names: {
 					Alfred: Alfred
@@ -20267,6 +20623,25 @@ Mods: {
 					Stanley: Stanley
 					Winston: Winston
 					Wyatt: Wyatt
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							PartyGirl: 你敢信{PartyGirl}想给我举办生日派对！我好久没有开过生日派对了！
+							Wizard: 哦，天哪……我觉得{Wizard}可能比我还老！
+							Guide: 啊，所以{Guide}一直在给你建议？看到年轻人欣赏他的才学真是令人欣慰。
+							YoungerYears: 年轻的时候，我自己就是一名英雄。不过摔了一跤后，我就退休了。如果我当时有一双更好的靴子的话，我现在仍是一名英雄吧……
+							ProperFootwear: 要有一双适合自己的鞋子，这可不是玩笑话，{PlayerName}。你要时刻确保鞋子擦得锃亮，做好踏上冒险旅途的准备！
+							LearnAlot: 穿着别人的鞋子走一走，你就能从中学到很多东西。如果这些居民里有人能穿着你的鞋子走一走，他们会明白这个道理的……
+							HowAreYou: 最近如何，{PlayerName}？在野外待着安全吗？
+						}
+
+						Gendered: {
+							M: 别担心，年轻男士。纵使前路曲折，我仍对你的能力充满信心！
+							F: 别担心，年轻女士。纵使前路曲折，我仍对你的能力充满信心！
+						}
+					}
 				}
 			}
 
@@ -20313,13 +20688,13 @@ Mods: {
 
 				Census.SpawnCondition: 在血月期间击败[c/4dffb8:{$NPCs.PatchWerk.DisplayName}]
 				Button2: 敌怪趋避剂（{^0:80银;1金}）
-				NoMoney: Looks like you're a bit short on funds. Come back to me when you have a little more coin in your pocket!
-				DayNotOver: I'm afraid you'll have to give me some more time to prepare the next repellent. This stuff can get pretty complicated...
-				Repellent_0: I just whipped up the perfect recipe to deter bats from bothering you; no more tiny nibbles!
-				Repellent_1: If this turned out correctly, you'll smell just like a zombie. Hopefully your nights will be a tad more calm!
-				Repellent_2: Getting this stuff to work underwater was a huge hassle... Either way, hungry fish shouldn't attempt to eat you with this.
-				Repellent_3: I'll be honest, this is just a bottle of pure liquid calcium. Don't question it, the skeletons surely won't.
-				Repellent_4: With this nasty concoction, insects will associate your scent with their queen! Neat, huh?
+				NoMoney: 看来你手头有点紧。等兜里有一些钱了再来吧！
+				DayNotOver: 恐怕你得多给我一点时间来准备下一瓶趋避剂。这东西还挺复杂的……
+				Repellent_0: 我刚刚做出来一个完美的配方，能让蝙蝠不再骚扰你；这样就不会再被咬了！
+				Repellent_1: 正常生效的话，这瓶药剂会让你闻起来像一只僵尸。希望你今天能有个平静的夜晚！
+				Repellent_2: 这群烦人的东西会给水下作业带来不小的麻烦……不管怎样，带上这个，饥饿的鱼类就不会再企图攻击你。
+				Repellent_3: 其实，这就是一瓶高纯液体钙。不要质疑它的效果，骷髅也会对这瓶药剂深信不疑！
+				Repellent_4: 用了这瓶恶心的混合物，昆虫就会把你和它们的女王联系起来！太精妙了，对吧？
 
 				Names: {
 					Bile: Bile
@@ -20342,6 +20717,19 @@ Mods: {
 					Vernon: Vernon
 					Victor: Victor
 					Yikes: Yikes
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Guide: 我敢打赌{Guide}有一个鲜美多汁的大脑子……真是令人欲罢不能……你要买点什么？
+							PartyGirl: "{PartyGirl}的脑子肯定尝起来像块蛋糕……哦，你好啊，买点什么！"
+							CantRemember: 我不太记得我过去的生活了……我应该非常热爱化学之类的东西吧；对于生前的情形我只能回想起一些片段。有时这挺让人难过的……
+							LikeOthers: 为什么我这么与众不同……？哦，不好意思，你想要点什么？
+							MostPeople: 大部分人都没胆买我的东西。克服这个的诀窍就是抛弃掉胆脏！
+							ThankYou: 谢谢你让我留在这里。只能在夜晚外出是一件很无聊的事情……
+						}
+					}
 				}
 			}
 
@@ -20389,6 +20777,7 @@ Mods: {
 
 				Census.SpawnCondition: 击败{$NPCName.KingSlime}
 				Button2: 供应原料
+				NoIngredients: 你包里什么原料都没有啊。如果你能找到足够的我正在寻找的原料，我可以为你提供新的可购买的食物。有些食物会比我平时做的食物更加美味，所以你一定要留心寻找独特的食材！
 				IngredientInterested: 厨师可能会对此感兴趣：{0}/{1}
 
 				Names: {
@@ -20412,6 +20801,42 @@ Mods: {
 					Philip: Philip
 					Thomas: Thomas
 					Wolfgang: Wolfgang
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							Angler: "{Angler}有些时候真是顽劣，但只要他一直给我提供新鲜的鱼，我就不会抱怨的。"
+							Dryad: 给{Dryad}做饭可真不简单。她完全不吃任何形式的肉类！
+							WitchDoctor: 上一次{WitchDoctor}让我给他做饭的时候，他点了虫子！真是太奇怪了……
+							Orders: 我现在收到了很多其他住民的订单，快点！
+							Survive: 在我来之前你们是怎么活下来的？你们吃什么？吃土吗？
+							Stuck: 凭什么我为这该死的钝刀头疼不已，你却能挥着锋利的武器所向披靡？饶了我吧……
+							EmptyStomach: 任何人都不该空着肚子去冒险。吃好点，英雄！
+							SupplyMe: 给我提供合适的食材，我就能给你做一些真正强而有力的食物，英雄！
+						}
+					}
+				}
+
+				QuestReward: {
+					ThoriumMod/BlueberryTart: 太好了，蓝浆果刚好够用！谢谢，请享受，{PlayerName}！
+					ThoriumMod/GrilledShroom: 这道酥脆的烤蘑菇放在盘子里。我希望你喜欢！
+					ThoriumMod/PricklyJam: 如果处理不当，粉仙人掌果可能会有问题。还好我是专业的！
+					ThoriumMod/QuestionableStew: 嗯嗯……我确实做了，虽然我不确定你是否真的想吃这些东西。
+					# as of implementing it, "{$NPCs.Cook.QuestReward.ThoriumMod/QuestionableStew}" didn't work due to the /, so just duplicate the value from above
+					ThoriumMod/ObjectionableStock: 嗯嗯……我确实做了，虽然我不确定你是否真的想吃这些东西。
+					ThoriumMod/MeanGreenStew: 只要加入适量的绿色，这道菜就会变得非常美味。吃的时候要小心！
+					ThoriumMod/GunkanMaki: 我去了遥远的地方学习如何做这道菜。希望你会喜欢它！
+					ThoriumMod/MarigoldMintTea: 在我小的时候，我的母亲总是用薄荷茶来迎接我漫长而辛苦的一天……我怀念那些平淡的时光。
+					ThoriumMod/SkyBloomCocktail: 你知道吗，它被称为“天蓝花朵”不仅仅是因为它的颜色。有人说他们很久以前就从天上的岛屿上掉下来了。
+					ThoriumMod/BloodyKimchi: 上次我吃了一口这种东西，我开始觉得一切都是为了害我……但是，也许这就是你要的？
+					ThoriumMod/BlueCheese: 啊，正好是我用来做奶酪的东西！希望这能给你的口味带一点“活力”。
+					ThoriumMod/StuffedLifeFruit: 能信任我真好，把这么稀有的东西交给我。希望这个新食物符合你的喜好！
+					ThoriumMod/ManaDelight: 我不太了解神圣之地，那是个相当奇怪的地方……但是浆果就是浆果，对吧？
+					Bacon: 所以传说是真的……很多厨师认为这个食谱已经失传了，但它就在我面前，我无法克制自己的兴奋感！
+					ThoriumMod/EtherianGrog: 我看得出这是食人魔写的……不过，这个食谱给了我一个关于如何酿造这款酒的想法，小心这东西，它的酒劲很大！
+					ThoriumMod/ChiTea: 生命之叶？你想让我做饭……用树叶吗？我觉得这些不适合做沙拉，所以用茶来代替怎么样？我相信你有压力，它会让你平静下来。
+					ThoriumMod/HotChocolate: 这些正是巧克力热饮食谱所缺少的东西！如果你打算去一个寒冷的地方，这些肯定会让你暖和起来。
 				}
 			}
 
@@ -20605,6 +21030,9 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.TheGrandThunderBird.DisplayName}]
 				Button2: 沙尘暴（{^0:80银;1金}）
+				NoMoney: 召唤沙尘暴是个相当繁重的工作。请给我一些金钱形式的补偿吧。
+				AlreadySandstorm: 看起来沙漠里已经刮起了沙尘暴，朋友。在外小心！
+				SpawnSandstorm: 虽然我只是个侍僧，但我学的第一件事就是如何召唤沙尘暴。小心潜藏在风沙里的生物……
 
 				Names: {
 					Ahmad: Ahmad
@@ -20627,6 +21055,21 @@ Mods: {
 					Sassan: Sassan
 					Yazata: Yazata
 					Zerzura: Zerzura
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							DyeTrader: "{DyeTrader}对染我的衣服很感兴趣，但是他选择的植物染料实在是太奇怪了。"
+							ArmsDealer: 看看那边的{ArmsDealer}！他有一整套的枪支弹药，那真的安全吗？
+							StrangePeople: 这个城镇周围肯定有一些奇怪的人，对吧……？
+							BirdShadows: 你应该没在沙漠里看到过什么巨大的鸟影吧？
+							RefillCanteen: 原本我停下来只是为了补充一些补给，但是我发现你好像是一个能够对抗险境的勇士！
+							Tale: 你听过雷鹰的传说吗？传说里，雷鹰长期以来一直保护我们的世界免于灾难，直到它们与另外三人发生分歧，从此销声匿迹……
+							TechniqueScroll: 如果你对我们一族的秘密感兴趣，一定要买一本“空白秘技卷轴”。好好利用这件物品，就能从中获得强大的力量。
+							SeenEvil: 我旅行途中看到了诸多邪恶之物……我希望有人能制止这一切！
+						}
+					}
 				}
 			}
 
@@ -20658,6 +21101,8 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.QueenJellyfish.DisplayName}]
 				Button2: 紧急空气瓶
+				RefillTank: 给你，朋友！当你的呼吸达到临界时，这个空气瓶会自行启动。以后来找我，我会免费的！
+				FullTank: 嗯，你的空气瓶看起来满了……你只是想聊聊吗？我有各种各样的故事！
 
 				Names: {
 					Adin: Adin
@@ -20680,6 +21125,20 @@ Mods: {
 					Sam: Sam
 					Stephen: Stephen
 					Zane: Zane
+				}
+
+				Dialogue: {
+					Default: {
+						Regular: {
+							SeaRift: "{?Homeless}再次造访那个深海不是好主意……那只变异的水母差点把我整个吃掉！"
+							VileCreature: "{?Homeless}恶心……那个可恶的家伙差点就把我吃掉了！谢谢你救了我，英雄。"
+							AdventuredDepths: "{?!Homeless}你到深海探险过吗？它令人窒息的大气层阻止了大多数探险者进入，但我相信你会找到办法绕过它的……"
+							CollectedItems: "{?!Homeless}我在旅行中收集了很多海洋物品，英雄。你想买一个吗？"
+							BottomOcean: "{?!Homeless}在海底深渊呆了很长一段时间教会了我一件事；要有备而来！"
+							BreathHelmet: "{?!Homeless}你可能会认为戴着头盔会呼吸困难，但实际上我现在已经习惯了。"
+							DrinkWater: "{?!Homeless}你有没有试过在快溺水的时候喝一瓶水来救自己？我知道我有！"
+						}
+					}
 				}
 			}
 
@@ -20727,6 +21186,25 @@ Mods: {
 					Viridis: Viridis
 					Yarrow: Yarrow
 					Zinnia: Zinnia
+				}
+
+				Dialogue: {
+					Cook: 我想知道我可以让{0}给我做一份沙拉。
+					BloodMoon0: 你为什么不自己去拿那些种子呢？你这个懒鬼，一无是处-
+					BloodMoon1: 我敢打赌，为了更好地满足你的需求而破坏自然世界，你甚至不会感到内疚……
+
+					Default: {
+						Regular: {
+							WitchDoctor: 我们的朋友，{WitchDoctor}他很奇怪，不是吗？他说话和谜语人一样……
+							GatheringSeeds: 收集这些种子比你想象的要麻烦得多。差点淹死，差点融化，差点冻死-你懂的。
+							VisitJungle: 我经常参观丛林。我能理解对这个地方的厌恶，但里面的生物似乎不会打扰我……
+							MotherHerbalist: 我母亲以前是一位有名的草药医生。不过她没提过我父亲。我想知道为什么？
+							HowToday: 你今天过得怎么样，{PlayerName}？一定要停下来闻闻玫瑰的芬香！
+							SmallSeed: 一粒小种子也能长成参天大树！记住这一点，{PlayerName}……
+							PowerfulMonsters: 击败强大的怪物会让我更安全地进入不同的生物群落寻找种子。请定期和我联系，{PlayerName}！
+							NaturalWorld: 自然界真是个奇迹。每个地方都有自己的魅力。有些人比其他人更厉害！
+						}
+					}
 				}
 			}
 
@@ -21013,6 +21491,7 @@ Mods: {
 				BestiaryFlavorText: 地牢里一面看起来平常的镜子。如果你离它更近一点肯定不会发生什么坏事，对吧？
 				Button: 触摸
 				WarningFallback: 有什么东西要来了！
+				Interact: 在你面前坐着一面相当奇怪的镜子。里面似乎有什么东西在呼唤着……
 			}
 
 			Aquaius: {
@@ -21176,6 +21655,10 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.BuriedChampion.DisplayName}]
 				Button2: 守护天使
+				HasRevivalExhaustion: 恐怕我现在不能保护你，朋友。给你的灵魂需要一些时间来愈合，然后再来找我。
+				GiveProtection: 有了这些碎片，我给你给你一个强大的护盾。如果你受到致命的伤害，你将得到我的保护，只要我能承受住它。注意安全，我的朋友。
+				NoPurifiedShards: 我不需要钱来保护你，我的朋友，但没有净化碎片我的保护是有限的。等你有了5个净化碎片，再来找我。
+				AlreadyProtected: 不用害怕我的朋友，我的力量已经在保护你了。当我的力量消失后，再来找我。
 
 				Names: {
 					Algalon: Algalon
@@ -21198,6 +21681,21 @@ Mods: {
 					Yazata: Yazata
 					Yin: Yin
 					Zen: Zen
+				}
+
+				Dialogue: {
+					TheLostCross: 那是我的十字架吗？你到底是怎么找到它的？它已经丢失太久了……
+
+					Default: {
+						Regular: {
+							Angler: "{Angler}经常私下来找我谈论困扰他的事情。这么年轻就有了他现在的地位……"
+							BloodMoon: "{?BloodMoon}小心我的朋友……今晚有真正的恶魔在我们中间游荡。"
+							AWhile: 啊，好久不见了，看到你身体好，真是太好了！
+							GrowToday: 无论身体、思想还是精神，都要考虑你今天过得怎么样，我的朋友。
+							Energy: 能量、气、精神……对我来说都一样。万物皆有力量。
+							PhysicalPower: 我对你的体力毫不怀疑，英雄。但有时需要的是艰难是意志的较量，而不是力量的较量。
+						}
+					}
 				}
 			}
 
@@ -21290,6 +21788,20 @@ Mods: {
 					Schneider: Schneider
 					Tristan: Tristan
 				}
+
+				Dialogue: {
+					TavernKeepWeaponMaster: "{0}，{1}，和我想开一家健身房。你想来吗？"
+
+					Default: {
+						Regular: {
+							Stylist: 你认为{Stylist}会给我这样的野蛮人理发吗？
+							InterestingBeasts: 最近有没有看到什么有趣的怪物潜伏在附近？牛头怪？恶魔眼？蛇发女妖？
+							Scars: 骄傲地承受你的伤痕，因为每个人都有一个故事要讲……你的伤疤说明了什么，英雄？
+							BeastsFallen: 许多野兽倒在我和我的斧头下，但新的怪物一直在徘徊。擦亮眼睛，孩子。
+							ShoulderPad: 你会惊讶一个单肩垫的多么有用。
+						}
+					}
+				}
 			}
 
 			UFO: {
@@ -21331,6 +21843,8 @@ Mods: {
 
 				Census.SpawnCondition: 击败[c/4dffb8:{$NPCs.FallenBeholder.DisplayName}]
 				Button2: 受雇恶魔 ({^0:8金;10金})
+				DemonPresent: "{0}迷茫地凝视着你，仿佛他并不完全在那里……"
+				NoMoney: 我看你缺钱了。解决这个问题，我可能会帮助你……
 
 				Names: {
 					Bruzo: Bruzo
@@ -21354,6 +21868,23 @@ Mods: {
 					Targup: Targup
 					Viloth: Viloth
 					NoobMaher: Noob Ma'her
+				}
+
+				Dialogue: {
+					HiredDemon: "{$NPCs.WeaponMaster.DemonPresent}"
+					DemonTongue: *所以……你已经获得了能听懂我说话的能力，" + player.name + "？太棒了……*
+					NoDemonTongue: Ie... oep'wl vmnjld hrl mfnbnho he iwlmc nj hejvpli, " + player.name + "? Wlgo zmisnjmhnjv...
+
+					Default: {
+						Regular: {
+							Guide: "{Guide}一直在恶狠狠的看着我……我又不是巫毒娃娃。"
+							LongAgo: 很久以前，当这个世界刚形成的时候，我的种族统治着世界。时间似乎已经过去了……
+							IdleChatter: 我不是一个喜欢闲聊的人。如果你需要我，就快点。
+							Obsession: 我的种族对巫毒娃娃的痴迷最近才开始变得猖獗。这真的是一种错误的时尚……
+							HaveCoin: 如果你有这个钱，我愿意陪你一起努力……
+							Warrior: 一个没有武器的战士在他必须面对的更强大威胁面前是毫无胜算……
+						}
+					}
 				}
 			}
 
@@ -21406,8 +21937,6 @@ Mods: {
 			AncientSparkPro.DisplayName: 冥古雷星
 			AncientSparkPro2.DisplayName: 冥古之雷
 			AphrodisiacVialPro.DisplayName: 春药瓶
-			AquaBoom.DisplayName: 水爆
-			AquaBoomDamage.DisplayName: 水爆之伤
 			AquamarineHookPro.DisplayName: 海蓝宝石钩
 			AquamarineStaffPro.DisplayName: 海蓝法弹
 			AquaPelterPro.DisplayName: 高压水铳
@@ -21742,6 +22271,7 @@ Mods: {
 			RagFinish2.DisplayName: 终曲
 			RagFinish3.DisplayName: 终曲
 			RagFinish4.DisplayName: 终曲
+			RagFinish5.DisplayName: 终曲
 			SoulRenderLich.DisplayName: 毁灭灵魂镰刀
 			SoulSteal.DisplayName: 灵魂脉冲
 			ThunderBirdScreech.DisplayName: 尖啸
@@ -22321,7 +22851,8 @@ Mods: {
 			LootRangPro.DisplayName: 收集回力镖
 			LovegunPro.DisplayName: 爱之枪
 			MageHandPro.DisplayName: 法师之手
-			MagicThorHammerPro.DisplayName: 索尔之锤
+			MagicThorHammerPro.DisplayName: 索尔之锤 - 魔法
+			MagicThorHammerPro2.DisplayName: 索尔之锤 - 魔法
 			MantisPunchPro.DisplayName: 螳螂虾之拳
 			MantisPunchPro2.DisplayName: 螳螂虾之拳
 			MarineCatcherBobber.DisplayName: 软骨捕鱼者
@@ -22740,6 +23271,7 @@ Mods: {
 			Spud.DisplayName: 马铃薯
 			Spud2.DisplayName: 马铃薯
 			SSDevastatorPro.DisplayName: 七海搅碎者
+			SSDevastatorPro2.DisplayName: 七海搅碎者
 			StalagmitePro.DisplayName: 炎笋
 			StalagmitePro2.DisplayName: 炎笋
 			StarTrailPro.DisplayName: 星轨
@@ -22965,8 +23497,7 @@ Mods: {
 			TitaniumStaffPro.DisplayName: 钛金法杖
 			TitaniumStaffPro2.DisplayName: 钛金法杖2
 			TitanJavelinPro.DisplayName: 泰坦标枪
-			TitanPulse.DisplayName: 泰坦脉动
-			TitanPulse2.DisplayName: 泰坦脉动2
+			TitanSwordPro.DisplayName: 泰坦剑
 			ToothOfTheConsumerPro.DisplayName: 肉食者之牙
 			TorpedoPro.DisplayName: 鱼雷
 			TorpedoPro2.DisplayName: 鱼雷2
@@ -23130,8 +23661,10 @@ Mods: {
 			OmniCannonPro2.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro3.DisplayName: "{$Items.OmniCannon.DisplayName}"
 			OmniCannonPro4.DisplayName: "{$Items.OmniCannon.DisplayName}"
-			OmegaPro2.DisplayName: 欧米茄2
+			OmegaPro2.DisplayName: 欧米茄
 			LodestoneSluggerPro.DisplayName: 地脉重机枪
+			DraconicMagmaStaffPro2.DisplayName: 熔岩龙法杖
+			HarpyStaffPro3.DisplayName: 鸟妖法杖
 		}
 
 		Tiles: {
@@ -23492,12 +24025,17 @@ Mods: {
 				}
 
 				ShowDRShieldIcon: {
-					Label: 显示伤害减免护盾
-					Tooltip: 切换伤害减免图标的显示
+					Label: 显示伤害抗性护盾
+					Tooltip: 切换伤害抗性图标的显示
+				}
+
+				DRShieldDisplayStyle: {
+					Label: 伤害抗性护盾显示风格
+					Tooltip: 决定伤害抗性图标显示受到的伤害还是总伤害抗性
 				}
 
 				DRShieldOffsetY: {
-					Label: 伤害减免护盾Y值偏移
+					Label: 伤害抗性护盾Y值偏移
 					Tooltip: ""
 				}
 
@@ -23678,6 +24216,20 @@ Mods: {
 					ToggleAllOff: 切换全部关闭
 				}
 			}
+
+			DRShieldDisplayStyle: {
+				Tooltip: ""
+
+				DamageTaken: {
+					Label: 受到的伤害
+					Tooltip: ""
+				}
+
+				TotalDamageResistance: {
+					Label: 总伤害抗性
+					Tooltip: ""
+				}
+			}
 		}
 
 		RecipeGroups.Any: "{0}{1}"
@@ -23696,7 +24248,6 @@ Mods: {
 			Normal: 普通
 			HibernationCharm: 休眠护符
 			SoundDevice: 音箱
-			OmniShield: 全能护盾
 			SpearTip: 矛尖
 			SoulStorage: 灵魂储存
 			LifeGuard: 生命护卫
@@ -23754,14 +24305,17 @@ Mods: {
 			Tracker.ContractCompletedNotification: 赏金猎人合同{0}已完成
 
 			InformationalIcons: {
-				Endurance: {
+				DamageResistance: {
 					Text:
 						'''
-						合计: {0}%伤害减免
-						原版: {1}%
-						瑟银: {2}%
+						受到的伤害：{0}x
+						伤害降低{1}%，然后除以{2}%
 						'''
-					Extra: （到达上限前{0}%）
+					TextAlt:
+						'''
+						总伤害抗性：{0}%
+						伤害降低{1}%，然后除以{2}%
+						'''
 				}
 
 				Healer: {
@@ -23916,6 +24470,68 @@ Mods: {
 			HealStreak: "{0}生命治疗量"
 			CloseCall: 死里逃生
 			Freebie: 赠品！
+		}
+
+		GlobalDialogue: {
+			Merchant0_M: 啊，玩音乐的小伙！你会演奏什么曲子呢？
+			Merchant0_F: 啊，玩音乐的姑娘！你会演奏什么曲子呢？
+			Merchant1: 你知道，人们会花高价听你的这样的高质量演奏。想听听我的商业建议吗……？
+			Merchant2: 在我年轻的时候，我也是一位经验丰富的吟游诗人！不过，我已经不干这行很久了。
+			Nurse0: 你确定你真的需要我帮忙治疗你和你的队友吗？你自己就能搞定吧……
+			Nurse1: 镇子里有另一个治疗师？噢，一定会影响生意……
+			Mechanic0: 喂，如果你要去探索地牢，一定要留意那面奇怪的镜子。我被绑着的时候只看了它一眼，就让我觉得坐立不安……
+			Mechanic1: 我一开始是怎么被绑架的？他们中有个家伙会疯狂的幻觉魔法，让我确信我是被请来帮忙安装照明设备的！
+			Pirate0: 是啊，所以传说是真的……一头可怕的巨大怪兽潜伏在深海，伙计。最好你去处理，嗯？
+			Pirate1: 是的，我曾经看到一个海怪从深海浮上来。有些黑暗，有些古老，有些……呃……你要买东西？！
+			SkeletonMerchant0: 要和我这个毫无准备地走进那只老蝙蝠的巢穴的可怜家伙来点特别的交易吗？
+			SkeletonMerchant1: 当你在这些洞穴徘徊时会看到很多东西。有一天，我偶然发现了一个满是鲜血的房间！我告诉你，这景象震撼我的骨髓！
+			Angler0: 我不敢相信{0}搬进了镇子! 现在我可以休息，让他来烹鱼了!
+
+			DreamEater: {
+				Angler0: 对，对，每个人都为你“拯救世界”的事情而疯狂。但你攒到了我要的200条鱼吗？没有，那就回去工作吧，奴才！
+				Angler1: “海洋精华”，哈？如果我搞到了足够多，我就可以成为鱼类的至高神皇吗？！我有个新任务给你，终极得力仆从！给我搞来一亿个海洋那啥的，立刻就去！
+				ArmsDealer: 和平是美好的，但我现在该拿什么做打靶练习呢？！
+				Blacksmith: 嘿，小子，我到这儿的第一天就和你说了：我来这儿是为了看一场烟火盛宴的，而你真的做到了。
+				Clothier: 自从你把我从诅咒中解放出来，我就觉得你是为成为英雄而生的。
+				Cobbler: 我简直不敢相信，就算过了百万年也不敢……不过看看你，就站在我面前，如此欢欣鼓舞！哈哈哈！祝贺你，但更重要的是，衷心的感谢你，我的英雄。多亏了你那难以置信的无畏精神，我的一位老友终于可以放下心弦了……
+				ConfusedZombie: 我几乎不记得生前的事情，但这不意味着我不能创造新的记忆。只要这具躯体还能动弹，我就永远不会忘记你的胜利！
+				Cook: 我在这里看到了那场战斗。想到你能不顾生命危险救我们于水火之中……坐下吧，孩子，我做了你最爱的饭菜——我请客。
+				Cyborg: 简直难以置信。我计算过你和这些生物作战的生存几率不到0.001%，但你活了下来。人的意志真是令人惊奇。
+				Demolitionist: 那个紫色的东西放场了盛大的烟花！我忍不住想要挑战它；一场会让你大吃一惊的烟火表演马上就要上演了！
+				DesertAcolyte: 看来我对你的信任是正确的，朋友。每一次，你都能保护我们免受灾难，真是太感激了。我现在应该能放松一些了。
+				Diverman: 不错啊，孩子……还不错。希望你在所有的冒险中都玩得很开心。我想说我一直在看着你。
+				Druid: 通常我会说“大自然会有办法的”，如果你不能阻止那些灵魂的厮杀，大自然母亲是否还能生存……请收下这些百合花，感谢你的勇气！
+				Dryad: 一想到有比月亮领主更危险的威胁存在……我就会考虑除了我们所知之外还潜藏者什么。不过，现在我们不要担心，{PlayerName}，我们应该庆祝你的胜利！
+				DyeTrader: 啊……亲爱的，你必须把那顶王冠戴在头上吗？颜色是很丰富，但在审美上有点……过于花哨了。
+				GoblinTinkerer: 当那些生物出现时，我确信我们都死定了，所以我仓促的跑去表白了。但最终还是解决了，所以也许我该庆祝我们的劫后余生！
+				Golfer: 我想说这场战斗对我来说就像是一杆进洞，{PlayerName}。也许你终于可以在无休止的战斗之后放松下来，和我一起打打高尔夫球；你说呢？
+				Guide: 祝贺你的胜利！我相信你已经注意到了，在你击败他们之后，每个始生灾灵都在他们掌握的领域留下了部分精华。它们和听起来一样强大，你可以用它们制作一些非常强力的装备。和往常一样，我可以帮你看看你能用它们制作什么！
+				Mechanic: 看来从现在开始，会变得更加和平了。也许现在我终于可以专注于我的机器了……或是对我来说特别的人。
+				Merchant: 干得好，朋友！我所有的“世界末日用”商品都卖出去了，现在多亏了你，我也可以活得足够长来放松，享受这些利润了！
+				Nurse: 我想从现在开始你应该不会受伤了吧？真遗憾，我少了一个最赚钱的客户。
+				OldMan: 看来你是个很好奇的人……觉得我可能会说一些有趣的话，嗯？现在好好享受你的胜利吧。我们真正的主人总有一天会回来的，当他回来的时候，这个世界将再次认识死亡。
+				Painter: 不必再说了，{PlayerName}！我已经开始创作我的最新杰作：你惊人的战斗瞬间！
+				PartyGirl_M: 那个王冠！这是否意味着你现在是宇宙之王？！你知道这需要什么吗？！有史以来最棒的加冕派对！！
+				PartyGirl_F: 那个王冠！这是否意味着你现在是宇宙女王？！你知道这需要什么吗？！有史以来最棒的加冕派对！！
+				Pirate: 往好处想，既然潮汐之灵已经平息，在七大洋中航行将比婴儿的后背更平稳……也许是这个老海盗开始新的冒险的时候了！
+				Princess: 谢谢你，{PlayerName}，我发自内心的感谢您。因为你，我和我的臣民才能继续享受和平与繁荣，你就是我身穿闪耀盔甲的骑士！
+				SantaClaus_M: 如果拯救世界的小男孩都不是好孩子，那就没有好孩子了。今年不给你煤！
+				SantaClaus_F: 如果拯救世界的小女孩都不是好孩子，那就没有好孩子了。今年不给你煤！
+				SkeletonMerchant: 看看你头上的王冠！你从哪个可怜的笨蛋那里抢来的？
+				Spiritualist: 从我们第一次交谈的那一刻起，我就感觉到你身上有一种特别的东西。你的精神散发出一种不可思议的力量，我很荣幸目睹了这种力量。保持很好我的朋友。
+				Steampunker: 你说那些生物身上源源不断地冒出火和水？噢，这听起来像是产生蒸汽的好方法！
+				Stylist: 没想到泰拉瑞亚的原始力量这么幽默。”我拯救了世界，我得到的只是这顶花哨的王冠什么的，对吧？
+				DD2Bartender: 好了。即使在埃特里亚，我也从未见过英雄如此勇敢和坚定地保卫家园。也许你确实满足了期望。
+				TaxCollector: 我看到你头顶上那顶花哨的皇冠了，呸！你的行径已经是暴君了，现在外表上也是了。又一次拿走我可爱的金子，然后离开！
+				Tracker: 一个终结现实的噩梦实体，孩子？你当然不会走捷径，我不可能超过你！
+				TravellingMerchant: 嘿，我回来了！我错过了什么激动人心的事情吗……？
+				Truffle: 如果我一直待在地下，我就永远不会看到我最近看到的这些，所以谢谢你的精彩，一点也不可怕的 - 表演！
+				WeaponMaster0: 当我选择站在你这一边时，我就被我的种族驱逐了。他们以为我愚蠢，相信天上的神。我敢肯定，在你刚刚完成的事情之后，他们自己也觉得很愚蠢。干得好，{PlayerName}。
+				WeaponMaster1: "{0}迷茫地凝视着你……不过你发誓它带着一丝微笑……"
+				WitchDoctor: 英雄气概造就传奇，传奇造就英雄气概。
+				Wizard: 现在每个人都很活跃！我很高兴你们都记得今天是我的生日！
+				BestiaryGirl: 好吧，等等。再来一次。你说他们有三个？好吧，是的，它们具体是什么样子的？真实些？这个图鉴条目真的考验我的绘画技巧，嗯？
+			}
 		}
 	}
 }
