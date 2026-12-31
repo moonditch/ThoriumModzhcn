@@ -1083,6 +1083,11 @@ Items: {
 			'''
 	}
 
+	SanctifiedScythe: {
+		DisplayName: Sanctified Scythe
+		Tooltip: Strikes the nearest foe with a beam of heavenly light
+	}
+
 	SealedContract: {
 		DisplayName: Sealed Contract
 		Tooltip:
