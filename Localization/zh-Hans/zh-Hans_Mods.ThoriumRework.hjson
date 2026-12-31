@@ -1084,6 +1084,11 @@ Items: {
 			'''
 	}
 
+	SanctifiedScythe: {
+		DisplayName: 圣化镰刀
+		Tooltip: 用天界之光攻击附近的敌人
+	}
+
 	SealedContract: {
 		DisplayName: 正式契约
 		Tooltip:
