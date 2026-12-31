@@ -266,6 +266,15 @@ Items: {
 			'''
 	}
 
+	Ophanim: {
+		DisplayName: Ophanim
+		Tooltip:
+			'''
+			This scythe is swung directionally instead of spun
+			Alternates between a wave of 5 stars and volley 3 slices
+			'''
+	}
+
 	RadiumGuitar: {
 		DisplayName: Radium Guitar
 		Tooltip:
