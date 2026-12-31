@@ -267,11 +267,11 @@ Items: {
 	}
 
 	Ophanim: {
-		DisplayName: Ophanim奥阀尼姆
+		DisplayName: 轮天使
 		Tooltip:
 			'''
 			这把镰刀以固定顺序的挥舞方式攻击，而非旋转
-			Alternates between a wave of 5 stars and volley 3 slices在五颗星的波动和三连斩之间交替
+			在五颗星的波动和三连斩之间交替
 			'''
 	}
 
